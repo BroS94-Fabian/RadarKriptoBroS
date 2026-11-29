@@ -13,25 +13,25 @@
   "model_aktif": true,
   "nama": "SANGAT LEMAH",
   "nilai": {
-   "alt_r30": -28.4,
-   "alt_rs": -2.1,
-   "btc_r30": -26.3,
-   "d_lebar50": 2.6,
+   "alt_r30": -25.1,
+   "alt_rs": -1.2,
+   "btc_r30": -23.9,
+   "d_lebar50": 1.8,
    "lebar50": 6.1,
    "n_koin": 114.0,
    "s2": 1.8,
-   "s4": 75.2
+   "s4": 75.5
   },
   "skor": -4,
-  "ts": "2026-11-28T23:46:42+00:00"
+  "ts": "2026-11-29T00:39:19+00:00"
  },
  "last_summary": "2026-11-28",
  "pasar": {
-  "harga": 59366.3,
-  "ma": 74344.7854,
+  "harga": 59198.7,
+  "ma": 73879.54119999999,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-11-28T23:46:42+00:00"
+  "ts": "2026-11-29T00:39:19+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -2196,9 +2196,11 @@
  "riwayat_isi_ulang": true,
  "short": {},
  "short_kandidat": {
-  "kandidat": [],
+  "kandidat": [
+   "LUNC"
+  ],
   "sinyal": [],
-  "ts": "2026-11-28T23:46:42+00:00"
+  "ts": "2026-11-29T00:39:19+00:00"
  },
  "siklus": {
   "btc": {
@@ -2229,17 +2231,15 @@
    "1": 10,
    "2": 2,
    "3": 15,
-   "4": 82
+   "4": 83
   },
   "persen_naik": 2,
   "persen_turun": 75,
   "siap_tembus": [
-   "PEPE",
-   "KITE",
-   "SENT"
+   "KITE"
   ],
   "tembus_dasar": [],
-  "ts": "2026-11-28T23:46:42+00:00"
+  "ts": "2026-11-29T00:39:19+00:00"
  },
  "stage2": {}
 }
