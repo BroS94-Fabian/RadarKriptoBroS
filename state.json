@@ -3,7 +3,7 @@
  "kondisi_pasar": {
   "kode": "bear",
   "komponen": {
-   "alt_rs": 0,
+   "alt_rs": -1,
    "btc_ma200": -1,
    "btc_ma50": -1,
    "lebar50": -1,
@@ -13,25 +13,25 @@
   "model_aktif": true,
   "nama": "SANGAT LEMAH",
   "nilai": {
-   "alt_r30": -25.4,
-   "alt_rs": -1.6,
-   "btc_r30": -23.9,
-   "d_lebar50": 0.9,
+   "alt_r30": -28.4,
+   "alt_rs": -6.0,
+   "btc_r30": -22.4,
+   "d_lebar50": 0.0,
    "lebar50": 5.3,
    "n_koin": 114.0,
    "s2": 1.8,
    "s4": 75.5
   },
-  "skor": -4,
-  "ts": "2026-11-29T19:11:39+00:00"
+  "skor": -5,
+  "ts": "2026-11-30T00:45:10+00:00"
  },
  "last_summary": "2026-11-29",
  "pasar": {
-  "harga": 60655.5,
-  "ma": 73879.54119999999,
+  "harga": 60073.4,
+  "ma": 73420.03439999999,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-11-29T19:11:39+00:00"
+  "ts": "2026-11-30T00:45:10+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -2201,7 +2201,7 @@
    "LUNC"
   ],
   "sinyal": [],
-  "ts": "2026-11-29T19:11:39+00:00"
+  "ts": "2026-11-30T00:45:10+00:00"
  },
  "siklus": {
   "btc": {
@@ -2225,8 +2225,7 @@
    "币安人生",
    "ETHFI",
    "PYTH",
-   "PENDLE",
-   "CVX"
+   "PENDLE"
   ],
   "jumlah": {
    "1": 11,
@@ -2237,10 +2236,11 @@
   "persen_naik": 2,
   "persen_turun": 75,
   "siap_tembus": [
+   "PEPE",
    "KITE"
   ],
   "tembus_dasar": [],
-  "ts": "2026-11-29T19:11:39+00:00"
+  "ts": "2026-11-30T00:45:10+00:00"
  },
  "stage2": {}
 }
