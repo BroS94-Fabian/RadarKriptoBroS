@@ -1,10 +1,10 @@
 {
  "versi": 2,
- "dibuat": "2026-11-14T10:14:34+00:00",
- "dibuat_wib": "14 Nov 2026 17:14 WIB",
- "data": "2020-09-17 s/d 2026-10-14",
+ "dibuat": "2026-12-01T04:24:56+00:00",
+ "dibuat_wib": "1 Des 2026 11:24 WIB",
+ "data": "2020-09-17 s/d 2026-10-31",
  "pakai": true,
- "putusan": "di luar sampel 2023-01-01 s/d 2026-10-14: BARU +183.9% (maks turun -23.9%, Sharpe 1.04) vs LAMA +131.1% (maks turun -25.4%, Sharpe 0.8)",
+ "putusan": "di luar sampel 2023-01-01 s/d 2026-10-31: BARU +169.4% (maks turun -21.6%, Sharpe 1.05) vs LAMA +112.8% (maks turun -25.4%, Sharpe 0.72)",
  "ambang": {
   "lebar_atas": 60.0,
   "lebar_bawah": 40.0,
@@ -28,72 +28,72 @@
    "sisi": "long",
    "nama": "🟢 Sinyal radar (skor ≥55)",
    "live": true,
-   "n": 241,
+   "n": 245,
    "bulan": 40,
-   "menang": 74.3,
+   "menang": 73.9,
    "rata": 2.36,
    "median": 2.08,
-   "t": 1.53
+   "t": 1.58
   },
   "awal_stage2": {
    "aktif": true,
    "sisi": "long",
    "nama": "🟩 Awal Stage 2",
    "live": true,
-   "n": 435,
-   "bulan": 44,
-   "menang": 80.7,
-   "rata": 1.81,
+   "n": 426,
+   "bulan": 45,
+   "menang": 79.8,
+   "rata": 1.64,
    "median": 2.08,
-   "t": 2.82
+   "t": 2.58
   },
   "tembus_dasar": {
    "aktif": false,
    "sisi": "long",
    "nama": "Tembus atap dasar + volume",
    "live": false,
-   "n": 208,
+   "n": 204,
    "bulan": 26,
-   "menang": 78.4,
-   "rata": 1.62,
+   "menang": 77.9,
+   "rata": 1.61,
    "median": 2.08,
-   "t": 2.71
+   "t": 2.58
   },
   "pullback_fib": {
    "aktif": false,
    "sisi": "long",
    "nama": "Pullback Stage 2 ke Fibonacci",
    "live": false,
-   "n": 438,
+   "n": 447,
    "bulan": 43,
-   "menang": 71.2,
-   "rata": 0.2,
+   "menang": 70.0,
+   "rata": -0.03,
    "median": 2.08,
-   "t": 0.18
+   "t": -0.03
   },
   "pantul_fib": {
    "aktif": true,
    "sisi": "short",
    "nama": "🔻 Pantulan Stage 4 ke Fibonacci",
    "live": true,
-   "n": 226,
-   "bulan": 37,
-   "menang": 86.7,
-   "rata": 2.75,
-   "median": 1.94,
-   "t": 3.61
+   "n": 227,
+   "bulan": 36,
+   "menang": 86.8,
+   "rata": 2.63,
+   "median": 1.91,
+   "t": 3.4
   },
   "awal_stage4": {
    "aktif": false,
    "sisi": "short",
    "nama": "Awal Stage 4",
    "live": false,
-   "n": 1156,
-   "bulan": 53,
-   "menang": 73.5,
-   "rata": -0.05,
+   "n": 1144,
+   "bulan": 54,
+   "menang": 74.0,
+   "rata": 0.03,
    "median": 2.0,
-   "t": -0.09
+   "t": 0.05
   },
   "jebol_puncak": {
    "aktif": false,
@@ -101,64 +101,64 @@
    "nama": "Jebol lantai puncak + volume",
    "live": false,
    "n": 60,
-   "bulan": 17,
-   "menang": 71.7,
-   "rata": -1.0,
+   "bulan": 18,
+   "menang": 73.3,
+   "rata": -0.75,
    "median": 1.88,
-   "t": -0.89
+   "t": -0.65
   },
   "radar_turun": {
    "aktif": false,
    "sisi": "short",
    "nama": "🔴 Sinyal radar turun",
    "live": false,
-   "n": 71,
+   "n": 68,
    "bulan": 34,
-   "menang": 64.8,
-   "rata": -1.7,
+   "menang": 61.8,
+   "rata": -2.06,
    "median": 1.91,
-   "t": -1.58
+   "t": -1.84
   }
  },
  "oos": {
   "dari": "2023-01-01",
-  "sampai": "2026-10-14",
+  "sampai": "2026-10-31",
   "baru": {
-   "total": 183.9,
-   "total_min": 120.3,
-   "total_maks": 275.0,
-   "cagr": 31.0,
-   "maxdd": -23.9,
-   "sharpe": 1.04,
+   "total": 169.4,
+   "total_min": 107.8,
+   "total_maks": 236.8,
+   "cagr": 28.8,
+   "maxdd": -21.6,
+   "sharpe": 1.05,
    "per_tahun": {
-    "2023": 25.9,
-    "2024": 36.0,
-    "2025": 16.0,
-    "2026": 38.3
+    "2023": 26.9,
+    "2024": 39.0,
+    "2025": 14.2,
+    "2026": 31.1
    },
-   "transaksi": 442,
-   "menang": 76.1,
+   "transaksi": 424,
+   "menang": 75.8,
    "rata": 1.32,
-   "terisi": 79.0,
-   "kandidat": 843
+   "terisi": 78.0,
+   "kandidat": 758
   },
   "lama": {
-   "total": 131.1,
-   "total_min": 71.8,
-   "total_maks": 232.3,
-   "cagr": 24.2,
+   "total": 112.8,
+   "total_min": 63.7,
+   "total_maks": 178.8,
+   "cagr": 21.3,
    "maxdd": -25.4,
-   "sharpe": 0.8,
+   "sharpe": 0.72,
    "per_tahun": {
-    "2023": 25.9,
-    "2024": 21.4,
-    "2025": 10.6,
-    "2026": 35.0
+    "2023": 26.9,
+    "2024": 22.1,
+    "2025": 9.2,
+    "2026": 27.6
    },
-   "transaksi": 522,
-   "menang": 74.5,
-   "rata": 0.94,
-   "terisi": 82.0,
+   "transaksi": 525,
+   "menang": 73.9,
+   "rata": 0.86,
+   "terisi": 81.0,
    "kandidat": 998
   }
  }

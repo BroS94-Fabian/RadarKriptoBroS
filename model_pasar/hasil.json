@@ -1,69 +1,69 @@
 {
  "versi": 2,
- "dibuat": "2026-11-14T10:14:34+00:00",
- "dibuat_wib": "14 Nov 2026 17:14 WIB",
+ "dibuat": "2026-12-01T04:24:56+00:00",
+ "dibuat_wib": "1 Des 2026 11:24 WIB",
  "data": {
-  "dibuat": "2026-11-14T09:34:50+00:00",
-  "dibuat_wib": "14 Nov 2026 16:34 WIB",
+  "dibuat": "2026-12-01T04:18:04+00:00",
+  "dibuat_wib": "1 Des 2026 11:18 WIB",
   "ranking": "CoinMarketCap",
-  "koin": 133,
+  "koin": 132,
   "mulai": "2020-01-01",
-  "radar": 744,
-  "event": 75040,
-  "durasi_detik": 492
+  "radar": 752,
+  "event": 74702,
+  "durasi_detik": 412
  },
  "dari": "2020-09-17",
- "sampai": "2026-10-14",
+ "sampai": "2026-10-31",
  "maks_posisi": 5,
  "per_mode": {
   "radar_naik": {
    "sangat lemah (≤−4)": {
-    "n": 139,
+    "n": 137,
     "bulan": 28,
-    "menang": 59.7,
-    "rata": -1.55,
+    "menang": 60.6,
+    "rata": -1.34,
     "median": 2.08,
-    "t": -1.77
+    "t": -1.45
    },
    "lemah (−3…−2)": {
     "n": 121,
-    "bulan": 34,
+    "bulan": 35,
     "menang": 72.7,
-    "rata": 1.2,
+    "rata": 1.14,
     "median": 2.08,
-    "t": 0.86
+    "t": 0.83
    },
    "campuran (−1…+1)": {
-    "n": 136,
+    "n": 148,
     "bulan": 37,
-    "menang": 69.1,
-    "rata": 0.89,
+    "menang": 70.3,
+    "rata": 1.14,
     "median": 2.08,
-    "t": 0.82
+    "t": 0.8
    },
    "kuat (+2…+3)": {
-    "n": 113,
-    "bulan": 28,
-    "menang": 72.6,
-    "rata": 1.35,
+    "n": 114,
+    "bulan": 30,
+    "menang": 65.8,
+    "rata": 0.21,
     "median": 2.08,
-    "t": 0.65
+    "t": 0.12
    },
    "sangat kuat (≥+4)": {
     "n": 70,
     "bulan": 25,
-    "menang": 61.4,
-    "rata": 0.08,
+    "menang": 64.3,
+    "rata": 0.59,
     "median": 2.08,
-    "t": 0.05
+    "t": 0.43
    },
    "semua": {
-    "n": 579,
+    "n": 590,
     "bulan": 70,
-    "menang": 67.4,
-    "rata": 0.36,
+    "menang": 66.9,
+    "rata": 0.32,
     "median": 2.08,
-    "t": 0.44
+    "t": 0.39
    }
   },
   "awal_stage2": {
@@ -79,41 +79,41 @@
     "n": 44,
     "bulan": 25,
     "menang": 65.9,
-    "rata": -1.27,
+    "rata": -1.38,
     "median": 2.08,
-    "t": -1.08
+    "t": -1.14
    },
    "campuran (−1…+1)": {
-    "n": 118,
-    "bulan": 38,
-    "menang": 76.3,
-    "rata": 1.01,
+    "n": 124,
+    "bulan": 39,
+    "menang": 76.6,
+    "rata": 1.07,
     "median": 2.08,
-    "t": 1.17
+    "t": 1.26
    },
    "kuat (+2…+3)": {
-    "n": 201,
-    "bulan": 38,
-    "menang": 79.1,
-    "rata": 1.61,
+    "n": 198,
+    "bulan": 39,
+    "menang": 78.8,
+    "rata": 1.5,
     "median": 2.08,
-    "t": 2.03
+    "t": 1.82
    },
    "sangat kuat (≥+4)": {
-    "n": 446,
+    "n": 432,
     "bulan": 31,
-    "menang": 72.0,
-    "rata": 0.14,
+    "menang": 72.2,
+    "rata": 0.17,
     "median": 2.08,
-    "t": 0.2
+    "t": 0.26
    },
    "semua": {
-    "n": 862,
+    "n": 851,
     "bulan": 69,
-    "menang": 73.9,
+    "menang": 74.0,
     "rata": 0.52,
     "median": 2.08,
-    "t": 1.05
+    "t": 1.07
    }
   },
   "tembus_dasar": {
@@ -126,194 +126,194 @@
     "t": -1.91
    },
    "lemah (−3…−2)": {
-    "n": 11,
-    "bulan": 9,
-    "menang": 90.9,
-    "rata": 5.74,
+    "n": 10,
+    "bulan": 8,
+    "menang": 90.0,
+    "rata": 4.44,
     "median": 2.08,
-    "t": 2.14
+    "t": 1.67
    },
    "campuran (−1…+1)": {
-    "n": 39,
+    "n": 40,
     "bulan": 17,
-    "menang": 84.6,
-    "rata": 2.96,
+    "menang": 82.5,
+    "rata": 2.58,
     "median": 2.08,
-    "t": 2.03
+    "t": 1.62
    },
    "kuat (+2…+3)": {
-    "n": 98,
-    "bulan": 15,
-    "menang": 79.6,
-    "rata": 1.62,
+    "n": 97,
+    "bulan": 16,
+    "menang": 79.4,
+    "rata": 1.61,
     "median": 2.08,
-    "t": 1.63
+    "t": 1.74
    },
    "sangat kuat (≥+4)": {
-    "n": 156,
+    "n": 152,
     "bulan": 19,
-    "menang": 71.8,
-    "rata": -0.07,
+    "menang": 71.1,
+    "rata": -0.13,
     "median": 2.08,
-    "t": -0.08
+    "t": -0.15
    },
    "semua": {
-    "n": 315,
-    "bulan": 43,
-    "menang": 75.6,
-    "rata": 0.85,
+    "n": 310,
+    "bulan": 42,
+    "menang": 74.8,
+    "rata": 0.73,
     "median": 2.08,
-    "t": 1.65
+    "t": 1.39
    }
   },
   "pullback_fib": {
    "sangat lemah (≤−4)": {
-    "n": 57,
+    "n": 58,
     "bulan": 23,
-    "menang": 68.4,
-    "rata": -1.26,
+    "menang": 67.2,
+    "rata": -1.45,
     "median": 2.08,
-    "t": -1.06
+    "t": -1.26
    },
    "lemah (−3…−2)": {
-    "n": 92,
+    "n": 93,
     "bulan": 22,
-    "menang": 73.9,
-    "rata": 0.15,
+    "menang": 74.2,
+    "rata": 0.06,
     "median": 2.08,
-    "t": 0.17
+    "t": 0.07
    },
    "campuran (−1…+1)": {
-    "n": 223,
-    "bulan": 33,
-    "menang": 66.8,
-    "rata": -0.65,
+    "n": 241,
+    "bulan": 34,
+    "menang": 64.3,
+    "rata": -1.12,
     "median": 2.08,
-    "t": -0.65
+    "t": -1.01
    },
    "kuat (+2…+3)": {
-    "n": 188,
-    "bulan": 35,
-    "menang": 79.8,
-    "rata": 1.75,
+    "n": 210,
+    "bulan": 36,
+    "menang": 74.3,
+    "rata": 0.75,
     "median": 2.08,
-    "t": 1.15
+    "t": 0.46
    },
    "sangat kuat (≥+4)": {
-    "n": 264,
+    "n": 255,
     "bulan": 23,
-    "menang": 65.2,
-    "rata": -0.84,
+    "menang": 65.5,
+    "rata": -0.78,
     "median": 2.08,
-    "t": -0.51
+    "t": -0.47
    },
    "semua": {
-    "n": 824,
+    "n": 857,
     "bulan": 65,
-    "menang": 70.1,
-    "rata": -0.11,
+    "menang": 68.4,
+    "rata": -0.46,
     "median": 2.08,
-    "t": -0.16
+    "t": -0.56
    }
   },
   "pantul_fib": {
    "sangat lemah (≤−4)": {
-    "n": 131,
+    "n": 130,
     "bulan": 18,
-    "menang": 81.7,
-    "rata": 1.54,
+    "menang": 81.5,
+    "rata": 1.47,
     "median": 1.88,
-    "t": 1.81
+    "t": 1.72
    },
    "lemah (−3…−2)": {
-    "n": 83,
+    "n": 85,
     "bulan": 20,
-    "menang": 94.0,
-    "rata": 4.21,
+    "menang": 94.1,
+    "rata": 3.95,
     "median": 1.97,
-    "t": 5.32
+    "t": 4.79
    },
    "campuran (−1…+1)": {
-    "n": 59,
+    "n": 63,
     "bulan": 23,
-    "menang": 57.6,
-    "rata": -2.64,
+    "menang": 55.6,
+    "rata": -3.04,
     "median": 1.73,
-    "t": -1.29
+    "t": -1.47
    },
    "kuat (+2…+3)": {
-    "n": 104,
+    "n": 98,
     "bulan": 17,
-    "menang": 44.2,
-    "rata": -5.43,
-    "median": -8.7,
-    "t": -2.36
+    "menang": 45.9,
+    "rata": -5.2,
+    "median": -8.26,
+    "t": -2.09
    },
    "sangat kuat (≥+4)": {
-    "n": 24,
-    "bulan": 9,
-    "menang": 75.0,
-    "rata": -0.89,
+    "n": 23,
+    "bulan": 8,
+    "menang": 73.9,
+    "rata": -1.01,
     "median": 1.82,
-    "t": -1.21
+    "t": -1.37
    },
    "semua": {
-    "n": 401,
-    "bulan": 53,
-    "menang": 70.6,
-    "rata": -0.48,
+    "n": 399,
+    "bulan": 50,
+    "menang": 70.9,
+    "rata": -0.5,
     "median": 1.85,
-    "t": -0.28
+    "t": -0.29
    }
   },
   "awal_stage4": {
    "sangat lemah (≤−4)": {
-    "n": 748,
+    "n": 736,
     "bulan": 38,
-    "menang": 68.4,
-    "rata": -0.83,
+    "menang": 68.8,
+    "rata": -0.77,
     "median": 2.0,
-    "t": -1.0
+    "t": -0.89
    },
    "lemah (−3…−2)": {
-    "n": 521,
-    "bulan": 40,
-    "menang": 78.5,
-    "rata": 0.58,
+    "n": 512,
+    "bulan": 39,
+    "menang": 79.9,
+    "rata": 0.73,
     "median": 2.0,
-    "t": 0.93
+    "t": 1.26
    },
    "campuran (−1…+1)": {
-    "n": 250,
-    "bulan": 39,
-    "menang": 66.8,
-    "rata": -1.08,
+    "n": 248,
+    "bulan": 38,
+    "menang": 65.7,
+    "rata": -1.11,
     "median": 1.97,
-    "t": -0.84
+    "t": -0.81
    },
    "kuat (+2…+3)": {
-    "n": 34,
+    "n": 37,
     "bulan": 22,
-    "menang": 70.6,
-    "rata": -0.14,
-    "median": 1.99,
-    "t": -0.08
+    "menang": 73.0,
+    "rata": 0.3,
+    "median": 2.0,
+    "t": 0.22
    },
    "sangat kuat (≥+4)": {
-    "n": 26,
-    "bulan": 13,
-    "menang": 84.6,
-    "rata": 1.65,
-    "median": 1.99,
-    "t": 1.16
+    "n": 27,
+    "bulan": 14,
+    "menang": 81.5,
+    "rata": 1.12,
+    "median": 1.97,
+    "t": 0.76
    },
    "semua": {
-    "n": 1579,
-    "bulan": 69,
-    "menang": 71.8,
-    "rata": -0.35,
+    "n": 1560,
+    "bulan": 67,
+    "menang": 72.2,
+    "rata": -0.27,
     "median": 2.0,
-    "t": -0.63
+    "t": -0.48
    }
   },
   "jebol_puncak": {
@@ -326,20 +326,20 @@
     "t": 0.04
    },
    "lemah (−3…−2)": {
-    "n": 10,
+    "n": 19,
     "bulan": 6,
-    "menang": 70.0,
-    "rata": -0.83,
-    "median": 1.97,
-    "t": -0.35
+    "menang": 78.9,
+    "rata": -0.12,
+    "median": 1.88,
+    "t": -0.09
    },
    "campuran (−1…+1)": {
-    "n": 32,
-    "bulan": 6,
-    "menang": 75.0,
-    "rata": -0.24,
-    "median": 1.87,
-    "t": -0.13
+    "n": 23,
+    "bulan": 7,
+    "menang": 73.9,
+    "rata": 0.04,
+    "median": 1.85,
+    "t": 0.01
    },
    "kuat (+2…+3)": {
     "n": 1,
@@ -354,37 +354,37 @@
    },
    "semua": {
     "n": 70,
-    "bulan": 19,
-    "menang": 74.3,
-    "rata": -0.17,
+    "bulan": 20,
+    "menang": 75.7,
+    "rata": 0.04,
     "median": 1.88,
-    "t": -0.14
+    "t": 0.03
    }
   },
   "radar_turun": {
    "sangat lemah (≤−4)": {
-    "n": 44,
-    "bulan": 23,
-    "menang": 59.1,
-    "rata": -2.71,
-    "median": 1.73,
-    "t": -1.77
+    "n": 40,
+    "bulan": 22,
+    "menang": 57.5,
+    "rata": -2.8,
+    "median": 1.82,
+    "t": -1.72
    },
    "lemah (−3…−2)": {
-    "n": 27,
+    "n": 28,
     "bulan": 14,
-    "menang": 51.9,
-    "rata": -2.15,
-    "median": 1.64,
-    "t": -0.88
+    "menang": 46.4,
+    "rata": -2.96,
+    "median": -6.08,
+    "t": -1.33
    },
    "campuran (−1…+1)": {
-    "n": 34,
+    "n": 33,
     "bulan": 17,
-    "menang": 64.7,
-    "rata": -0.4,
-    "median": 1.97,
-    "t": -0.21
+    "menang": 66.7,
+    "rata": -0.12,
+    "median": 2.0,
+    "t": -0.06
    },
    "kuat (+2…+3)": {
     "n": 14,
@@ -395,129 +395,129 @@
     "t": -0.29
    },
    "sangat kuat (≥+4)": {
-    "n": 16,
+    "n": 15,
     "bulan": 10,
-    "menang": 75.0,
-    "rata": 1.87,
+    "menang": 80.0,
+    "rata": 2.83,
     "median": 2.0,
-    "t": 0.62
+    "t": 1.05
    },
    "semua": {
-    "n": 135,
-    "bulan": 51,
-    "menang": 60.7,
-    "rata": -1.29,
+    "n": 130,
+    "bulan": 50,
+    "menang": 60.0,
+    "rata": -1.31,
     "median": 1.91,
-    "t": -1.15
+    "t": -1.14
    }
   },
   "acak_long": {
    "sangat lemah (≤−4)": {
-    "n": 9932,
+    "n": 9758,
     "bulan": 41,
     "menang": 68.9,
-    "rata": -0.51,
-    "median": 2.08,
-    "t": -1.23
-   },
-   "lemah (−3…−2)": {
-    "n": 6409,
-    "bulan": 49,
-    "menang": 66.7,
-    "rata": -0.86,
-    "median": 2.08,
-    "t": -1.58
-   },
-   "campuran (−1…+1)": {
-    "n": 6757,
-    "bulan": 52,
-    "menang": 70.1,
-    "rata": -0.23,
-    "median": 2.08,
-    "t": -0.4
-   },
-   "kuat (+2…+3)": {
-    "n": 4902,
-    "bulan": 46,
-    "menang": 70.8,
-    "rata": -0.2,
-    "median": 2.08,
-    "t": -0.31
-   },
-   "sangat kuat (≥+4)": {
-    "n": 5435,
-    "bulan": 32,
-    "menang": 67.7,
-    "rata": -0.78,
-    "median": 2.08,
-    "t": -1.39
-   },
-   "semua": {
-    "n": 33435,
-    "bulan": 74,
-    "menang": 68.8,
     "rata": -0.52,
     "median": 2.08,
-    "t": -1.71
+    "t": -1.24
+   },
+   "lemah (−3…−2)": {
+    "n": 6266,
+    "bulan": 49,
+    "menang": 67.3,
+    "rata": -0.75,
+    "median": 2.08,
+    "t": -1.4
+   },
+   "campuran (−1…+1)": {
+    "n": 6893,
+    "bulan": 52,
+    "menang": 68.7,
+    "rata": -0.47,
+    "median": 2.08,
+    "t": -0.76
+   },
+   "kuat (+2…+3)": {
+    "n": 4961,
+    "bulan": 46,
+    "menang": 70.1,
+    "rata": -0.35,
+    "median": 2.08,
+    "t": -0.56
+   },
+   "sangat kuat (≥+4)": {
+    "n": 5347,
+    "bulan": 32,
+    "menang": 67.5,
+    "rata": -0.82,
+    "median": 2.08,
+    "t": -1.46
+   },
+   "semua": {
+    "n": 33225,
+    "bulan": 74,
+    "menang": 68.5,
+    "rata": -0.58,
+    "median": 2.08,
+    "t": -1.83
    }
   },
   "acak_short": {
    "sangat lemah (≤−4)": {
-    "n": 9932,
+    "n": 9758,
     "bulan": 41,
-    "menang": 70.4,
-    "rata": -0.5,
-    "median": 1.97,
-    "t": -1.47
+    "menang": 70.7,
+    "rata": -0.45,
+    "median": 2.0,
+    "t": -1.32
    },
    "lemah (−3…−2)": {
-    "n": 6409,
+    "n": 6266,
     "bulan": 49,
-    "menang": 71.3,
-    "rata": -0.21,
+    "menang": 70.9,
+    "rata": -0.29,
     "median": 2.0,
-    "t": -0.37
+    "t": -0.52
    },
    "campuran (−1…+1)": {
-    "n": 6757,
+    "n": 6893,
     "bulan": 52,
-    "menang": 68.2,
-    "rata": -0.83,
-    "median": 1.97,
-    "t": -1.49
+    "menang": 68.8,
+    "rata": -0.71,
+    "median": 2.0,
+    "t": -1.24
    },
    "kuat (+2…+3)": {
-    "n": 4902,
+    "n": 4961,
     "bulan": 46,
-    "menang": 65.6,
-    "rata": -1.24,
-    "median": 1.97,
-    "t": -1.69
+    "menang": 67.0,
+    "rata": -0.98,
+    "median": 2.0,
+    "t": -1.43
    },
    "sangat kuat (≥+4)": {
-    "n": 5435,
+    "n": 5347,
     "bulan": 32,
-    "menang": 73.0,
-    "rata": -0.1,
+    "menang": 73.2,
+    "rata": -0.09,
     "median": 2.0,
-    "t": -0.23
+    "t": -0.19
    },
    "semua": {
-    "n": 33435,
+    "n": 33225,
     "bulan": 74,
-    "menang": 69.9,
-    "rata": -0.55,
+    "menang": 70.2,
+    "rata": -0.49,
     "median": 2.0,
-    "t": -1.86
+    "t": -1.63
    }
   }
  },
  "hari_per_mode": {
-  "sangat lemah (≤−4)": 641,
-  "lemah (−3…−2)": 452,
-  "campuran (−1…+1)": 560,
-  "kuat (+2…+3)": 395,
-  "sangat kuat (≥+4)": 461
+  "sangat lemah (≤−4)": 657,
+  "lemah (−3…−2)": 451,
+  "campuran (−1…+1)": 557,
+  "kuat (+2…+3)": 398,
+  "sangat kuat (≥+4)": 463
  },
  "inti": {
   "beli": {
@@ -526,105 +526,105 @@
      "n": 0
     },
     "lemah (−3…−2)": {
-     "n": 35,
+     "n": 34,
      "bulan": 10,
-     "menang": 71.4,
-     "rata": 4.1,
+     "menang": 70.6,
+     "rata": 4.16,
      "median": 2.08,
-     "t": 1.21
+     "t": 1.2
     },
     "campuran (−1…+1)": {
-     "n": 145,
-     "bulan": 33,
-     "menang": 80.7,
-     "rata": 2.86,
+     "n": 159,
+     "bulan": 34,
+     "menang": 81.8,
+     "rata": 3.18,
      "median": 2.08,
-     "t": 2.88
+     "t": 2.72
     },
     "kuat (+2…+3)": {
-     "n": 277,
+     "n": 268,
      "bulan": 39,
-     "menang": 80.1,
-     "rata": 2.15,
+     "menang": 78.4,
+     "rata": 1.76,
      "median": 2.08,
-     "t": 1.88
+     "t": 1.62
     },
     "sangat kuat (≥+4)": {
-     "n": 510,
+     "n": 497,
      "bulan": 31,
-     "menang": 71.4,
-     "rata": 0.27,
+     "menang": 71.8,
+     "rata": 0.35,
      "median": 2.08,
-     "t": 0.42
+     "t": 0.58
     }
    },
    "acak": {
     "sangat lemah (≤−4)": {
      "n": 31,
      "bulan": 1,
-     "menang": 90.3,
-     "rata": 3.42,
+     "menang": 93.5,
+     "rata": 4.04,
      "median": 7.07,
      "t": null
     },
     "lemah (−3…−2)": {
-     "n": 1478,
+     "n": 1440,
      "bulan": 15,
-     "menang": 76.3,
-     "rata": 1.04,
+     "menang": 76.4,
+     "rata": 1.1,
      "median": 2.08,
-     "t": 0.78
+     "t": 0.82
     },
     "campuran (−1…+1)": {
-     "n": 4114,
-     "bulan": 39,
-     "menang": 72.3,
-     "rata": 0.22,
+     "n": 4063,
+     "bulan": 38,
+     "menang": 72.1,
+     "rata": 0.2,
      "median": 2.08,
-     "t": 0.27
+     "t": 0.24
     },
     "kuat (+2…+3)": {
-     "n": 4445,
+     "n": 4512,
      "bulan": 42,
-     "menang": 72.7,
-     "rata": 0.14,
+     "menang": 71.7,
+     "rata": -0.05,
      "median": 2.08,
-     "t": 0.21
+     "t": -0.08
     },
     "sangat kuat (≥+4)": {
-     "n": 5341,
+     "n": 5228,
      "bulan": 31,
-     "menang": 67.9,
-     "rata": -0.74,
+     "menang": 68.1,
+     "rata": -0.73,
      "median": 2.08,
-     "t": -1.3
+     "t": -1.28
     }
    },
    "hari": {
     "sangat lemah (≤−4)": 3,
     "lemah (−3…−2)": 70,
-    "campuran (−1…+1)": 287,
-    "kuat (+2…+3)": 332,
-    "sangat kuat (≥+4)": 445
+    "campuran (−1…+1)": 286,
+    "kuat (+2…+3)": 334,
+    "sangat kuat (≥+4)": 444
    }
   },
   "jual": {
    "sinyal": {
     "sangat lemah (≤−4)": {
-     "n": 131,
+     "n": 130,
      "bulan": 18,
-     "menang": 81.7,
-     "rata": 1.54,
+     "menang": 81.5,
+     "rata": 1.47,
      "median": 1.88,
-     "t": 1.81
+     "t": 1.72
     },
     "lemah (−3…−2)": {
-     "n": 75,
+     "n": 77,
      "bulan": 15,
-     "menang": 93.3,
-     "rata": 4.2,
+     "menang": 93.5,
+     "rata": 3.9,
      "median": 1.94,
-     "t": 4.76
+     "t": 4.18
     },
     "campuran (−1…+1)": {
      "n": 17,
@@ -648,52 +648,52 @@
    },
    "acak": {
     "sangat lemah (≤−4)": {
-     "n": 9901,
+     "n": 9727,
      "bulan": 40,
-     "menang": 70.5,
-     "rata": -0.48,
+     "menang": 70.8,
+     "rata": -0.43,
      "median": 2.0,
-     "t": -1.42
+     "t": -1.27
     },
     "lemah (−3…−2)": {
-     "n": 4931,
-     "bulan": 45,
-     "menang": 75.4,
-     "rata": 0.58,
+     "n": 4826,
+     "bulan": 46,
+     "menang": 74.9,
+     "rata": 0.47,
      "median": 2.03,
-     "t": 1.14
+     "t": 0.9
     },
     "campuran (−1…+1)": {
-     "n": 2643,
+     "n": 2830,
      "bulan": 35,
-     "menang": 73.7,
-     "rata": 0.24,
-     "median": 2.0,
-     "t": 0.35
+     "menang": 75.3,
+     "rata": 0.56,
+     "median": 2.03,
+     "t": 0.78
     },
     "kuat (+2…+3)": {
-     "n": 457,
+     "n": 449,
      "bulan": 10,
-     "menang": 79.9,
-     "rata": 1.66,
-     "median": 6.71,
-     "t": 1.72
+     "menang": 79.3,
+     "rata": 1.54,
+     "median": 6.62,
+     "t": 1.36
     },
     "sangat kuat (≥+4)": {
-     "n": 94,
+     "n": 119,
      "bulan": 4,
-     "menang": 75.5,
-     "rata": 0.58,
+     "menang": 80.7,
+     "rata": 1.6,
      "median": 2.03,
-     "t": 0.23
+     "t": 0.8
     }
    },
    "hari": {
-    "sangat lemah (≤−4)": 638,
-    "lemah (−3…−2)": 382,
-    "campuran (−1…+1)": 273,
-    "kuat (+2…+3)": 63,
-    "sangat kuat (≥+4)": 16
+    "sangat lemah (≤−4)": 654,
+    "lemah (−3…−2)": 381,
+    "campuran (−1…+1)": 271,
+    "kuat (+2…+3)": 64,
+    "sangat kuat (≥+4)": 19
    }
   }
  },
@@ -701,37 +701,37 @@
   "2023": {
    "long": {
     "batas": 6,
-    "sharpe": 2.12,
-    "n": 177,
-    "rata": 2.52,
+    "sharpe": 2.11,
+    "n": 170,
+    "rata": 2.65,
     "kandidat": [
      {
       "batas": 6,
-      "n": 177,
-      "rata": 2.52,
-      "sharpe": 2.12,
-      "total": 107.2
+      "n": 170,
+      "rata": 2.65,
+      "sharpe": 2.11,
+      "total": 104.3
      },
      {
       "batas": 5,
-      "n": 172,
-      "rata": 2.65,
-      "sharpe": 2.19,
-      "total": 111.0
+      "n": 165,
+      "rata": 2.78,
+      "sharpe": 2.18,
+      "total": 108.0
      },
      {
       "batas": 4,
-      "n": 114,
-      "rata": 3.66,
-      "sharpe": 1.99,
-      "total": 100.9
+      "n": 109,
+      "rata": 3.68,
+      "sharpe": 1.95,
+      "total": 94.9
      },
      {
       "batas": 3,
-      "n": 67,
-      "rata": 4.42,
-      "sharpe": 2.16,
-      "total": 74.4
+      "n": 64,
+      "rata": 4.64,
+      "sharpe": 2.12,
+      "total": 74.7
      },
      {
       "batas": 2,
@@ -752,33 +752,33 @@
       "masuk": false
      },
      "pullback_fib": {
-      "n": 110,
-      "rata": 3.4,
+      "n": 104,
+      "rata": 3.45,
       "masuk": false,
-      "sharpe_gabung": 2.06
+      "sharpe_gabung": 2.1
      }
     },
     "uji": {
-     "n": 267,
+     "n": 258,
      "bulan": 10,
-     "menang": 70.0,
-     "rata": -0.02,
+     "menang": 70.9,
+     "rata": 0.15,
      "median": 2.08,
-     "t": -0.02
+     "t": 0.16
     },
     "uji_lama": {
-     "n": 267,
+     "n": 258,
      "bulan": 10,
-     "menang": 70.0,
-     "rata": -0.02,
+     "menang": 70.9,
+     "rata": 0.15,
      "median": 2.08,
-     "t": -0.02
+     "t": 0.16
     }
    },
    "short": {
     "batas": 6,
     "sharpe": null,
-    "n": 18,
+    "n": 17,
     "rata": null,
     "kandidat": [],
     "strategi": [
@@ -786,8 +786,8 @@
     ],
     "pendatang": {
      "awal_stage4": {
-      "n": 352,
-      "rata": 0.81,
+      "n": 345,
+      "rata": 0.84,
       "masuk": false
      },
      "jebol_puncak": {
@@ -796,77 +796,77 @@
       "masuk": false
      },
      "radar_turun": {
-      "n": 30,
-      "rata": -2.05,
+      "n": 27,
+      "rata": -2.46,
       "masuk": false
      }
     },
     "uji": {
-     "n": 13,
+     "n": 12,
      "bulan": 5,
-     "menang": 92.3,
+     "menang": 91.7,
      "rata": 1.79,
-     "median": 1.85,
-     "t": 2.08
+     "median": 1.88,
+     "t": 1.92
     },
     "uji_lama": {
-     "n": 13,
+     "n": 12,
      "bulan": 5,
-     "menang": 92.3,
+     "menang": 91.7,
      "rata": 1.79,
-     "median": 1.85,
-     "t": 2.08
+     "median": 1.88,
+     "t": 1.92
     }
    }
   },
   "2024": {
    "long": {
-    "batas": 4,
-    "sharpe": 1.59,
-    "n": 295,
-    "rata": 1.58,
+    "batas": 3,
+    "sharpe": 1.67,
+    "n": 171,
+    "rata": 2.66,
     "kandidat": [
      {
       "batas": 6,
-      "n": 439,
-      "rata": 1.0,
+      "n": 423,
+      "rata": 1.16,
       "sharpe": 1.45,
-      "total": 144.9
+      "total": 144.1
      },
      {
       "batas": 5,
-      "n": 428,
-      "rata": 1.11,
-      "sharpe": 1.54,
-      "total": 163.5
+      "n": 411,
+      "rata": 1.27,
+      "sharpe": 1.56,
+      "total": 162.4
      },
      {
       "batas": 4,
-      "n": 295,
-      "rata": 1.58,
-      "sharpe": 1.59,
-      "total": 156.2
+      "n": 281,
+      "rata": 1.69,
+      "sharpe": 1.56,
+      "total": 149.1
      },
      {
       "batas": 3,
-      "n": 179,
-      "rata": 2.57,
+      "n": 171,
+      "rata": 2.66,
       "sharpe": 1.67,
-      "total": 134.9
+      "total": 132.5
      },
      {
       "batas": 2,
-      "n": 100,
-      "rata": 2.69,
-      "sharpe": 1.67,
-      "total": 71.6
+      "n": 98,
+      "rata": 2.85,
+      "sharpe": 1.7,
+      "total": 72.4
      },
      {
       "batas": 1,
       "n": 67,
-      "rata": 2.58,
-      "sharpe": 1.07,
-      "total": 40.9
+      "rata": 2.22,
+      "sharpe": 1.35,
+      "total": 45.0
      }
     ],
     "strategi": [
@@ -876,72 +876,49 @@
     ],
     "pendatang": {
      "tembus_dasar": {
-      "n": 68,
-      "rata": 2.9,
+      "n": 35,
+      "rata": 4.67,
       "masuk": true,
-      "sharpe_gabung": 1.7
+      "sharpe_gabung": 1.73
      },
      "pullback_fib": {
-      "n": 147,
-      "rata": 1.82,
+      "n": 85,
+      "rata": 0.85,
       "masuk": false,
-      "sharpe_gabung": 1.73
+      "sharpe_gabung": 1.65
      }
     },
     "uji": {
-     "n": 194,
+     "n": 133,
      "bulan": 10,
-     "menang": 84.0,
-     "rata": 3.77,
+     "menang": 83.5,
+     "rata": 4.25,
      "median": 7.07,
-     "t": 2.2
+     "t": 2.16
     },
     "uji_lama": {
      "n": 252,
      "bulan": 11,
-     "menang": 81.0,
-     "rata": 2.84,
+     "menang": 81.3,
+     "rata": 2.85,
      "median": 2.08,
-     "t": 1.61
+     "t": 1.67
     }
    },
    "short": {
     "batas": 6,
-    "sharpe": 1.69,
-    "n": 31,
-    "rata": 3.83,
-    "kandidat": [
-     {
-      "batas": 6,
-      "n": 31,
-      "rata": 3.83,
-      "sharpe": 1.69,
-      "total": 25.4
-     },
-     {
-      "batas": 1,
-      "n": 31,
-      "rata": 3.83,
-      "sharpe": 1.69,
-      "total": 25.4
-     },
-     {
-      "batas": -1,
-      "n": 30,
-      "rata": 3.51,
-      "sharpe": 1.55,
-      "total": 22.1
-     }
-    ],
+    "sharpe": null,
+    "n": 29,
+    "rata": null,
+    "kandidat": [],
     "strategi": [
      "pantul_fib"
     ],
     "pendatang": {
      "awal_stage4": {
-      "n": 496,
-      "rata": 0.99,
-      "masuk": false,
-      "sharpe_gabung": 0.67
+      "n": 485,
+      "rata": 1.03,
+      "masuk": false
      },
      "jebol_puncak": {
       "n": 17,
@@ -949,77 +926,244 @@
       "masuk": false
      },
      "radar_turun": {
-      "n": 42,
-      "rata": -1.16,
+      "n": 39,
+      "rata": -1.76,
       "masuk": false
      }
     },
     "uji": {
-     "n": 23,
+     "n": 24,
      "bulan": 8,
-     "menang": 73.9,
-     "rata": 1.13,
+     "menang": 75.0,
+     "rata": 1.15,
      "median": 1.82,
-     "t": 0.41
+     "t": 0.44
     },
     "uji_lama": {
-     "n": 23,
+     "n": 24,
      "bulan": 8,
-     "menang": 73.9,
-     "rata": 1.13,
+     "menang": 75.0,
+     "rata": 1.15,
      "median": 1.82,
-     "t": 0.41
+     "t": 0.44
     }
    }
   },
   "2025": {
    "long": {
     "batas": 3,
-    "sharpe": 1.47,
-    "n": 310,
-    "rata": 3.3,
+    "sharpe": 1.45,
+    "n": 304,
+    "rata": 3.36,
     "kandidat": [
      {
       "batas": 6,
-      "n": 696,
-      "rata": 1.66,
-      "sharpe": 1.19,
-      "total": 216.3
+      "n": 680,
+      "rata": 1.78,
+      "sharpe": 1.21,
+      "total": 225.1
      },
      {
       "batas": 5,
-      "n": 679,
-      "rata": 1.77,
-      "sharpe": 1.24,
-      "total": 235.6
+      "n": 662,
+      "rata": 1.89,
+      "sharpe": 1.25,
+      "total": 238.9
      },
      {
       "batas": 4,
-      "n": 489,
-      "rata": 2.45,
-      "sharpe": 1.33,
-      "total": 251.5
+      "n": 476,
+      "rata": 2.48,
+      "sharpe": 1.3,
+      "total": 240.1
      },
      {
       "batas": 3,
-      "n": 310,
-      "rata": 3.3,
-      "sharpe": 1.47,
-      "total": 224.8
+      "n": 304,
+      "rata": 3.36,
+      "sharpe": 1.45,
+      "total": 224.6
      },
      {
       "batas": 2,
-      "n": 184,
-      "rata": 3.94,
-      "sharpe": 1.37,
-      "total": 107.3
+      "n": 185,
+      "rata": 4.03,
+      "sharpe": 1.44,
+      "total": 119.3
      },
      {
       "batas": 1,
-      "n": 113,
-      "rata": 3.76,
-      "sharpe": 1.06,
-      "total": 60.1
+      "n": 127,
+      "rata": 4.06,
+      "sharpe": 1.32,
+      "total": 73.2
+     }
+    ],
+    "strategi": [
+     "radar_naik",
+     "awal_stage2",
+     "tembus_dasar"
+    ],
+    "pendatang": {
+     "tembus_dasar": {
+      "n": 74,
+      "rata": 2.29,
+      "masuk": true,
+      "sharpe_gabung": 1.51
+     },
+     "pullback_fib": {
+      "n": 209,
+      "rata": 0.76,
+      "masuk": false,
+      "sharpe_gabung": 1.29
+     }
+    },
+    "uji": {
+     "n": 71,
+     "bulan": 8,
+     "menang": 62.0,
+     "rata": -1.65,
+     "median": 2.08,
+     "t": -0.95
+    },
+    "uji_lama": {
+     "n": 103,
+     "bulan": 8,
+     "menang": 63.1,
+     "rata": -1.62,
+     "median": 2.08,
+     "t": -1.21
+    }
+   },
+   "short": {
+    "batas": 6,
+    "sharpe": 1.0,
+    "n": 53,
+    "rata": 2.26,
+    "kandidat": [
+     {
+      "batas": 6,
+      "n": 53,
+      "rata": 2.26,
+      "sharpe": 1.0,
+      "total": 20.2
+     },
+     {
+      "batas": 1,
+      "n": 53,
+      "rata": 2.26,
+      "sharpe": 1.0,
+      "total": 20.2
+     },
+     {
+      "batas": -1,
+      "n": 46,
+      "rata": 1.14,
+      "sharpe": 0.65,
+      "total": 9.8
+     },
+     {
+      "batas": -2,
+      "n": 38,
+      "rata": 0.93,
+      "sharpe": 0.44,
+      "total": 6.2
+     },
+     {
+      "batas": -3,
+      "n": 37,
+      "rata": 0.9,
+      "sharpe": 0.41,
+      "total": 5.8
+     }
+    ],
+    "strategi": [
+     "pantul_fib"
+    ],
+    "pendatang": {
+     "awal_stage4": {
+      "n": 641,
+      "rata": 0.03,
+      "masuk": false,
+      "sharpe_gabung": -0.03
+     },
+     "jebol_puncak": {
+      "n": 35,
+      "rata": -0.34,
+      "masuk": false
+     },
+     "radar_turun": {
+      "n": 43,
+      "rata": -1.72,
+      "masuk": false
+     }
+    },
+    "uji": {
+     "n": 135,
+     "bulan": 9,
+     "menang": 91.9,
+     "rata": 3.52,
+     "median": 1.91,
+     "t": 8.22
+    },
+    "uji_lama": {
+     "n": 135,
+     "bulan": 9,
+     "menang": 91.9,
+     "rata": 3.52,
+     "median": 1.91,
+     "t": 8.22
+    }
+   }
+  },
+  "2026": {
+   "long": {
+    "batas": 3,
+    "sharpe": 1.21,
+    "n": 375,
+    "rata": 2.41,
+    "kandidat": [
+     {
+      "batas": 6,
+      "n": 783,
+      "rata": 1.33,
+      "sharpe": 0.99,
+      "total": 199.3
+     },
+     {
+      "batas": 5,
+      "n": 764,
+      "rata": 1.44,
+      "sharpe": 1.04,
+      "total": 216.5
+     },
+     {
+      "batas": 4,
+      "n": 558,
+      "rata": 1.9,
+      "sharpe": 1.11,
+      "total": 236.6
+     },
+     {
+      "batas": 3,
+      "n": 375,
+      "rata": 2.41,
+      "sharpe": 1.21,
+      "total": 220.7
+     },
+     {
+      "batas": 2,
+      "n": 230,
+      "rata": 3.4,
+      "sharpe": 1.23,
+      "total": 132.9
+     },
+     {
+      "batas": 1,
+      "n": 160,
+      "rata": 3.47,
+      "sharpe": 1.11,
+      "total": 85.6
      }
     ],
     "strategi": [
@@ -1028,241 +1172,75 @@
     ],
     "pendatang": {
      "tembus_dasar": {
-      "n": 76,
-      "rata": 2.29,
+      "n": 79,
+      "rata": 2.09,
       "masuk": false,
-      "sharpe_gabung": 1.49
+      "sharpe_gabung": 1.24
      },
      "pullback_fib": {
-      "n": 214,
-      "rata": 0.73,
+      "n": 249,
+      "rata": 0.53,
       "masuk": false,
-      "sharpe_gabung": 1.19
+      "sharpe_gabung": 0.84
      }
     },
     "uji": {
-     "n": 73,
-     "bulan": 8,
-     "menang": 63.0,
-     "rata": -1.55,
+     "n": 86,
+     "bulan": 7,
+     "menang": 77.9,
+     "rata": 2.5,
      "median": 2.08,
-     "t": -0.89
+     "t": 1.22
     },
     "uji_lama": {
-     "n": 105,
-     "bulan": 8,
-     "menang": 63.8,
-     "rata": -1.55,
+     "n": 175,
+     "bulan": 7,
+     "menang": 74.3,
+     "rata": 1.44,
      "median": 2.08,
-     "t": -1.15
+     "t": 1.0
     }
    },
    "short": {
     "batas": 6,
-    "sharpe": 1.15,
-    "n": 54,
-    "rata": 2.68,
+    "sharpe": 0.95,
+    "n": 188,
+    "rata": 3.16,
     "kandidat": [
      {
       "batas": 6,
-      "n": 54,
-      "rata": 2.68,
-      "sharpe": 1.15,
-      "total": 26.2
+      "n": 188,
+      "rata": 3.16,
+      "sharpe": 0.95,
+      "total": 35.4
      },
      {
       "batas": 1,
-      "n": 54,
-      "rata": 2.68,
-      "sharpe": 1.15,
-      "total": 26.2
-     },
-     {
-      "batas": -1,
-      "n": 46,
-      "rata": 1.64,
-      "sharpe": 0.78,
-      "total": 14.9
-     },
-     {
-      "batas": -2,
-      "n": 39,
-      "rata": 1.55,
-      "sharpe": 0.64,
-      "total": 11.5
-     },
-     {
-      "batas": -3,
-      "n": 37,
-      "rata": 1.92,
-      "sharpe": 0.78,
-      "total": 13.9
-     }
-    ],
-    "strategi": [
-     "pantul_fib"
-    ],
-    "pendatang": {
-     "awal_stage4": {
-      "n": 653,
-      "rata": 0.02,
-      "masuk": false,
-      "sharpe_gabung": 0.12
-     },
-     "jebol_puncak": {
-      "n": 36,
-      "rata": -0.68,
-      "masuk": false
-     },
-     "radar_turun": {
-      "n": 46,
-      "rata": -1.18,
-      "masuk": false
-     }
-    },
-    "uji": {
-     "n": 133,
-     "bulan": 9,
-     "menang": 91.7,
-     "rata": 3.57,
-     "median": 1.91,
-     "t": 7.74
-    },
-    "uji_lama": {
-     "n": 133,
-     "bulan": 9,
-     "menang": 91.7,
-     "rata": 3.57,
-     "median": 1.91,
-     "t": 7.74
-    }
-   }
-  },
-  "2026": {
-   "long": {
-    "batas": 4,
-    "sharpe": 1.17,
-    "n": 575,
-    "rata": 1.9,
-    "kandidat": [
-     {
-      "batas": 6,
-      "n": 801,
-      "rata": 1.24,
-      "sharpe": 1.03,
-      "total": 212.2
-     },
-     {
-      "batas": 5,
-      "n": 783,
-      "rata": 1.35,
-      "sharpe": 1.05,
-      "total": 229.4
-     },
-     {
-      "batas": 4,
-      "n": 575,
-      "rata": 1.9,
-      "sharpe": 1.17,
-      "total": 265.6
-     },
-     {
-      "batas": 3,
-      "n": 383,
-      "rata": 2.38,
-      "sharpe": 1.27,
-      "total": 234.5
-     },
-     {
-      "batas": 2,
-      "n": 231,
-      "rata": 3.38,
-      "sharpe": 1.23,
-      "total": 127.6
-     },
-     {
-      "batas": 1,
-      "n": 147,
+      "n": 185,
       "rata": 3.18,
-      "sharpe": 0.94,
-      "total": 72.3
-     }
-    ],
-    "strategi": [
-     "radar_naik",
-     "awal_stage2",
-     "tembus_dasar"
-    ],
-    "pendatang": {
-     "tembus_dasar": {
-      "n": 143,
-      "rata": 1.91,
-      "masuk": true,
-      "sharpe_gabung": 1.28
-     },
-     "pullback_fib": {
-      "n": 374,
-      "rata": -0.22,
-      "masuk": false
-     }
-    },
-    "uji": {
-     "n": 101,
-     "bulan": 7,
-     "menang": 80.2,
-     "rata": 2.6,
-     "median": 2.08,
-     "t": 1.82
-    },
-    "uji_lama": {
-     "n": 166,
-     "bulan": 7,
-     "menang": 76.5,
-     "rata": 1.78,
-     "median": 2.08,
-     "t": 1.5
-    }
-   },
-   "short": {
-    "batas": 6,
-    "sharpe": 1.07,
-    "n": 187,
-    "rata": 3.31,
-    "kandidat": [
-     {
-      "batas": 6,
-      "n": 187,
-      "rata": 3.31,
-      "sharpe": 1.07,
-      "total": 42.0
-     },
-     {
-      "batas": 1,
-      "n": 184,
-      "rata": 3.33,
-      "sharpe": 1.03,
-      "total": 40.4
+      "sharpe": 0.92,
+      "total": 33.8
      },
      {
       "batas": -1,
-      "n": 176,
-      "rata": 3.09,
-      "sharpe": 0.78,
-      "total": 27.8
+      "n": 178,
+      "rata": 2.93,
+      "sharpe": 0.68,
+      "total": 22.3
      },
      {
       "batas": -2,
-      "n": 168,
-      "rata": 3.07,
-      "sharpe": 0.62,
-      "total": 20.9
+      "n": 169,
+      "rata": 2.91,
+      "sharpe": 0.49,
+      "total": 15.2
      },
      {
       "batas": -3,
-      "n": 136,
-      "rata": 2.63,
-      "sharpe": 0.97,
-      "total": 31.3
+      "n": 139,
+      "rata": 2.32,
+      "sharpe": 0.75,
+      "total": 21.9
      }
     ],
     "strategi": [
@@ -1270,18 +1248,19 @@
     ],
     "pendatang": {
      "awal_stage4": {
-      "n": 965,
-      "rata": -0.07,
-      "masuk": false
+      "n": 952,
+      "rata": 0.0,
+      "masuk": false,
+      "sharpe_gabung": 0.02
      },
      "jebol_puncak": {
-      "n": 55,
-      "rata": -1.26,
+      "n": 54,
+      "rata": -1.05,
       "masuk": false
      },
      "radar_turun": {
-      "n": 57,
-      "rata": -1.26,
+      "n": 54,
+      "rata": -1.69,
       "masuk": false
      }
     },
@@ -1319,48 +1298,48 @@
     "alasan": "t 1.55 < 2.0"
    },
    "awal_stage2": {
-    "n": 156,
+    "n": 148,
     "bulan": 17,
-    "menang": 75.6,
-    "rata": 1.15,
+    "menang": 76.4,
+    "rata": 1.32,
     "median": 7.07,
-    "t": 1.44,
+    "t": 1.67,
     "skor_batas": -1,
     "rs": false,
     "aktif": false,
-    "alasan": "t 1.44 < 2.0"
+    "alasan": "t 1.67 < 2.0"
    },
    "tembus_dasar": {
     "aktif": false,
     "alasan": "sinyal latih kurang / rata-rata tidak positif"
    },
    "pullback_fib": {
-    "n": 189,
-    "bulan": 22,
-    "menang": 77.2,
-    "rata": 2.19,
+    "n": 182,
+    "bulan": 23,
+    "menang": 76.4,
+    "rata": 2.1,
     "median": 2.08,
-    "t": 1.43,
+    "t": 1.32,
     "skor_batas": -4,
     "rs": false,
     "aktif": false,
-    "alasan": "t 1.43 < 2.0"
+    "alasan": "t 1.32 < 2.0"
    },
    "pantul_fib": {
     "aktif": false,
     "alasan": "sinyal latih kurang / rata-rata tidak positif"
    },
    "awal_stage4": {
-    "n": 287,
+    "n": 285,
     "bulan": 15,
-    "menang": 79.1,
-    "rata": 1.01,
+    "menang": 79.3,
+    "rata": 1.07,
     "median": 2.03,
-    "t": 1.4,
+    "t": 1.49,
     "skor_batas": -4,
     "rs": false,
     "aktif": false,
-    "alasan": "t 1.4 < 2.0"
+    "alasan": "t 1.49 < 2.0"
    },
    "jebol_puncak": {
     "aktif": false,
@@ -1373,83 +1352,68 @@
   },
   "2024": {
    "radar_naik": {
-    "n": 153,
+    "n": 152,
     "bulan": 30,
-    "menang": 71.9,
-    "rata": 1.28,
+    "menang": 73.7,
+    "rata": 1.54,
     "median": 2.08,
-    "t": 1.24,
+    "t": 1.55,
     "skor_batas": -2,
     "rs": false,
     "aktif": false,
-    "alasan": "t 1.24 < 2.0"
+    "alasan": "t 1.55 < 2.0"
    },
    "awal_stage2": {
-    "n": 362,
-    "bulan": 30,
-    "menang": 71.3,
-    "rata": 0.04,
+    "n": 343,
+    "bulan": 28,
+    "menang": 72.3,
+    "rata": 0.24,
     "median": 2.08,
-    "t": 0.07,
-    "skor_batas": -3,
+    "t": 0.37,
+    "skor_batas": -2,
     "rs": false,
     "aktif": false,
-    "alasan": "t 0.07 < 2.0"
+    "alasan": "t 0.37 < 2.0"
    },
    "tembus_dasar": {
-    "n": 62,
-    "bulan": 14,
-    "menang": 82.3,
-    "rata": 2.0,
+    "n": 99,
+    "bulan": 15,
+    "menang": 79.8,
+    "rata": 1.56,
     "median": 2.08,
-    "t": 2.34,
+    "t": 1.85,
     "skor_batas": -4,
-    "rs": true,
-    "aktif": true,
-    "uji": {
-     "n": 23,
-     "bulan": 7,
-     "menang": 73.9,
-     "rata": -0.08,
-     "median": 2.08,
-     "t": -0.05
-    }
+    "rs": false,
+    "aktif": false,
+    "alasan": "t 1.85 < 2.0"
    },
    "pullback_fib": {
-    "n": 124,
+    "n": 116,
     "bulan": 13,
-    "menang": 83.1,
-    "rata": 2.54,
+    "menang": 84.5,
+    "rata": 2.8,
     "median": 2.08,
-    "t": 3.12,
+    "t": 3.23,
     "skor_batas": 4,
     "rs": false,
     "aktif": true,
     "uji": {
-     "n": 81,
+     "n": 82,
      "bulan": 7,
-     "menang": 34.6,
-     "rata": -6.39,
+     "menang": 37.8,
+     "rata": -5.93,
      "median": -12.37,
-     "t": -3.37
+     "t": -2.97
     }
    },
    "pantul_fib": {
-    "n": 55,
-    "bulan": 20,
-    "menang": 74.5,
-    "rata": 0.12,
-    "median": 1.94,
-    "t": 0.07,
-    "skor_batas": 1,
-    "rs": false,
     "aktif": false,
-    "alasan": "t 0.07 < 2.0"
+    "alasan": "sinyal latih kurang / rata-rata tidak positif"
    },
    "awal_stage4": {
-    "n": 566,
-    "bulan": 35,
-    "menang": 77.2,
+    "n": 550,
+    "bulan": 33,
+    "menang": 77.1,
     "rata": 0.53,
     "median": 2.02,
     "t": 0.94,
@@ -1469,64 +1433,64 @@
   },
   "2025": {
    "radar_naik": {
-    "n": 294,
+    "n": 292,
     "bulan": 44,
-    "menang": 73.8,
-    "rata": 1.97,
+    "menang": 74.3,
+    "rata": 2.05,
     "median": 2.08,
-    "t": 1.56,
+    "t": 1.63,
     "skor_batas": -3,
     "rs": false,
     "aktif": false,
-    "alasan": "t 1.56 < 2.0"
+    "alasan": "t 1.63 < 2.0"
    },
    "awal_stage2": {
-    "n": 605,
+    "n": 590,
     "bulan": 47,
-    "menang": 73.2,
-    "rata": 0.41,
+    "menang": 73.7,
+    "rata": 0.49,
     "median": 2.08,
-    "t": 0.62,
+    "t": 0.76,
     "skor_batas": -6,
     "rs": false,
     "aktif": false,
-    "alasan": "t 0.62 < 2.0"
+    "alasan": "t 0.76 < 2.0"
    },
    "tembus_dasar": {
-    "n": 183,
-    "bulan": 27,
-    "menang": 77.6,
-    "rata": 1.29,
+    "n": 176,
+    "bulan": 25,
+    "menang": 77.3,
+    "rata": 1.25,
     "median": 2.08,
     "t": 1.86,
-    "skor_batas": -6,
+    "skor_batas": -5,
     "rs": false,
     "aktif": false,
     "alasan": "t 1.86 < 2.0"
    },
    "pullback_fib": {
-    "n": 463,
+    "n": 451,
     "bulan": 38,
-    "menang": 70.2,
-    "rata": 0.05,
+    "menang": 70.3,
+    "rata": 0.08,
     "median": 2.08,
-    "t": 0.04,
+    "t": 0.08,
     "skor_batas": 0,
     "rs": false,
     "aktif": false,
-    "alasan": "t 0.04 < 2.0"
+    "alasan": "t 0.08 < 2.0"
    },
    "pantul_fib": {
     "n": 45,
     "bulan": 19,
     "menang": 84.4,
-    "rata": 1.86,
+    "rata": 1.35,
     "median": 1.94,
-    "t": 1.71,
+    "t": 1.51,
     "skor_batas": -2,
     "rs": false,
     "aktif": false,
-    "alasan": "t 1.71 < 2.0"
+    "alasan": "t 1.51 < 2.0"
    },
    "awal_stage4": {
     "aktif": false,
@@ -1543,60 +1507,60 @@
   },
   "2026": {
    "radar_naik": {
-    "n": 394,
+    "n": 392,
     "bulan": 53,
-    "menang": 70.1,
-    "rata": 0.88,
+    "menang": 70.2,
+    "rata": 0.91,
     "median": 2.08,
-    "t": 0.8,
+    "t": 0.83,
     "skor_batas": -3,
     "rs": false,
     "aktif": false,
-    "alasan": "t 0.8 < 2.0"
+    "alasan": "t 0.83 < 2.0"
    },
    "awal_stage2": {
-    "n": 714,
+    "n": 700,
     "bulan": 59,
-    "menang": 72.8,
-    "rata": 0.29,
+    "menang": 73.3,
+    "rata": 0.36,
     "median": 2.08,
-    "t": 0.5,
+    "t": 0.63,
     "skor_batas": -6,
     "rs": false,
     "aktif": false,
-    "alasan": "t 0.5 < 2.0"
+    "alasan": "t 0.63 < 2.0"
    },
    "tembus_dasar": {
-    "n": 214,
-    "bulan": 34,
-    "menang": 77.1,
-    "rata": 1.16,
+    "n": 208,
+    "bulan": 32,
+    "menang": 76.9,
+    "rata": 1.12,
     "median": 2.08,
-    "t": 1.87,
-    "skor_batas": -6,
+    "t": 1.88,
+    "skor_batas": -5,
     "rs": false,
     "aktif": false,
-    "alasan": "t 1.87 < 2.0"
+    "alasan": "t 1.88 < 2.0"
    },
    "pullback_fib": {
-    "n": 470,
+    "n": 458,
     "bulan": 39,
-    "menang": 71.1,
-    "rata": 0.09,
+    "menang": 71.4,
+    "rata": 0.16,
     "median": 2.08,
-    "t": 0.09,
+    "t": 0.16,
     "skor_batas": 1,
     "rs": false,
     "aktif": false,
-    "alasan": "t 0.09 < 2.0"
+    "alasan": "t 0.16 < 2.0"
    },
    "pantul_fib": {
-    "n": 132,
-    "bulan": 14,
+    "n": 133,
+    "bulan": 13,
     "menang": 91.7,
-    "rata": 3.89,
+    "rata": 3.68,
     "median": 1.91,
-    "t": 13.34,
+    "t": 12.3,
     "skor_batas": -2,
     "rs": true,
     "aktif": true,
@@ -1618,193 +1582,193 @@
     "alasan": "sinyal latih kurang / rata-rata tidak positif"
    },
    "radar_turun": {
-    "n": 95,
-    "bulan": 42,
-    "menang": 68.4,
-    "rata": 0.1,
+    "n": 91,
+    "bulan": 41,
+    "menang": 67.0,
+    "rata": 0.02,
     "median": 1.94,
-    "t": 0.1,
+    "t": 0.02,
     "skor_batas": 6,
     "rs": false,
     "aktif": false,
-    "alasan": "t 0.1 < 2.0"
+    "alasan": "t 0.02 < 2.0"
    }
   }
  },
  "oos": {
   "dari": "2023-01-01",
-  "sampai": "2026-10-14",
+  "sampai": "2026-10-31",
   "portofolio": {
    "Model LAMA (aturan tetap BTC MA50)": {
-    "total": 131.1,
-    "total_min": 71.8,
-    "total_maks": 232.3,
-    "cagr": 24.2,
+    "total": 112.8,
+    "total_min": 63.7,
+    "total_maks": 178.8,
+    "cagr": 21.3,
     "maxdd": -25.4,
-    "sharpe": 0.8,
+    "sharpe": 0.72,
     "per_tahun": {
-     "2023": 25.9,
-     "2024": 21.4,
-     "2025": 10.6,
-     "2026": 35.0
+     "2023": 26.9,
+     "2024": 22.1,
+     "2025": 9.2,
+     "2026": 27.6
     },
-    "transaksi": 522,
-    "menang": 74.5,
-    "rata": 0.94,
-    "terisi": 82.0,
+    "transaksi": 525,
+    "menang": 73.9,
+    "rata": 0.86,
+    "terisi": 81.0,
     "kandidat": 998
    },
    "Model BARU (aturan lama + batas skor pasar)": {
-    "total": 183.9,
-    "total_min": 120.3,
-    "total_maks": 275.0,
-    "cagr": 31.0,
-    "maxdd": -23.9,
-    "sharpe": 1.04,
+    "total": 169.4,
+    "total_min": 107.8,
+    "total_maks": 236.8,
+    "cagr": 28.8,
+    "maxdd": -21.6,
+    "sharpe": 1.05,
     "per_tahun": {
-     "2023": 25.9,
-     "2024": 36.0,
-     "2025": 16.0,
-     "2026": 38.3
+     "2023": 26.9,
+     "2024": 39.0,
+     "2025": 14.2,
+     "2026": 31.1
     },
-    "transaksi": 442,
-    "menang": 76.1,
+    "transaksi": 424,
+    "menang": 75.8,
     "rata": 1.32,
-    "terisi": 79.0,
-    "kandidat": 843
+    "terisi": 78.0,
+    "kandidat": 758
    },
    "Model BARU + strategi pendatang": {
-    "total": 224.6,
-    "total_min": 130.3,
-    "total_maks": 354.9,
-    "cagr": 35.6,
-    "maxdd": -23.9,
-    "sharpe": 1.14,
+    "total": 163.4,
+    "total_min": 96.8,
+    "total_maks": 263.2,
+    "cagr": 28.1,
+    "maxdd": -21.6,
+    "sharpe": 0.98,
     "per_tahun": {
-     "2023": 25.9,
-     "2024": 51.4,
-     "2025": 16.0,
-     "2026": 45.0
+     "2023": 26.9,
+     "2024": 42.9,
+     "2025": 9.6,
+     "2026": 31.1
     },
-    "transaksi": 470,
-    "menang": 76.7,
-    "rata": 1.4,
-    "terisi": 79.0,
-    "kandidat": 969
+    "transaksi": 435,
+    "menang": 75.7,
+    "rata": 1.25,
+    "terisi": 78.0,
+    "kandidat": 802
    },
    "LAMA — hanya beli": {
-    "total": 80.4,
-    "total_min": 34.4,
-    "total_maks": 137.0,
-    "cagr": 16.5,
-    "maxdd": -24.4,
-    "sharpe": 0.55,
+    "total": 65.7,
+    "total_min": 31.9,
+    "total_maks": 102.2,
+    "cagr": 13.8,
+    "maxdd": -25.4,
+    "sharpe": 0.48,
     "per_tahun": {
-     "2023": 22.2,
-     "2024": 22.9,
-     "2025": -1.9,
-     "2026": 20.9
+     "2023": 23.9,
+     "2024": 22.8,
+     "2025": -3.8,
+     "2026": 14.6
     },
-    "transaksi": 427,
-    "menang": 72.8,
-    "rata": 0.86,
+    "transaksi": 431,
+    "menang": 72.2,
+    "rata": 0.75,
     "terisi": 54.0,
-    "kandidat": 790
+    "kandidat": 788
    },
    "BARU — hanya beli": {
-    "total": 119.7,
-    "total_min": 71.6,
-    "total_maks": 167.5,
-    "cagr": 22.5,
-    "maxdd": -23.1,
+    "total": 108.6,
+    "total_min": 70.2,
+    "total_maks": 145.8,
+    "cagr": 20.7,
+    "maxdd": -20.8,
     "sharpe": 0.77,
     "per_tahun": {
-     "2023": 22.2,
-     "2024": 37.2,
-     "2025": 1.5,
-     "2026": 25.2
+     "2023": 23.9,
+     "2024": 40.2,
+     "2025": -1.3,
+     "2026": 18.9
     },
-    "transaksi": 348,
-    "menang": 74.5,
-    "rata": 1.3,
+    "transaksi": 330,
+    "menang": 74.0,
+    "rata": 1.28,
     "terisi": 51.0,
-    "kandidat": 635
+    "kandidat": 548
    },
    "LAMA — hanya jual dulu (short)": {
-    "total": 27.9,
-    "total_min": 14.7,
+    "total": 28.0,
+    "total_min": 16.5,
     "total_maks": 42.8,
     "cagr": 6.5,
-    "maxdd": -7.4,
-    "sharpe": 0.89,
+    "maxdd": -7.1,
+    "sharpe": 0.88,
     "per_tahun": {
-     "2023": 4.3,
-     "2024": 0.6,
-     "2025": 12.1,
+     "2023": 3.9,
+     "2024": 1.0,
+     "2025": 12.6,
      "2026": 9.9
     },
-    "transaksi": 100,
+    "transaksi": 99,
     "menang": 80.8,
-    "rata": 1.33,
-    "terisi": 35.0,
-    "kandidat": 208
+    "rata": 1.36,
+    "terisi": 34.0,
+    "kandidat": 210
    },
    "BARU — hanya jual dulu (short)": {
-    "total": 27.9,
-    "total_min": 14.7,
+    "total": 28.0,
+    "total_min": 16.5,
     "total_maks": 42.8,
     "cagr": 6.5,
-    "maxdd": -7.4,
-    "sharpe": 0.89,
+    "maxdd": -7.1,
+    "sharpe": 0.88,
     "per_tahun": {
-     "2023": 4.3,
-     "2024": 0.6,
-     "2025": 12.1,
+     "2023": 3.9,
+     "2024": 1.0,
+     "2025": 12.6,
      "2026": 9.9
     },
-    "transaksi": 100,
+    "transaksi": 99,
     "menang": 80.8,
-    "rata": 1.33,
-    "terisi": 35.0,
-    "kandidat": 208
+    "rata": 1.36,
+    "terisi": 34.0,
+    "kandidat": 210
    },
    "Percobaan 1 (ambang skor per strategi, syarat t ≥ 2) — gagal": {
-    "total": -30.7,
-    "total_min": -37.4,
+    "total": -30.3,
+    "total_min": -35.7,
     "total_maks": -21.0,
-    "cagr": -9.0,
-    "maxdd": -32.3,
-    "sharpe": -0.77,
+    "cagr": -8.8,
+    "maxdd": -30.3,
+    "sharpe": -0.95,
     "per_tahun": {
      "2023": 0.0,
-     "2024": -30.2,
+     "2024": -29.9,
      "2025": 0.0,
      "2026": -0.7
     },
-    "transaksi": 61,
-    "menang": 55.0,
-    "rata": -2.8,
-    "terisi": 10.0,
-    "kandidat": 105
+    "transaksi": 43,
+    "menang": 48.2,
+    "rata": -3.93,
+    "terisi": 8.0,
+    "kandidat": 83
    },
    "Tanpa filter pasar (3 strategi live, semua kondisi)": {
-    "total": 8.2,
-    "total_min": -20.3,
-    "total_maks": 82.0,
-    "cagr": 2.1,
-    "maxdd": -41.1,
-    "sharpe": 0.1,
+    "total": -1.8,
+    "total_min": -34.6,
+    "total_maks": 48.8,
+    "cagr": -0.5,
+    "maxdd": -43.0,
+    "sharpe": 0.01,
     "per_tahun": {
-     "2023": -9.0,
-     "2024": 14.3,
-     "2025": -17.0,
-     "2026": 21.9
+     "2023": -2.0,
+     "2024": 19.8,
+     "2025": -22.4,
+     "2026": 4.4
     },
-    "transaksi": 716,
-    "menang": 70.7,
-    "rata": 0.19,
-    "terisi": 95.0,
-    "kandidat": 1514
+    "transaksi": 729,
+    "menang": 70.4,
+    "rata": 0.12,
+    "terisi": 94.0,
+    "kandidat": 1524
    }
   },
   "per_sinyal": {
@@ -1814,375 +1778,375 @@
     "menang": 76.6,
     "rata": 1.37,
     "median": 2.08,
-    "t": 1.9
+    "t": 1.91
    },
    "Model BARU (aturan lama + batas skor pasar)": {
-    "n": 843,
+    "n": 758,
     "bulan": 46,
-    "menang": 77.8,
-    "rata": 1.66,
+    "menang": 77.3,
+    "rata": 1.62,
+    "median": 2.08,
+    "t": 2.11
+   },
+   "Model BARU + strategi pendatang": {
+    "n": 802,
+    "bulan": 46,
+    "menang": 77.1,
+    "rata": 1.53,
     "median": 2.08,
     "t": 2.18
    },
-   "Model BARU + strategi pendatang": {
-    "n": 969,
-    "bulan": 46,
-    "menang": 77.5,
-    "rata": 1.61,
-    "median": 2.08,
-    "t": 2.37
-   },
    "LAMA — hanya beli": {
-    "n": 790,
+    "n": 788,
     "bulan": 36,
-    "menang": 74.1,
+    "menang": 74.0,
     "rata": 1.07,
     "median": 2.08,
     "t": 1.22
    },
    "BARU — hanya beli": {
-    "n": 635,
+    "n": 548,
     "bulan": 35,
-    "menang": 75.1,
-    "rata": 1.38,
+    "menang": 73.9,
+    "rata": 1.28,
     "median": 2.08,
-    "t": 1.42
+    "t": 1.3
    },
    "LAMA — hanya jual dulu (short)": {
-    "n": 208,
+    "n": 210,
     "bulan": 27,
-    "menang": 86.1,
-    "rata": 2.53,
+    "menang": 86.2,
+    "rata": 2.5,
     "median": 1.91,
-    "t": 2.81
+    "t": 2.85
    },
    "BARU — hanya jual dulu (short)": {
-    "n": 208,
+    "n": 210,
     "bulan": 27,
-    "menang": 86.1,
-    "rata": 2.53,
+    "menang": 86.2,
+    "rata": 2.5,
     "median": 1.91,
-    "t": 2.81
+    "t": 2.85
    },
    "Percobaan 1 (ambang skor per strategi, syarat t ≥ 2) — gagal": {
-    "n": 105,
-    "bulan": 10,
-    "menang": 42.9,
-    "rata": -4.98,
+    "n": 83,
+    "bulan": 8,
+    "menang": 37.3,
+    "rata": -5.9,
     "median": -12.37,
-    "t": -2.16
+    "t": -3.01
    },
    "Tanpa filter pasar (3 strategi live, semua kondisi)": {
-    "n": 1514,
+    "n": 1524,
     "bulan": 46,
     "menang": 70.7,
-    "rata": 0.17,
+    "rata": 0.15,
     "median": 2.08,
-    "t": 0.28
+    "t": 0.25
    }
   },
   "portofolio_10": {
    "Model LAMA (aturan tetap BTC MA50)": {
-    "total": 94.9,
-    "total_min": 77.2,
-    "total_maks": 123.1,
-    "cagr": 18.8,
-    "maxdd": -21.6,
-    "sharpe": 0.74,
+    "total": 90.9,
+    "total_min": 68.9,
+    "total_maks": 114.9,
+    "cagr": 18.0,
+    "maxdd": -18.8,
+    "sharpe": 0.72,
     "per_tahun": {
-     "2023": 9.8,
-     "2024": 37.1,
-     "2025": 6.1,
-     "2026": 21.0
+     "2023": 12.9,
+     "2024": 41.8,
+     "2025": 4.3,
+     "2026": 14.4
     },
-    "transaksi": 725,
-    "menang": 74.9,
-    "rata": 1.05,
+    "transaksi": 728,
+    "menang": 74.7,
+    "rata": 1.01,
     "terisi": 83.0,
     "kandidat": 998
    },
    "Model BARU (aturan lama + batas skor pasar)": {
-    "total": 111.0,
-    "total_min": 94.0,
-    "total_maks": 131.0,
-    "cagr": 21.3,
-    "maxdd": -21.6,
+    "total": 96.0,
+    "total_min": 77.6,
+    "total_maks": 115.6,
+    "cagr": 18.8,
+    "maxdd": -18.8,
     "sharpe": 0.91,
     "per_tahun": {
-     "2023": 9.8,
-     "2024": 43.7,
-     "2025": 9.4,
-     "2026": 21.6
+     "2023": 12.9,
+     "2024": 39.2,
+     "2025": 7.7,
+     "2026": 15.3
     },
-    "transaksi": 604,
-    "menang": 76.3,
-    "rata": 1.37,
+    "transaksi": 566,
+    "menang": 75.7,
+    "rata": 1.31,
     "terisi": 80.0,
-    "kandidat": 843
+    "kandidat": 758
    },
    "Model BARU + strategi pendatang": {
-    "total": 129.0,
-    "total_min": 104.6,
-    "total_maks": 171.8,
-    "cagr": 23.9,
-    "maxdd": -21.6,
-    "sharpe": 0.99,
+    "total": 97.4,
+    "total_min": 80.7,
+    "total_maks": 118.2,
+    "cagr": 18.9,
+    "maxdd": -18.8,
+    "sharpe": 0.9,
     "per_tahun": {
-     "2023": 9.8,
-     "2024": 50.8,
-     "2025": 9.4,
-     "2026": 25.9
+     "2023": 12.9,
+     "2024": 42.5,
+     "2025": 6.4,
+     "2026": 15.3
     },
-    "transaksi": 655,
-    "menang": 76.8,
-    "rata": 1.39,
-    "terisi": 81.0,
-    "kandidat": 969
+    "transaksi": 584,
+    "menang": 75.9,
+    "rata": 1.29,
+    "terisi": 80.0,
+    "kandidat": 802
    }
   },
   "portofolio_3": {
    "Model LAMA (aturan tetap BTC MA50)": {
-    "total": 168.6,
-    "total_min": 76.4,
-    "total_maks": 292.7,
-    "cagr": 29.1,
-    "maxdd": -34.2,
-    "sharpe": 0.83,
+    "total": 144.1,
+    "total_min": 58.2,
+    "total_maks": 248.5,
+    "cagr": 25.6,
+    "maxdd": -32.4,
+    "sharpe": 0.75,
     "per_tahun": {
-     "2023": 57.0,
-     "2024": 10.0,
-     "2025": 5.2,
-     "2026": 46.9
+     "2023": 51.3,
+     "2024": 9.4,
+     "2025": 6.0,
+     "2026": 38.9
     },
-    "transaksi": 364,
-    "menang": 75.0,
-    "rata": 0.99,
-    "terisi": 81.0,
+    "transaksi": 360,
+    "menang": 74.5,
+    "rata": 0.92,
+    "terisi": 80.0,
     "kandidat": 998
    },
    "Model BARU (aturan lama + batas skor pasar)": {
-    "total": 242.3,
-    "total_min": 113.1,
-    "total_maks": 353.7,
-    "cagr": 37.5,
-    "maxdd": -23.2,
-    "sharpe": 1.08,
+    "total": 201.9,
+    "total_min": 113.9,
+    "total_maks": 338.9,
+    "cagr": 32.6,
+    "maxdd": -20.7,
+    "sharpe": 1.0,
     "per_tahun": {
-     "2023": 57.0,
-     "2024": 29.8,
-     "2025": 7.5,
-     "2026": 52.0
+     "2023": 51.3,
+     "2024": 24.9,
+     "2025": 7.0,
+     "2026": 49.7
     },
-    "transaksi": 311,
-    "menang": 76.4,
-    "rata": 1.35,
+    "transaksi": 299,
+    "menang": 75.6,
+    "rata": 1.29,
     "terisi": 77.0,
-    "kandidat": 843
+    "kandidat": 758
    }
   },
   "berpasangan": {
    "benih": 100,
    "total_lebih_baik": 100,
    "sharpe_lebih_baik": 100,
-   "maxdd_lebih_baik": 53,
-   "selisih_total_median": 48.5
+   "maxdd_lebih_baik": 86,
+   "selisih_total_median": 50.4
   },
   "kepekaan": {
    "6": {
-    "total": 131.1,
-    "total_min": 71.8,
-    "total_maks": 232.3,
-    "cagr": 24.2,
+    "total": 112.8,
+    "total_min": 63.7,
+    "total_maks": 178.8,
+    "cagr": 21.3,
     "maxdd": -25.4,
-    "sharpe": 0.8,
+    "sharpe": 0.72,
     "per_tahun": {
-     "2023": 25.9,
-     "2024": 21.4,
-     "2025": 10.6,
-     "2026": 35.0
+     "2023": 26.9,
+     "2024": 22.1,
+     "2025": 9.2,
+     "2026": 27.6
     },
-    "transaksi": 522,
-    "menang": 74.5,
-    "rata": 0.94,
-    "terisi": 82.0,
+    "transaksi": 525,
+    "menang": 73.9,
+    "rata": 0.86,
+    "terisi": 81.0,
     "kandidat": 998
    },
    "5": {
-    "total": 144.7,
-    "total_min": 89.0,
-    "total_maks": 234.8,
-    "cagr": 26.0,
-    "maxdd": -24.0,
-    "sharpe": 0.86,
+    "total": 123.7,
+    "total_min": 68.7,
+    "total_maks": 169.9,
+    "cagr": 22.9,
+    "maxdd": -25.4,
+    "sharpe": 0.77,
     "per_tahun": {
-     "2023": 29.1,
-     "2024": 22.1,
-     "2025": 10.6,
-     "2026": 37.3
+     "2023": 29.9,
+     "2024": 25.0,
+     "2025": 9.2,
+     "2026": 25.2
     },
-    "transaksi": 518,
-    "menang": 74.6,
-    "rata": 1.01,
-    "terisi": 82.0,
-    "kandidat": 962
+    "transaksi": 519,
+    "menang": 74.0,
+    "rata": 0.92,
+    "terisi": 81.0,
+    "kandidat": 966
    },
    "4": {
-    "total": 189.6,
-    "total_min": 134.9,
-    "total_maks": 270.0,
-    "cagr": 31.6,
-    "maxdd": -20.5,
-    "sharpe": 1.12,
+    "total": 163.6,
+    "total_min": 116.0,
+    "total_maks": 220.1,
+    "cagr": 28.1,
+    "maxdd": -20.2,
+    "sharpe": 0.99,
     "per_tahun": {
-     "2023": 31.1,
-     "2024": 36.0,
-     "2025": 17.1,
-     "2026": 38.3
+     "2023": 30.5,
+     "2024": 35.2,
+     "2025": 13.1,
+     "2026": 30.6
     },
-    "transaksi": 425,
-    "menang": 76.5,
-    "rata": 1.4,
+    "transaksi": 426,
+    "menang": 75.7,
+    "rata": 1.28,
     "terisi": 76.0,
-    "kandidat": 770
+    "kandidat": 772
    },
    "3": {
-    "total": 195.8,
-    "total_min": 147.5,
-    "total_maks": 261.4,
-    "cagr": 32.3,
-    "maxdd": -13.2,
-    "sharpe": 1.27,
+    "total": 182.9,
+    "total_min": 132.5,
+    "total_maks": 231.1,
+    "cagr": 30.4,
+    "maxdd": -14.1,
+    "sharpe": 1.19,
     "per_tahun": {
-     "2023": 38.5,
-     "2024": 36.3,
-     "2025": 16.0,
-     "2026": 34.0
+     "2023": 36.2,
+     "2024": 38.0,
+     "2025": 14.2,
+     "2026": 31.1
     },
-    "transaksi": 349,
-    "menang": 77.9,
-    "rata": 1.69,
+    "transaksi": 358,
+    "menang": 77.2,
+    "rata": 1.61,
     "terisi": 72.0,
-    "kandidat": 598
+    "kandidat": 607
    },
    "2": {
-    "total": 159.5,
-    "total_min": 118.3,
-    "total_maks": 196.2,
-    "cagr": 27.9,
+    "total": 153.2,
+    "total_min": 115.1,
+    "total_maks": 181.8,
+    "cagr": 26.8,
     "maxdd": -12.2,
-    "sharpe": 1.51,
+    "sharpe": 1.41,
     "per_tahun": {
-     "2023": 25.9,
-     "2024": 19.0,
-     "2025": 25.0,
-     "2026": 37.2
+     "2023": 26.8,
+     "2024": 24.8,
+     "2025": 21.6,
+     "2026": 30.8
     },
-    "transaksi": 269,
-    "menang": 79.2,
-    "rata": 1.91,
+    "transaksi": 277,
+    "menang": 79.1,
+    "rata": 1.82,
     "terisi": 65.0,
-    "kandidat": 461
+    "kandidat": 467
    },
    "1": {
-    "total": 101.7,
-    "total_min": 71.4,
-    "total_maks": 128.1,
-    "cagr": 19.9,
-    "maxdd": -15.9,
-    "sharpe": 1.21,
+    "total": 116.8,
+    "total_min": 85.2,
+    "total_maks": 145.7,
+    "cagr": 21.9,
+    "maxdd": -12.2,
+    "sharpe": 1.4,
     "per_tahun": {
-     "2023": 13.9,
-     "2024": 14.4,
-     "2025": 22.6,
+     "2023": 16.7,
+     "2024": 20.4,
+     "2025": 22.9,
      "2026": 26.0
     },
-    "transaksi": 228,
-    "menang": 77.7,
-    "rata": 1.67,
-    "terisi": 61.0,
-    "kandidat": 369
+    "transaksi": 227,
+    "menang": 78.5,
+    "rata": 1.82,
+    "terisi": 59.0,
+    "kandidat": 384
    }
   },
   "btc": {
-   "total": 311.1,
-   "cagr": 44.2,
+   "total": 258.8,
+   "cagr": 38.6,
    "maxdd": -53.0,
-   "sharpe": 0.81,
+   "sharpe": 0.73,
    "per_tahun": {
     "2023": 154.5,
     "2024": 111.8,
     "2025": -7.3,
-    "2026": -23.1
+    "2026": -32.9
    },
    "bulan_rugi": 41.0
   },
   "per_strategi": {
    "radar_naik": {
     "baru": {
-     "n": 217,
-     "bulan": 30,
-     "menang": 71.4,
-     "rata": 2.06,
+     "n": 213,
+     "bulan": 29,
+     "menang": 72.8,
+     "rata": 2.3,
      "median": 2.08,
-     "t": 1.21
+     "t": 1.38
     },
     "baru_b": {
-     "n": 217,
-     "bulan": 30,
-     "menang": 71.4,
-     "rata": 2.06,
+     "n": 213,
+     "bulan": 29,
+     "menang": 72.8,
+     "rata": 2.3,
      "median": 2.08,
-     "t": 1.21
+     "t": 1.38
     },
     "lama": {
-     "n": 238,
+     "n": 243,
      "bulan": 30,
-     "menang": 70.6,
-     "rata": 1.7,
+     "menang": 70.8,
+     "rata": 1.78,
      "median": 2.08,
-     "t": 1.03
+     "t": 1.11
     },
     "semua": {
-     "n": 452,
+     "n": 465,
      "bulan": 45,
-     "menang": 66.2,
-     "rata": 0.37,
+     "menang": 65.6,
+     "rata": 0.3,
      "median": 2.08,
-     "t": 0.37
+     "t": 0.3
     }
    },
    "awal_stage2": {
     "baru": {
-     "n": 418,
-     "bulan": 31,
-     "menang": 77.0,
-     "rata": 1.03,
+     "n": 335,
+     "bulan": 32,
+     "menang": 74.6,
+     "rata": 0.63,
      "median": 2.08,
-     "t": 1.33
+     "t": 0.85
     },
     "baru_b": {
-     "n": 418,
-     "bulan": 31,
-     "menang": 77.0,
-     "rata": 1.03,
+     "n": 335,
+     "bulan": 32,
+     "menang": 74.6,
+     "rata": 0.63,
      "median": 2.08,
-     "t": 1.33
+     "t": 0.85
     },
     "lama": {
-     "n": 552,
+     "n": 545,
      "bulan": 34,
-     "menang": 75.5,
-     "rata": 0.8,
+     "menang": 75.4,
+     "rata": 0.75,
      "median": 2.08,
-     "t": 1.16
+     "t": 1.1
     },
     "semua": {
-     "n": 686,
+     "n": 683,
      "bulan": 46,
      "menang": 74.5,
-     "rata": 0.56,
+     "rata": 0.53,
      "median": 2.08,
-     "t": 0.94
+     "t": 0.91
     }
    },
    "tembus_dasar": {
@@ -2190,23 +2154,23 @@
      "n": 0
     },
     "baru_b": {
-     "n": 126,
-     "bulan": 11,
-     "menang": 75.4,
-     "rata": 1.22,
+     "n": 44,
+     "bulan": 9,
+     "menang": 72.7,
+     "rata": 0.05,
      "median": 2.08,
-     "t": 2.09
+     "t": 0.05
     },
     "lama": {
      "n": 0
     },
     "semua": {
-     "n": 298,
-     "bulan": 35,
-     "menang": 75.5,
-     "rata": 0.85,
+     "n": 293,
+     "bulan": 34,
+     "menang": 74.7,
+     "rata": 0.73,
      "median": 2.08,
-     "t": 1.61
+     "t": 1.34
     }
    },
    "pullback_fib": {
@@ -2220,46 +2184,46 @@
      "n": 0
     },
     "semua": {
-     "n": 626,
+     "n": 667,
      "bulan": 41,
-     "menang": 68.2,
-     "rata": -0.78,
+     "menang": 66.3,
+     "rata": -1.15,
      "median": 2.08,
-     "t": -0.98
+     "t": -1.28
     }
    },
    "pantul_fib": {
     "baru": {
-     "n": 208,
+     "n": 210,
      "bulan": 27,
-     "menang": 86.1,
-     "rata": 2.53,
+     "menang": 86.2,
+     "rata": 2.5,
      "median": 1.91,
-     "t": 2.81
+     "t": 2.85
     },
     "baru_b": {
-     "n": 208,
+     "n": 210,
      "bulan": 27,
-     "menang": 86.1,
-     "rata": 2.53,
+     "menang": 86.2,
+     "rata": 2.5,
      "median": 1.91,
-     "t": 2.81
+     "t": 2.85
     },
     "lama": {
-     "n": 208,
+     "n": 210,
      "bulan": 27,
-     "menang": 86.1,
-     "rata": 2.53,
+     "menang": 86.2,
+     "rata": 2.5,
      "median": 1.91,
-     "t": 2.81
+     "t": 2.85
     },
     "semua": {
      "n": 376,
-     "bulan": 41,
-     "menang": 69.4,
-     "rata": -0.75,
+     "bulan": 40,
+     "menang": 69.9,
+     "rata": -0.7,
      "median": 1.85,
-     "t": -0.42
+     "t": -0.38
     }
    },
    "awal_stage4": {
@@ -2273,12 +2237,12 @@
      "n": 0
     },
     "semua": {
-     "n": 1200,
-     "bulan": 45,
-     "menang": 70.2,
-     "rata": -0.62,
+     "n": 1190,
+     "bulan": 44,
+     "menang": 70.8,
+     "rata": -0.52,
      "median": 1.97,
-     "t": -0.87
+     "t": -0.71
     }
    },
    "jebol_puncak": {
@@ -2293,11 +2257,11 @@
     },
     "semua": {
      "n": 64,
-     "bulan": 16,
-     "menang": 71.9,
-     "rata": -0.38,
+     "bulan": 17,
+     "menang": 73.4,
+     "rata": -0.15,
      "median": 1.88,
-     "t": -0.27
+     "t": -0.1
     }
    },
    "radar_turun": {
@@ -2311,12 +2275,12 @@
      "n": 0
     },
     "semua": {
-     "n": 87,
+     "n": 86,
      "bulan": 32,
-     "menang": 58.6,
-     "rata": -1.31,
-     "median": 1.82,
-     "t": -0.83
+     "menang": 58.1,
+     "rata": -1.36,
+     "median": 1.79,
+     "t": -0.87
     }
    }
   }
@@ -2325,11 +2289,11 @@
   "pakai": true,
   "versi": "Model BARU (aturan lama + batas skor pasar)",
   "pendatang": false,
-  "alasan": "di luar sampel 2023-01-01 s/d 2026-10-14: BARU +183.9% (maks turun -23.9%, Sharpe 1.04) vs LAMA +131.1% (maks turun -25.4%, Sharpe 0.8)"
+  "alasan": "di luar sampel 2023-01-01 s/d 2026-10-31: BARU +169.4% (maks turun -21.6%, Sharpe 1.05) vs LAMA +112.8% (maks turun -25.4%, Sharpe 0.72)"
  },
  "sekarang": {
-  "tanggal": "2026-11-13",
-  "skor": -5,
+  "tanggal": "2026-11-30",
+  "skor": -4,
   "rezim": "turun",
   "kode": "bear",
   "nama": "SANGAT LEMAH",
@@ -2340,98 +2304,13 @@
    "lebar50": -1,
    "lebar_stage": -1,
    "momentum": 0,
-   "alt_rs": -1
+   "alt_rs": 0
   },
-  "lebar50": 3.008,
-  "s2": 3.053,
-  "s4": 22.901
+  "lebar50": 3.788,
+  "s2": 1.538,
+  "s4": 78.462
  },
  "riwayat_skor": [
-  {
-   "t": "2024-11-14",
-   "s": 3,
-   "b": 87326.0
-  },
-  {
-   "t": "2024-11-15",
-   "s": 4,
-   "b": 91032.0
-  },
-  {
-   "t": "2024-11-16",
-   "s": 4,
-   "b": 90587.0
-  },
-  {
-   "t": "2024-11-17",
-   "s": 4,
-   "b": 89856.0
-  },
-  {
-   "t": "2024-11-18",
-   "s": 4,
-   "b": 90464.0
-  },
-  {
-   "t": "2024-11-19",
-   "s": 3,
-   "b": 92311.0
-  },
-  {
-   "t": "2024-11-20",
-   "s": 3,
-   "b": 94287.0
-  },
-  {
-   "t": "2024-11-21",
-   "s": 3,
-   "b": 98317.0
-  },
-  {
-   "t": "2024-11-22",
-   "s": 3,
-   "b": 98892.0
-  },
-  {
-   "t": "2024-11-23",
-   "s": 3,
-   "b": 97672.0
-  },
-  {
-   "t": "2024-11-24",
-   "s": 6,
-   "b": 97900.0
-  },
-  {
-   "t": "2024-11-25",
-   "s": 5,
-   "b": 93010.0
-  },
-  {
-   "t": "2024-11-26",
-   "s": 5,
-   "b": 91965.0
-  },
-  {
-   "t": "2024-11-27",
-   "s": 5,
-   "b": 95863.0
-  },
-  {
-   "t": "2024-11-28",
-   "s": 5,
-   "b": 95644.0
-  },
-  {
-   "t": "2024-11-29",
-   "s": 5,
-   "b": 97460.0
-  },
-  {
-   "t": "2024-11-30",
-   "s": 6,
-   "b": 96408.0
-  },
   {
    "t": "2024-12-01",
    "s": 5,
@@ -2924,7 +2803,7 @@
   },
   {
    "t": "2025-03-09",
-   "s": -4,
+   "s": -5,
    "b": 80734.0
   },
   {
@@ -3054,7 +2933,7 @@
   },
   {
    "t": "2025-04-04",
-   "s": -6,
+   "s": -5,
    "b": 83890.0
   },
   {
@@ -3129,7 +3008,7 @@
   },
   {
    "t": "2025-04-19",
-   "s": -4,
+   "s": -3,
    "b": 85077.0
   },
   {
@@ -3144,7 +3023,7 @@
   },
   {
    "t": "2025-04-22",
-   "s": 1,
+   "s": 2,
    "b": 93443.0
   },
   {
@@ -3174,7 +3053,7 @@
   },
   {
    "t": "2025-04-28",
-   "s": 2,
+   "s": 3,
    "b": 95011.0
   },
   {
@@ -3259,12 +3138,12 @@
   },
   {
    "t": "2025-05-15",
-   "s": 4,
+   "s": 5,
    "b": 103764.0
   },
   {
    "t": "2025-05-16",
-   "s": 4,
+   "s": 5,
    "b": 103464.0
   },
   {
@@ -3299,7 +3178,7 @@
   },
   {
    "t": "2025-05-23",
-   "s": 2,
+   "s": 3,
    "b": 107318.0
   },
   {
@@ -3349,7 +3228,7 @@
   },
   {
    "t": "2025-06-02",
-   "s": -2,
+   "s": -1,
    "b": 105858.0
   },
   {
@@ -3699,7 +3578,7 @@
   },
   {
    "t": "2025-08-11",
-   "s": 4,
+   "s": 5,
    "b": 118686.0
   },
   {
@@ -3724,7 +3603,7 @@
   },
   {
    "t": "2025-08-16",
-   "s": 4,
+   "s": 5,
    "b": 117381.0
   },
   {
@@ -3769,7 +3648,7 @@
   },
   {
    "t": "2025-08-25",
-   "s": -1,
+   "s": -2,
    "b": 110112.0
   },
   {
@@ -3824,7 +3703,7 @@
   },
   {
    "t": "2025-09-05",
-   "s": -2,
+   "s": -1,
    "b": 110660.0
   },
   {
@@ -3834,7 +3713,7 @@
   },
   {
    "t": "2025-09-07",
-   "s": -2,
+   "s": -1,
    "b": 111137.0
   },
   {
@@ -3894,7 +3773,7 @@
   },
   {
    "t": "2025-09-19",
-   "s": 1,
+   "s": 2,
    "b": 115632.0
   },
   {
@@ -3914,7 +3793,7 @@
   },
   {
    "t": "2025-09-23",
-   "s": -2,
+   "s": -1,
    "b": 111999.0
   },
   {
@@ -3989,7 +3868,7 @@
   },
   {
    "t": "2025-10-08",
-   "s": 1,
+   "s": 2,
    "b": 123306.0
   },
   {
@@ -4484,7 +4363,7 @@
   },
   {
    "t": "2026-01-15",
-   "s": 0,
+   "s": -1,
    "b": 95605.0
   },
   {
@@ -4644,7 +4523,7 @@
   },
   {
    "t": "2026-02-16",
-   "s": -5,
+   "s": -4,
    "b": 68892.0
   },
   {
@@ -4779,7 +4658,7 @@
   },
   {
    "t": "2026-03-15",
-   "s": -2,
+   "s": -3,
    "b": 72815.0
   },
   {
@@ -4999,12 +4878,12 @@
   },
   {
    "t": "2026-04-28",
-   "s": 0,
+   "s": -1,
    "b": 76343.0
   },
   {
    "t": "2026-04-29",
-   "s": 0,
+   "s": -1,
    "b": 75780.0
   },
   {
@@ -5024,12 +4903,12 @@
   },
   {
    "t": "2026-05-03",
-   "s": 0,
+   "s": -1,
    "b": 78569.0
   },
   {
    "t": "2026-05-04",
-   "s": 0,
+   "s": -1,
    "b": 79861.0
   },
   {
@@ -5194,7 +5073,7 @@
   },
   {
    "t": "2026-06-06",
-   "s": -6,
+   "s": -5,
    "b": 60885.0
   },
   {
@@ -5319,7 +5198,7 @@
   },
   {
    "t": "2026-07-01",
-   "s": -4,
+   "s": -5,
    "b": 60024.0
   },
   {
@@ -5369,12 +5248,12 @@
   },
   {
    "t": "2026-07-11",
-   "s": -3,
+   "s": -4,
    "b": 63819.0
   },
   {
    "t": "2026-07-12",
-   "s": -3,
+   "s": -4,
    "b": 63780.0
   },
   {
@@ -5584,7 +5463,7 @@
   },
   {
    "t": "2026-08-23",
-   "s": 2,
+   "s": 3,
    "b": 77734.0
   },
   {
@@ -5599,7 +5478,7 @@
   },
   {
    "t": "2026-08-26",
-   "s": 2,
+   "s": 3,
    "b": 79024.0
   },
   {
@@ -5729,7 +5608,7 @@
   },
   {
    "t": "2026-09-21",
-   "s": 6,
+   "s": 5,
    "b": 86620.0
   },
   {
@@ -5996,6 +5875,91 @@
    "t": "2026-11-13",
    "s": -5,
    "b": 68314.0
+  },
+  {
+   "t": "2026-11-14",
+   "s": -5,
+   "b": 64150.0
+  },
+  {
+   "t": "2026-11-15",
+   "s": -5,
+   "b": 65351.0
+  },
+  {
+   "t": "2026-11-16",
+   "s": -5,
+   "b": 64883.0
+  },
+  {
+   "t": "2026-11-17",
+   "s": -5,
+   "b": 64947.0
+  },
+  {
+   "t": "2026-11-18",
+   "s": -5,
+   "b": 63068.0
+  },
+  {
+   "t": "2026-11-19",
+   "s": -5,
+   "b": 61987.0
+  },
+  {
+   "t": "2026-11-20",
+   "s": -5,
+   "b": 58952.0
+  },
+  {
+   "t": "2026-11-21",
+   "s": -5,
+   "b": 60216.0
+  },
+  {
+   "t": "2026-11-22",
+   "s": -5,
+   "b": 61271.0
+  },
+  {
+   "t": "2026-11-23",
+   "s": -4,
+   "b": 61271.0
+  },
+  {
+   "t": "2026-11-24",
+   "s": -4,
+   "b": 59832.0
+  },
+  {
+   "t": "2026-11-25",
+   "s": -4,
+   "b": 60458.0
+  },
+  {
+   "t": "2026-11-26",
+   "s": -4,
+   "b": 60577.0
+  },
+  {
+   "t": "2026-11-27",
+   "s": -4,
+   "b": 59923.0
+  },
+  {
+   "t": "2026-11-28",
+   "s": -4,
+   "b": 59373.0
+  },
+  {
+   "t": "2026-11-29",
+   "s": -4,
+   "b": 60013.0
+  },
+  {
+   "t": "2026-11-30",
+   "s": -4,
+   "b": 59613.0
   }
  ],
  "model": {
@@ -6015,72 +5979,72 @@
     "sisi": "long",
     "nama": "🟢 Sinyal radar (skor ≥55)",
     "live": true,
-    "n": 241,
+    "n": 245,
     "bulan": 40,
-    "menang": 74.3,
+    "menang": 73.9,
     "rata": 2.36,
     "median": 2.08,
-    "t": 1.53
+    "t": 1.58
    },
    "awal_stage2": {
     "aktif": true,
     "sisi": "long",
     "nama": "🟩 Awal Stage 2",
     "live": true,
-    "n": 435,
-    "bulan": 44,
-    "menang": 80.7,
-    "rata": 1.81,
+    "n": 426,
+    "bulan": 45,
+    "menang": 79.8,
+    "rata": 1.64,
     "median": 2.08,
-    "t": 2.82
+    "t": 2.58
    },
    "tembus_dasar": {
     "aktif": false,
     "sisi": "long",
     "nama": "Tembus atap dasar + volume",
     "live": false,
-    "n": 208,
+    "n": 204,
     "bulan": 26,
-    "menang": 78.4,
-    "rata": 1.62,
+    "menang": 77.9,
+    "rata": 1.61,
     "median": 2.08,
-    "t": 2.71
+    "t": 2.58
    },
    "pullback_fib": {
     "aktif": false,
     "sisi": "long",
     "nama": "Pullback Stage 2 ke Fibonacci",
     "live": false,
-    "n": 438,
+    "n": 447,
     "bulan": 43,
-    "menang": 71.2,
-    "rata": 0.2,
+    "menang": 70.0,
+    "rata": -0.03,
     "median": 2.08,
-    "t": 0.18
+    "t": -0.03
    },
    "pantul_fib": {
     "aktif": true,
     "sisi": "short",
     "nama": "🔻 Pantulan Stage 4 ke Fibonacci",
     "live": true,
-    "n": 226,
-    "bulan": 37,
-    "menang": 86.7,
-    "rata": 2.75,
-    "median": 1.94,
-    "t": 3.61
+    "n": 227,
+    "bulan": 36,
+    "menang": 86.8,
+    "rata": 2.63,
+    "median": 1.91,
+    "t": 3.4
    },
    "awal_stage4": {
     "aktif": false,
     "sisi": "short",
     "nama": "Awal Stage 4",
     "live": false,
-    "n": 1156,
-    "bulan": 53,
-    "menang": 73.5,
-    "rata": -0.05,
+    "n": 1144,
+    "bulan": 54,
+    "menang": 74.0,
+    "rata": 0.03,
     "median": 2.0,
-    "t": -0.09
+    "t": 0.05
    },
    "jebol_puncak": {
     "aktif": false,
@@ -6088,73 +6052,73 @@
     "nama": "Jebol lantai puncak + volume",
     "live": false,
     "n": 60,
-    "bulan": 17,
-    "menang": 71.7,
-    "rata": -1.0,
+    "bulan": 18,
+    "menang": 73.3,
+    "rata": -0.75,
     "median": 1.88,
-    "t": -0.89
+    "t": -0.65
    },
    "radar_turun": {
     "aktif": false,
     "sisi": "short",
     "nama": "🔴 Sinyal radar turun",
     "live": false,
-    "n": 71,
+    "n": 68,
     "bulan": 34,
-    "menang": 64.8,
-    "rata": -1.7,
+    "menang": 61.8,
+    "rata": -2.06,
     "median": 1.91,
-    "t": -1.58
+    "t": -1.84
    }
   },
   "pilihan": {
    "long": {
     "batas": 4,
-    "sharpe": 1.21,
-    "n": 676,
-    "rata": 2.0,
+    "sharpe": 1.09,
+    "n": 671,
+    "rata": 1.9,
     "kandidat": [
      {
       "batas": 6,
-      "n": 967,
-      "rata": 1.34,
-      "sharpe": 1.01,
-      "total": 264.5
+      "n": 958,
+      "rata": 1.35,
+      "sharpe": 0.95,
+      "total": 243.9
      },
      {
       "batas": 5,
-      "n": 926,
-      "rata": 1.42,
-      "sharpe": 1.07,
-      "total": 294.6
+      "n": 921,
+      "rata": 1.43,
+      "sharpe": 0.99,
+      "total": 253.2
      },
      {
       "batas": 4,
-      "n": 676,
-      "rata": 2.0,
-      "sharpe": 1.21,
-      "total": 353.8
+      "n": 671,
+      "rata": 1.9,
+      "sharpe": 1.09,
+      "total": 293.1
      },
      {
       "batas": 3,
-      "n": 457,
-      "rata": 2.52,
-      "sharpe": 1.29,
-      "total": 302.4
+      "n": 461,
+      "rata": 2.42,
+      "sharpe": 1.19,
+      "total": 288.7
      },
      {
       "batas": 2,
-      "n": 285,
-      "rata": 3.41,
-      "sharpe": 1.29,
-      "total": 181.8
+      "n": 289,
+      "rata": 3.26,
+      "sharpe": 1.19,
+      "total": 175.6
      },
      {
       "batas": 1,
-      "n": 180,
-      "rata": 3.1,
-      "sharpe": 1.02,
-      "total": 93.8
+      "n": 193,
+      "rata": 3.35,
+      "sharpe": 1.13,
+      "total": 110.1
      }
     ],
     "strategi": [
@@ -6164,59 +6128,58 @@
     ],
     "pendatang": {
      "tembus_dasar": {
-      "n": 208,
-      "rata": 1.62,
+      "n": 204,
+      "rata": 1.61,
       "masuk": true,
-      "sharpe_gabung": 1.3
+      "sharpe_gabung": 1.2
      },
      "pullback_fib": {
-      "n": 438,
-      "rata": 0.2,
-      "masuk": false,
-      "sharpe_gabung": 0.88
+      "n": 447,
+      "rata": -0.03,
+      "masuk": false
      }
     }
    },
    "short": {
     "batas": 6,
-    "sharpe": 1.13,
-    "n": 226,
-    "rata": 2.75,
+    "sharpe": 1.03,
+    "n": 227,
+    "rata": 2.63,
     "kandidat": [
      {
       "batas": 6,
-      "n": 226,
-      "rata": 2.75,
-      "sharpe": 1.13,
-      "total": 55.0
+      "n": 227,
+      "rata": 2.63,
+      "sharpe": 1.03,
+      "total": 47.0
      },
      {
       "batas": 1,
-      "n": 223,
-      "rata": 2.76,
-      "sharpe": 1.1,
-      "total": 53.2
+      "n": 224,
+      "rata": 2.64,
+      "sharpe": 1.0,
+      "total": 45.3
      },
      {
       "batas": -1,
-      "n": 215,
-      "rata": 2.54,
-      "sharpe": 0.9,
-      "total": 39.4
+      "n": 217,
+      "rata": 2.41,
+      "sharpe": 0.81,
+      "total": 32.8
      },
      {
       "batas": -2,
-      "n": 206,
-      "rata": 2.51,
-      "sharpe": 0.76,
-      "total": 31.4
+      "n": 207,
+      "rata": 2.37,
+      "sharpe": 0.66,
+      "total": 24.6
      },
      {
       "batas": -3,
-      "n": 172,
-      "rata": 2.06,
-      "sharpe": 0.97,
-      "total": 37.5
+      "n": 175,
+      "rata": 1.83,
+      "sharpe": 0.77,
+      "total": 28.1
      }
     ],
     "strategi": [
@@ -6224,18 +6187,19 @@
     ],
     "pendatang": {
      "awal_stage4": {
-      "n": 1156,
-      "rata": -0.05,
-      "masuk": false
+      "n": 1144,
+      "rata": 0.03,
+      "masuk": false,
+      "sharpe_gabung": -0.02
      },
      "jebol_puncak": {
       "n": 60,
-      "rata": -1.0,
+      "rata": -0.75,
       "masuk": false
      },
      "radar_turun": {
-      "n": 71,
-      "rata": -1.7,
+      "n": 68,
+      "rata": -2.06,
       "masuk": false
      }
     }
