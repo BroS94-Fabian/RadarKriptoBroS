@@ -105,6 +105,13 @@ vs sistem sekarang +169% (2023–Okt 2026); data latih tidak pernah menunjukkan 
 TP1 5% · SL 12%. Eksplorasi "untung terbesar" (+211%) ternyata menukar risiko: penurunan terdalam −28,5% vs −21,6% dan
 tingkat menang 71% vs 76%. Rincian: `backtest_optimal/LAPORAN.md`. Candle harian di cabang `data-optimal`.
 
+## 📈 Rencana beli jangka menengah (minggu–bulan)
+`backtest_menengah.py` menguji 103 cara keluar untuk sinyal beli (TP1 10–30%, tahan 60–180 hari, trailing stop 15–30%,
+ikuti tren MA20/50/100), dipilih walk-forward dengan aturan yang ditetapkan sebelum uji. Hasil 4 Des 2026 (beli saja,
+2023–Des 2026): **tidak dipasang** — jangka menengah +113% (penurunan terdalam −53%, menang 40%) vs rencana sekarang +108%
+(−21%, menang 74%). Eksplorasi sesudahnya: TP1 +10% jual 50%, sisa +20%, SL −12%, maks 60 hari lebih tinggi di 2020–22
+dan 2023–26 (+160% vs +108%) tetapi penurunan −29% dan dipilih setelah melihat hasil. Rincian: `backtest_menengah/LAPORAN.md`.
+
 ## 👀 Koin pantauan harian (minimal 1 koin per hari)
 Kalau 24 jam terakhir tidak ada sinyal 🟢/🟩/🔻/🔴 sama sekali, mulai jam 08.00 WIB radar mengirim **satu koin per hari**
 yang paling menonjol sesuai arah pasar (`pilihan.py`): BTC tren naik → skor beli radar tertinggi; selain itu → skor jual
