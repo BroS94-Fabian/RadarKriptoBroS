@@ -1,0 +1,166 @@
+{
+ "per_tahun": {
+  "2023": {
+   "radar_naik": "TP1 8% · SL 12% · jual 50% di TP1 · maks 30 hari",
+   "awal_stage2": "TP1 8% · SL 15% · jual 50% di TP1 · maks 30 hari",
+   "pantul_fib": "TP1 5% · SL 12% · jual 50% di TP1 · maks 30 hari"
+  },
+  "2024": {
+   "radar_naik": "TP1 8% · SL 15% · jual 50% di TP1 · maks 30 hari",
+   "awal_stage2": "TP1 8% · SL 15% · jual 50% di TP1 · maks 30 hari",
+   "pantul_fib": "TP1 5% · SL 12% · jual 50% di TP1 · maks 30 hari"
+  },
+  "2025": {
+   "radar_naik": "TP1 5% · SL 15% · jual 50% di TP1 · maks 30 hari",
+   "awal_stage2": "TP1 8% · SL 15% · jual 50% di TP1 · maks 30 hari",
+   "pantul_fib": "TP1 5% · SL 12% · jual semua di TP1 · maks 30 hari"
+  },
+  "2026": {
+   "radar_naik": "TP1 5% · SL 12% · jual 50% di TP1 · maks 30 hari",
+   "awal_stage2": "TP1 8% · SL 12% · jual 50% di TP1 · maks 30 hari",
+   "pantul_fib": "TP1 8% · SL 15% · jual semua di TP1 · maks 30 hari"
+  }
+ },
+ "hasil": {
+  "5": {
+   "sekarang": {
+    "total": 169.2,
+    "maxdd": -21.6,
+    "sharpe": 1.05,
+    "menang": 75.8,
+    "transaksi": 424,
+    "per_tahun": {
+     "2023": 26.9,
+     "2024": 39.0,
+     "2025": 14.2,
+     "2026": 31.1
+    }
+   },
+   "eksplorasi": {
+    "total": 211.2,
+    "maxdd": -28.5,
+    "sharpe": 1.03,
+    "menang": 71.4,
+    "transaksi": 376,
+    "per_tahun": {
+     "2023": 45.0,
+     "2024": 25.0,
+     "2025": 9.9,
+     "2026": 55.1
+    }
+   },
+   "lebih_tinggi": 93
+  },
+  "3": {
+   "sekarang": {
+    "total": 201.9,
+    "maxdd": -20.7,
+    "sharpe": 1.0,
+    "menang": 75.6,
+    "transaksi": 299,
+    "per_tahun": {
+     "2023": 51.2,
+     "2024": 24.9,
+     "2025": 7.0,
+     "2026": 49.8
+    }
+   },
+   "eksplorasi": {
+    "total": 272.1,
+    "maxdd": -31.8,
+    "sharpe": 0.99,
+    "menang": 72.6,
+    "transaksi": 267,
+    "per_tahun": {
+     "2023": 56.8,
+     "2024": 22.8,
+     "2025": 6.5,
+     "2026": 79.4
+    }
+   },
+   "lebih_tinggi": 81
+  }
+ },
+ "akhir": {
+  "radar_naik": {
+   "tp1_persen": 5,
+   "sl_persen": 15,
+   "porsi_tp1": 0.5,
+   "maks_hari": 30,
+   "idx": 21,
+   "teks": "TP1 5% · SL 15% · jual 50% di TP1 · maks 30 hari"
+  },
+  "awal_stage2": {
+   "tp1_persen": 8,
+   "sl_persen": 12,
+   "porsi_tp1": 0.5,
+   "maks_hari": 30,
+   "idx": 29,
+   "teks": "TP1 8% · SL 12% · jual 50% di TP1 · maks 30 hari"
+  },
+  "pantul_fib": {
+   "tp1_persen": 8,
+   "sl_persen": 15,
+   "porsi_tp1": 1.0,
+   "maks_hari": 15,
+   "idx": 34,
+   "teks": "TP1 8% · SL 15% · jual semua di TP1 · maks 15 hari"
+  }
+ },
+ "per_strategi": {
+  "radar_naik": {
+   "sekarang": {
+    "n": 213,
+    "bulan": 29,
+    "menang": 72.8,
+    "rata": 2.3,
+    "median": 2.08,
+    "t": 1.37
+   },
+   "eksplorasi": {
+    "n": 213,
+    "bulan": 29,
+    "menang": 67.6,
+    "rata": 2.73,
+    "median": 3.58,
+    "t": 1.39
+   }
+  },
+  "awal_stage2": {
+   "sekarang": {
+    "n": 335,
+    "bulan": 32,
+    "menang": 74.6,
+    "rata": 0.63,
+    "median": 2.08,
+    "t": 0.85
+   },
+   "eksplorasi": {
+    "n": 335,
+    "bulan": 32,
+    "menang": 71.3,
+    "rata": 1.98,
+    "median": 3.58,
+    "t": 1.72
+   }
+  },
+  "pantul_fib": {
+   "sekarang": {
+    "n": 210,
+    "bulan": 27,
+    "menang": 86.2,
+    "rata": 2.5,
+    "median": 1.91,
+    "t": 2.85
+   },
+   "eksplorasi": {
+    "n": 210,
+    "bulan": 27,
+    "menang": 87.1,
+    "rata": 2.75,
+    "median": 4.54,
+    "t": 5.79
+   }
+  }
+ }
+}

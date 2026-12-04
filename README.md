@@ -98,6 +98,13 @@ Hasil: `model_pasar/LAPORAN.md`, `model_pasar/model.json` dan tab 🌡️ Model 
 Radar membaca `model.json`; dengan `model_pasar: auto` (bawaan) batas skor hanya dipakai bila model baru menang di uji itu.
 Jalankan ulang: **Actions → Model Kondisi Pasar → Run workflow** (otomatis tiap tanggal 1).
 
+## 🚀 Optimasi hasil (rencana jual per jenis sinyal)
+`backtest_optimal.py` mensimulasikan ulang 4.767 sinyal dengan 36 rencana jual (TP1 3/5/8%, SL 8/12/15%, jual 50%/100% di TP1,
+maks 15/30 hari) dan 5 jenis sinyal tambahan, dipilih walk-forward. Hasil 4 Des 2026: **tidak dipasang** — optimasi +155%
+vs sistem sekarang +169% (2023–Okt 2026); data latih tidak pernah menunjukkan rencana lain yang jelas lebih baik dari
+TP1 5% · SL 12%. Eksplorasi "untung terbesar" (+211%) ternyata menukar risiko: penurunan terdalam −28,5% vs −21,6% dan
+tingkat menang 71% vs 76%. Rincian: `backtest_optimal/LAPORAN.md`. Candle harian di cabang `data-optimal`.
+
 ## 👀 Koin pantauan harian (minimal 1 koin per hari)
 Kalau 24 jam terakhir tidak ada sinyal 🟢/🟩/🔻/🔴 sama sekali, mulai jam 08.00 WIB radar mengirim **satu koin per hari**
 yang paling menonjol sesuai arah pasar (`pilihan.py`): BTC tren naik → skor beli radar tertinggi; selain itu → skor jual

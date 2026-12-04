@@ -1,0 +1,60 @@
+{
+ "versi": 1,
+ "dibuat": "2026-12-04T02:44:58+00:00",
+ "dibuat_wib": "4 Des 2026 09:44 WIB",
+ "pakai": false,
+ "putusan": "di luar sampel 2023-01-01 s/d 2026-10-31: optimasi +155.1% · maks turun -21.6% · Sharpe 0.99 · menang 75.6% · 435 transaksi — sekarang +169.2% · maks turun -21.6% · Sharpe 1.05 · menang 75.8% · 424 transaksi",
+ "rencana": {
+  "radar_naik": {
+   "tp1_persen": 5,
+   "sl_persen": 12,
+   "porsi_tp1": 0.5,
+   "maks_hari": 30,
+   "idx": 17,
+   "teks": "TP1 5% · SL 12% · jual 50% di TP1 · maks 30 hari"
+  },
+  "awal_stage2": {
+   "tp1_persen": 5,
+   "sl_persen": 12,
+   "porsi_tp1": 0.5,
+   "maks_hari": 30,
+   "idx": 17,
+   "teks": "TP1 5% · SL 12% · jual 50% di TP1 · maks 30 hari"
+  },
+  "pantul_fib": {
+   "tp1_persen": 8,
+   "sl_persen": 15,
+   "porsi_tp1": 1.0,
+   "maks_hari": 30,
+   "idx": 35,
+   "teks": "TP1 8% · SL 15% · jual semua di TP1 · maks 30 hari"
+  }
+ },
+ "tambah": [],
+ "uji": {
+  "radar_naik": {
+   "n": 213,
+   "bulan": 29,
+   "menang": 72.8,
+   "rata": 2.3,
+   "median": 2.08,
+   "t": 1.37
+  },
+  "awal_stage2": {
+   "n": 335,
+   "bulan": 32,
+   "menang": 74.6,
+   "rata": 0.63,
+   "median": 2.08,
+   "t": 0.85
+  },
+  "pantul_fib": {
+   "n": 210,
+   "bulan": 27,
+   "menang": 86.2,
+   "rata": 2.52,
+   "median": 1.94,
+   "t": 2.97
+  }
+ }
+}
