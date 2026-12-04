@@ -1,0 +1,47 @@
+{
+ "per_tahun": {
+  "2023": {
+   "radar_naik": "TP1 +10% · SL −12% · jual 50% di +10%, sisa di +20% · maks 60 hari",
+   "awal_stage2": "TP1 +5% · SL −12% · jual 50% di +5%, sisa di +10% · maks 30 hari"
+  },
+  "2024": {
+   "radar_naik": "TP1 +5% · SL −12% · jual 50% di +5%, sisa di +10% · maks 30 hari",
+   "awal_stage2": "TP1 +30% · SL −12% · jual 50% di +30%, sisa di +60% · maks 60 hari"
+  },
+  "2025": {
+   "radar_naik": "TP1 +5% · SL −12% · jual 50% di +5%, sisa di +10% · maks 30 hari",
+   "awal_stage2": "TP1 +20% · SL −12% · jual 50% di +20%, sisa di +40% · maks 90 hari"
+  },
+  "2026": {
+   "radar_naik": "TP1 +5% · SL −12% · jual 50% di +5%, sisa di +10% · maks 30 hari",
+   "awal_stage2": "TP1 +20% · SL −12% · jual 50% di +20%, sisa di +40% · maks 90 hari"
+  }
+ },
+ "sekarang": {
+  "total": 108.5,
+  "maxdd": -20.8,
+  "sharpe": 0.77,
+  "menang": 74.0,
+  "transaksi": 330,
+  "per_tahun": {
+   "2023": 23.9,
+   "2024": 40.2,
+   "2025": -1.2,
+   "2026": 18.9
+  }
+ },
+ "sharpe_wf": {
+  "total": 117.2,
+  "maxdd": -24.4,
+  "sharpe": 0.71,
+  "menang": 64.0,
+  "transaksi": 266,
+  "per_tahun": {
+   "2023": 31.0,
+   "2024": 45.0,
+   "2025": -10.4,
+   "2026": 26.3
+  }
+ },
+ "lebih_tinggi": 69
+}

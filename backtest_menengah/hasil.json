@@ -1,0 +1,1745 @@
+{
+ "versi": 1,
+ "dibuat": "2026-12-04T03:03:33+00:00",
+ "dibuat_wib": "4 Des 2026 10:03 WIB",
+ "keluar": [
+  "TP1 +5% · SL −12% · jual 50% di +5%, sisa di +10% · maks 30 hari",
+  "TP1 +10% · SL −12% · jual 50% di +10%, sisa di +20% · maks 60 hari",
+  "TP1 +10% · SL −12% · jual 50% di +10%, sisa di +20% · maks 90 hari",
+  "TP1 +10% · SL −12% · jual 50% di +10%, sisa di +20% · maks 180 hari",
+  "TP1 +10% · SL −12% · jual semua di TP1 · maks 60 hari",
+  "TP1 +10% · SL −12% · jual semua di TP1 · maks 90 hari",
+  "TP1 +10% · SL −12% · jual semua di TP1 · maks 180 hari",
+  "TP1 +10% · SL −15% · jual 50% di +10%, sisa di +20% · maks 60 hari",
+  "TP1 +10% · SL −15% · jual 50% di +10%, sisa di +20% · maks 90 hari",
+  "TP1 +10% · SL −15% · jual 50% di +10%, sisa di +20% · maks 180 hari",
+  "TP1 +10% · SL −15% · jual semua di TP1 · maks 60 hari",
+  "TP1 +10% · SL −15% · jual semua di TP1 · maks 90 hari",
+  "TP1 +10% · SL −15% · jual semua di TP1 · maks 180 hari",
+  "TP1 +10% · SL −20% · jual 50% di +10%, sisa di +20% · maks 60 hari",
+  "TP1 +10% · SL −20% · jual 50% di +10%, sisa di +20% · maks 90 hari",
+  "TP1 +10% · SL −20% · jual 50% di +10%, sisa di +20% · maks 180 hari",
+  "TP1 +10% · SL −20% · jual semua di TP1 · maks 60 hari",
+  "TP1 +10% · SL −20% · jual semua di TP1 · maks 90 hari",
+  "TP1 +10% · SL −20% · jual semua di TP1 · maks 180 hari",
+  "TP1 +15% · SL −12% · jual 50% di +15%, sisa di +30% · maks 60 hari",
+  "TP1 +15% · SL −12% · jual 50% di +15%, sisa di +30% · maks 90 hari",
+  "TP1 +15% · SL −12% · jual 50% di +15%, sisa di +30% · maks 180 hari",
+  "TP1 +15% · SL −12% · jual semua di TP1 · maks 60 hari",
+  "TP1 +15% · SL −12% · jual semua di TP1 · maks 90 hari",
+  "TP1 +15% · SL −12% · jual semua di TP1 · maks 180 hari",
+  "TP1 +15% · SL −15% · jual 50% di +15%, sisa di +30% · maks 60 hari",
+  "TP1 +15% · SL −15% · jual 50% di +15%, sisa di +30% · maks 90 hari",
+  "TP1 +15% · SL −15% · jual 50% di +15%, sisa di +30% · maks 180 hari",
+  "TP1 +15% · SL −15% · jual semua di TP1 · maks 60 hari",
+  "TP1 +15% · SL −15% · jual semua di TP1 · maks 90 hari",
+  "TP1 +15% · SL −15% · jual semua di TP1 · maks 180 hari",
+  "TP1 +15% · SL −20% · jual 50% di +15%, sisa di +30% · maks 60 hari",
+  "TP1 +15% · SL −20% · jual 50% di +15%, sisa di +30% · maks 90 hari",
+  "TP1 +15% · SL −20% · jual 50% di +15%, sisa di +30% · maks 180 hari",
+  "TP1 +15% · SL −20% · jual semua di TP1 · maks 60 hari",
+  "TP1 +15% · SL −20% · jual semua di TP1 · maks 90 hari",
+  "TP1 +15% · SL −20% · jual semua di TP1 · maks 180 hari",
+  "TP1 +20% · SL −12% · jual 50% di +20%, sisa di +40% · maks 60 hari",
+  "TP1 +20% · SL −12% · jual 50% di +20%, sisa di +40% · maks 90 hari",
+  "TP1 +20% · SL −12% · jual 50% di +20%, sisa di +40% · maks 180 hari",
+  "TP1 +20% · SL −12% · jual semua di TP1 · maks 60 hari",
+  "TP1 +20% · SL −12% · jual semua di TP1 · maks 90 hari",
+  "TP1 +20% · SL −12% · jual semua di TP1 · maks 180 hari",
+  "TP1 +20% · SL −15% · jual 50% di +20%, sisa di +40% · maks 60 hari",
+  "TP1 +20% · SL −15% · jual 50% di +20%, sisa di +40% · maks 90 hari",
+  "TP1 +20% · SL −15% · jual 50% di +20%, sisa di +40% · maks 180 hari",
+  "TP1 +20% · SL −15% · jual semua di TP1 · maks 60 hari",
+  "TP1 +20% · SL −15% · jual semua di TP1 · maks 90 hari",
+  "TP1 +20% · SL −15% · jual semua di TP1 · maks 180 hari",
+  "TP1 +20% · SL −20% · jual 50% di +20%, sisa di +40% · maks 60 hari",
+  "TP1 +20% · SL −20% · jual 50% di +20%, sisa di +40% · maks 90 hari",
+  "TP1 +20% · SL −20% · jual 50% di +20%, sisa di +40% · maks 180 hari",
+  "TP1 +20% · SL −20% · jual semua di TP1 · maks 60 hari",
+  "TP1 +20% · SL −20% · jual semua di TP1 · maks 90 hari",
+  "TP1 +20% · SL −20% · jual semua di TP1 · maks 180 hari",
+  "TP1 +30% · SL −12% · jual 50% di +30%, sisa di +60% · maks 60 hari",
+  "TP1 +30% · SL −12% · jual 50% di +30%, sisa di +60% · maks 90 hari",
+  "TP1 +30% · SL −12% · jual 50% di +30%, sisa di +60% · maks 180 hari",
+  "TP1 +30% · SL −12% · jual semua di TP1 · maks 60 hari",
+  "TP1 +30% · SL −12% · jual semua di TP1 · maks 90 hari",
+  "TP1 +30% · SL −12% · jual semua di TP1 · maks 180 hari",
+  "TP1 +30% · SL −15% · jual 50% di +30%, sisa di +60% · maks 60 hari",
+  "TP1 +30% · SL −15% · jual 50% di +30%, sisa di +60% · maks 90 hari",
+  "TP1 +30% · SL −15% · jual 50% di +30%, sisa di +60% · maks 180 hari",
+  "TP1 +30% · SL −15% · jual semua di TP1 · maks 60 hari",
+  "TP1 +30% · SL −15% · jual semua di TP1 · maks 90 hari",
+  "TP1 +30% · SL −15% · jual semua di TP1 · maks 180 hari",
+  "TP1 +30% · SL −20% · jual 50% di +30%, sisa di +60% · maks 60 hari",
+  "TP1 +30% · SL −20% · jual 50% di +30%, sisa di +60% · maks 90 hari",
+  "TP1 +30% · SL −20% · jual 50% di +30%, sisa di +60% · maks 180 hari",
+  "TP1 +30% · SL −20% · jual semua di TP1 · maks 60 hari",
+  "TP1 +30% · SL −20% · jual semua di TP1 · maks 90 hari",
+  "TP1 +30% · SL −20% · jual semua di TP1 · maks 180 hari",
+  "Trailing stop 15% dari harga tertinggi · SL awal −12% · maks 180 hari",
+  "Trailing stop 15% dari harga tertinggi · SL awal −15% · maks 180 hari",
+  "Trailing stop 15% dari harga tertinggi · SL awal −20% · maks 180 hari",
+  "Trailing stop 20% dari harga tertinggi · SL awal −12% · maks 180 hari",
+  "Trailing stop 20% dari harga tertinggi · SL awal −15% · maks 180 hari",
+  "Trailing stop 20% dari harga tertinggi · SL awal −20% · maks 180 hari",
+  "Trailing stop 25% dari harga tertinggi · SL awal −12% · maks 180 hari",
+  "Trailing stop 25% dari harga tertinggi · SL awal −15% · maks 180 hari",
+  "Trailing stop 25% dari harga tertinggi · SL awal −20% · maks 180 hari",
+  "Trailing stop 30% dari harga tertinggi · SL awal −12% · maks 180 hari",
+  "Trailing stop 30% dari harga tertinggi · SL awal −15% · maks 180 hari",
+  "Trailing stop 30% dari harga tertinggi · SL awal −20% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA20 · SL awal −12% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −12% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA20 · SL awal −15% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −15% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA20 · SL awal −20% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −20% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −12% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA50 2 hari · SL awal −12% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −15% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA50 2 hari · SL awal −15% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −20% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA50 2 hari · SL awal −20% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA100 · SL awal −12% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA100 2 hari · SL awal −12% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA100 · SL awal −15% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA100 2 hari · SL awal −15% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA100 · SL awal −20% · maks 180 hari",
+  "Ikuti tren: jual bila tutup di bawah MA100 2 hari · SL awal −20% · maks 180 hari"
+ ],
+ "cek": {
+  "sinyal": 2608,
+  "sama": 99.9
+ },
+ "walk": {
+  "2023": {
+   "batas": 6,
+   "pilih": {
+    "radar_naik": "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −12% · maks 180 hari",
+    "awal_stage2": "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −20% · maks 180 hari",
+    "tembus_dasar": null,
+    "pullback_fib": "Ikuti tren: jual bila tutup di bawah MA20 · SL awal −20% · maks 180 hari"
+   },
+   "idx": {
+    "radar_naik": 91,
+    "awal_stage2": 90,
+    "tembus_dasar": null,
+    "pullback_fib": 89
+   },
+   "rinci": {
+    "radar_naik": {
+     "pilih": 91,
+     "dasar": {
+      "total": 103.2,
+      "maxdd": -9.5
+     },
+     "terbaik": {
+      "0": {
+       "total": 103.2,
+       "maxdd": -9.5
+      },
+      "91": {
+       "total": 1765.5,
+       "maxdd": -15.1
+      },
+      "92": {
+       "total": 1593.8,
+       "maxdd": -15.1
+      },
+      "93": {
+       "total": 1698.4,
+       "maxdd": -16.7
+      },
+      "94": {
+       "total": 1557.9,
+       "maxdd": -16.7
+      },
+      "95": {
+       "total": 1661.9,
+       "maxdd": -19.3
+      }
+     }
+    },
+    "awal_stage2": {
+     "pilih": 90,
+     "dasar": {
+      "total": 1765.5,
+      "maxdd": -15.1
+     },
+     "terbaik": {
+      "0": {
+       "total": 1765.5,
+       "maxdd": -15.1
+      },
+      "85": {
+       "total": 2895.9,
+       "maxdd": -13.6
+      },
+      "86": {
+       "total": 2883.9,
+       "maxdd": -14.4
+      },
+      "88": {
+       "total": 2860.1,
+       "maxdd": -14.9
+      },
+      "89": {
+       "total": 2914.3,
+       "maxdd": -10.7
+      },
+      "90": {
+       "total": 3060.9,
+       "maxdd": -9.9
+      }
+     }
+    },
+    "tembus_dasar": {
+     "alasan": "sinyal latih kurang"
+    },
+    "pullback_fib": {
+     "pilih": 89,
+     "dasar": {
+      "total": 3060.9,
+      "maxdd": -9.9
+     },
+     "terbaik": {
+      "64": {
+       "total": 2775.4,
+       "maxdd": -11.6
+      },
+      "65": {
+       "total": 2775.4,
+       "maxdd": -11.6
+      },
+      "66": {
+       "total": 2775.4,
+       "maxdd": -11.6
+      },
+      "85": {
+       "total": 3349.9,
+       "maxdd": -12.7
+      },
+      "89": {
+       "total": 3417.5,
+       "maxdd": -12.4
+      }
+     }
+    }
+   }
+  },
+  "2024": {
+   "batas": 3,
+   "pilih": {
+    "radar_naik": "Ikuti tren: jual bila tutup di bawah MA50 2 hari · SL awal −12% · maks 180 hari",
+    "awal_stage2": "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −12% · maks 180 hari",
+    "tembus_dasar": null,
+    "pullback_fib": "Ikuti tren: jual bila tutup di bawah MA20 · SL awal −20% · maks 180 hari"
+   },
+   "idx": {
+    "radar_naik": 92,
+    "awal_stage2": 86,
+    "tembus_dasar": null,
+    "pullback_fib": 89
+   },
+   "rinci": {
+    "radar_naik": {
+     "pilih": 92,
+     "dasar": {
+      "total": 79.8,
+      "maxdd": -13.5
+     },
+     "terbaik": {
+      "0": {
+       "total": 79.8,
+       "maxdd": -13.5
+      },
+      "91": {
+       "total": 1001.4,
+       "maxdd": -8.2
+      },
+      "92": {
+       "total": 1067.0,
+       "maxdd": -13.6
+      },
+      "94": {
+       "total": 1038.4,
+       "maxdd": -14.6
+      },
+      "95": {
+       "total": 1035.9,
+       "maxdd": -9.9
+      },
+      "96": {
+       "total": 1020.7,
+       "maxdd": -17.5
+      }
+     }
+    },
+    "awal_stage2": {
+     "pilih": 86,
+     "dasar": {
+      "total": 1067.0,
+      "maxdd": -13.6
+     },
+     "terbaik": {
+      "0": {
+       "total": 1067.0,
+       "maxdd": -13.6
+      },
+      "85": {
+       "total": 2312.0,
+       "maxdd": -23.2
+      },
+      "86": {
+       "total": 2475.7,
+       "maxdd": -19.3
+      },
+      "88": {
+       "total": 2396.7,
+       "maxdd": -20.3
+      },
+      "89": {
+       "total": 2260.1,
+       "maxdd": -24.7
+      },
+      "90": {
+       "total": 2424.9,
+       "maxdd": -18.9
+      }
+     }
+    },
+    "tembus_dasar": {
+     "alasan": "sinyal latih kurang"
+    },
+    "pullback_fib": {
+     "pilih": 89,
+     "dasar": {
+      "total": 2475.7,
+      "maxdd": -19.3
+     },
+     "terbaik": {
+      "56": {
+       "total": 2734.1,
+       "maxdd": -22.9
+      },
+      "57": {
+       "total": 2847.9,
+       "maxdd": -22.9
+      },
+      "81": {
+       "total": 2718.4,
+       "maxdd": -22.2
+      },
+      "85": {
+       "total": 2764.8,
+       "maxdd": -15.7
+      },
+      "89": {
+       "total": 2892.7,
+       "maxdd": -15.2
+      }
+     }
+    }
+   }
+  },
+  "2025": {
+   "batas": 3,
+   "pilih": {
+    "radar_naik": "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −20% · maks 180 hari",
+    "awal_stage2": "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −12% · maks 180 hari",
+    "tembus_dasar": "Ikuti tren: jual bila tutup di bawah MA100 · SL awal −15% · maks 180 hari",
+    "pullback_fib": null
+   },
+   "idx": {
+    "radar_naik": 95,
+    "awal_stage2": 86,
+    "tembus_dasar": 99,
+    "pullback_fib": null
+   },
+   "rinci": {
+    "radar_naik": {
+     "pilih": 95,
+     "dasar": {
+      "total": 166.2,
+      "maxdd": -13.5
+     },
+     "terbaik": {
+      "0": {
+       "total": 166.2,
+       "maxdd": -13.5
+      },
+      "91": {
+       "total": 1523.7,
+       "maxdd": -11.2
+      },
+      "92": {
+       "total": 1480.3,
+       "maxdd": -14.2
+      },
+      "93": {
+       "total": 1500.2,
+       "maxdd": -12.0
+      },
+      "94": {
+       "total": 1435.5,
+       "maxdd": -15.9
+      },
+      "95": {
+       "total": 1539.0,
+       "maxdd": -13.5
+      }
+     }
+    },
+    "awal_stage2": {
+     "pilih": 86,
+     "dasar": {
+      "total": 1539.0,
+      "maxdd": -13.5
+     },
+     "terbaik": {
+      "0": {
+       "total": 1539.0,
+       "maxdd": -13.5
+      },
+      "82": {
+       "total": 3707.2,
+       "maxdd": -23.4
+      },
+      "86": {
+       "total": 4314.9,
+       "maxdd": -18.0
+      },
+      "88": {
+       "total": 3955.5,
+       "maxdd": -19.7
+      },
+      "90": {
+       "total": 3846.7,
+       "maxdd": -22.3
+      },
+      "91": {
+       "total": 3789.4,
+       "maxdd": -19.5
+      }
+     }
+    },
+    "tembus_dasar": {
+     "pilih": 99,
+     "dasar": {
+      "total": 4314.9,
+      "maxdd": -18.0
+     },
+     "terbaik": {
+      "97": {
+       "total": 6106.9,
+       "maxdd": -18.4
+      },
+      "99": {
+       "total": 6543.4,
+       "maxdd": -13.3
+      },
+      "100": {
+       "total": 6426.9,
+       "maxdd": -14.2
+      },
+      "101": {
+       "total": 6509.7,
+       "maxdd": -13.8
+      },
+      "102": {
+       "total": 6321.6,
+       "maxdd": -14.6
+      }
+     }
+    },
+    "pullback_fib": {
+     "pilih": null,
+     "dasar": {
+      "total": 6543.4,
+      "maxdd": -13.3
+     },
+     "terbaik": {
+      "85": {
+       "total": 5910.5,
+       "maxdd": -16.6
+      },
+      "86": {
+       "total": 5056.4,
+       "maxdd": -18.2
+      },
+      "87": {
+       "total": 5569.7,
+       "maxdd": -18.2
+      },
+      "89": {
+       "total": 6154.1,
+       "maxdd": -18.3
+      },
+      "90": {
+       "total": 5329.6,
+       "maxdd": -19.3
+      }
+     }
+    }
+   }
+  },
+  "2026": {
+   "batas": 3,
+   "pilih": {
+    "radar_naik": "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −12% · maks 180 hari",
+    "awal_stage2": "Ikuti tren: jual bila tutup di bawah MA100 · SL awal −12% · maks 180 hari",
+    "tembus_dasar": null,
+    "pullback_fib": null
+   },
+   "idx": {
+    "radar_naik": 91,
+    "awal_stage2": 97,
+    "tembus_dasar": null,
+    "pullback_fib": null
+   },
+   "rinci": {
+    "radar_naik": {
+     "pilih": 91,
+     "dasar": {
+      "total": 213.4,
+      "maxdd": -14.1
+     },
+     "terbaik": {
+      "0": {
+       "total": 213.4,
+       "maxdd": -14.1
+      },
+      "91": {
+       "total": 1635.7,
+       "maxdd": -17.9
+      },
+      "92": {
+       "total": 1611.3,
+       "maxdd": -20.9
+      },
+      "93": {
+       "total": 1446.5,
+       "maxdd": -20.3
+      },
+      "95": {
+       "total": 1617.9,
+       "maxdd": -20.6
+      },
+      "96": {
+       "total": 1225.6,
+       "maxdd": -27.6
+      }
+     }
+    },
+    "awal_stage2": {
+     "pilih": 97,
+     "dasar": {
+      "total": 1635.7,
+      "maxdd": -17.9
+     },
+     "terbaik": {
+      "0": {
+       "total": 1635.7,
+       "maxdd": -17.9
+      },
+      "86": {
+       "total": 4409.9,
+       "maxdd": -35.5
+      },
+      "88": {
+       "total": 3844.5,
+       "maxdd": -37.5
+      },
+      "90": {
+       "total": 3825.7,
+       "maxdd": -36.2
+      },
+      "91": {
+       "total": 3917.4,
+       "maxdd": -28.3
+      },
+      "97": {
+       "total": 3684.8,
+       "maxdd": -23.0
+      }
+     }
+    },
+    "tembus_dasar": {
+     "pilih": null,
+     "dasar": {
+      "total": 3684.8,
+      "maxdd": -23.0
+     },
+     "terbaik": {
+      "0": {
+       "total": 2873.2,
+       "maxdd": -27.1
+      },
+      "16": {
+       "total": 2982.5,
+       "maxdd": -28.2
+      },
+      "17": {
+       "total": 2982.5,
+       "maxdd": -28.2
+      },
+      "66": {
+       "total": 3124.5,
+       "maxdd": -27.2
+      },
+      "72": {
+       "total": 3066.2,
+       "maxdd": -29.0
+      }
+     }
+    },
+    "pullback_fib": {
+     "pilih": null,
+     "dasar": {
+      "total": 3684.8,
+      "maxdd": -23.0
+     },
+     "terbaik": {
+      "85": {
+       "total": 2812.3,
+       "maxdd": -32.5
+      },
+      "86": {
+       "total": 2590.5,
+       "maxdd": -37.2
+      },
+      "87": {
+       "total": 2871.3,
+       "maxdd": -33.3
+      },
+      "88": {
+       "total": 2613.3,
+       "maxdd": -38.6
+      },
+      "89": {
+       "total": 2940.8,
+       "maxdd": -31.5
+      }
+     }
+    }
+   }
+  }
+ },
+ "oos": {
+  "dari": "2023-01-01",
+  "sampai": "2026-10-31",
+  "portofolio": {
+   "Rencana sekarang (TP1 5% · SL 12% · maks 30 hari)": {
+    "total": 108.5,
+    "total_min": 70.2,
+    "total_maks": 145.7,
+    "cagr": 20.6,
+    "maxdd": -20.8,
+    "sharpe": 0.77,
+    "per_tahun": {
+     "2023": 23.9,
+     "2024": 40.2,
+     "2025": -1.2,
+     "2026": 18.9
+    },
+    "transaksi": 330,
+    "menang": 74.0,
+    "rata": 1.28,
+    "terisi": 51.0,
+    "kandidat": 548
+   },
+   "Jangka menengah (walk-forward)": {
+    "total": 113.3,
+    "total_min": 41.2,
+    "total_maks": 240.4,
+    "cagr": 21.3,
+    "maxdd": -53.1,
+    "sharpe": 0.59,
+    "per_tahun": {
+     "2023": 54.5,
+     "2024": 92.1,
+     "2025": -34.1,
+     "2026": 3.3
+    },
+    "transaksi": 205,
+    "menang": 39.6,
+    "rata": 3.21,
+    "terisi": 59.0,
+    "kandidat": 782
+   }
+  },
+  "berpasangan": {
+   "total_lebih_baik": 59,
+   "maxdd_lebih_baik": 0
+  },
+  "btc": {
+   "total": 218.1,
+   "cagr": 34.3,
+   "maxdd": -57.6,
+   "sharpe": 0.66,
+   "per_tahun": {
+    "2023": 154.5,
+    "2024": 111.8,
+    "2025": -7.3,
+    "2026": -40.5
+   },
+   "bulan_rugi": 43.0
+  },
+  "per_strategi": {
+   "radar_naik": {
+    "sekarang": {
+     "n": 213,
+     "bulan": 29,
+     "menang": 72.8,
+     "rata": 2.3,
+     "median": 2.08,
+     "t": 1.37
+    },
+    "menengah": {
+     "n": 213,
+     "bulan": 29,
+     "menang": 37.6,
+     "rata": 10.31,
+     "median": -3.01,
+     "t": 1.28
+    },
+    "hari_sekarang": 7.0,
+    "hari_menengah": 20.0
+   },
+   "awal_stage2": {
+    "sekarang": {
+     "n": 335,
+     "bulan": 32,
+     "menang": 74.6,
+     "rata": 0.63,
+     "median": 2.08,
+     "t": 0.85
+    },
+    "menengah": {
+     "n": 335,
+     "bulan": 32,
+     "menang": 39.1,
+     "rata": 6.49,
+     "median": -3.3,
+     "t": 1.84
+    },
+    "hari_sekarang": 6.0,
+    "hari_menengah": 21.0
+   },
+   "tembus_dasar": {
+    "sekarang": {
+     "n": 0
+    },
+    "menengah": {
+     "n": 5,
+     "bulan": 4,
+     "menang": 40.0,
+     "rata": -2.37,
+     "median": -15.36,
+     "t": -0.23
+    },
+    "hari_sekarang": null,
+    "hari_menengah": 40.0
+   },
+   "pullback_fib": {
+    "sekarang": {
+     "n": 0
+    },
+    "menengah": {
+     "n": 229,
+     "bulan": 18,
+     "menang": 50.7,
+     "rata": 2.58,
+     "median": 0.24,
+     "t": 1.71
+    },
+    "hari_sekarang": null,
+    "hari_menengah": 7.0
+   }
+  }
+ },
+ "slot": {
+  "3": {
+   "sekarang": {
+    "total": 117.5,
+    "total_min": 56.2,
+    "total_maks": 194.6,
+    "cagr": 21.9,
+    "maxdd": -19.9,
+    "sharpe": 0.72,
+    "per_tahun": {
+     "2023": 48.8,
+     "2024": 27.4,
+     "2025": -7.5,
+     "2026": 21.7
+    },
+    "transaksi": 229,
+    "menang": 73.7,
+    "rata": 1.22,
+    "terisi": 49.0,
+    "kandidat": 548
+   },
+   "menengah": {
+    "total": 125.2,
+    "total_min": 63.9,
+    "total_maks": 385.7,
+    "cagr": 23.0,
+    "maxdd": -64.2,
+    "sharpe": 0.57,
+    "per_tahun": {
+     "2023": 121.2,
+     "2024": 70.2,
+     "2025": -45.1,
+     "2026": -5.4
+    },
+    "transaksi": 135,
+    "menang": 40.0,
+    "rata": 3.46,
+    "terisi": 58.0,
+    "kandidat": 782
+   }
+  },
+  "10": {
+   "sekarang": {
+    "total": 67.2,
+    "total_min": 54.3,
+    "total_maks": 79.9,
+    "cagr": 14.0,
+    "maxdd": -18.3,
+    "sharpe": 0.69,
+    "per_tahun": {
+     "2023": 11.1,
+     "2024": 35.9,
+     "2025": -2.7,
+     "2026": 13.0
+    },
+    "transaksi": 448,
+    "menang": 74.3,
+    "rata": 1.29,
+    "terisi": 52.0,
+    "kandidat": 548
+   },
+   "menengah": {
+    "total": 111.0,
+    "total_min": 79.4,
+    "total_maks": 166.8,
+    "cagr": 20.9,
+    "maxdd": -34.2,
+    "sharpe": 0.66,
+    "per_tahun": {
+     "2023": 19.6,
+     "2024": 96.4,
+     "2025": -16.2,
+     "2026": 1.7
+    },
+    "transaksi": 321,
+    "menang": 39.9,
+    "rata": 3.5,
+    "terisi": 60.0,
+    "kandidat": 782
+   }
+  }
+ },
+ "tetap": {
+  "0": {
+   "keluar": "TP1 +5% · SL −12% · jual 50% di +5%, sisa di +10% · maks 30 hari",
+   "total": 108.5,
+   "maxdd": -20.8,
+   "sharpe": 0.77,
+   "menang": 74.0,
+   "transaksi": 330
+  },
+  "1": {
+   "keluar": "TP1 +10% · SL −12% · jual 50% di +10%, sisa di +20% · maks 60 hari",
+   "total": 160.4,
+   "maxdd": -29.1,
+   "sharpe": 0.77,
+   "menang": 59.5,
+   "transaksi": 245
+  },
+  "2": {
+   "keluar": "TP1 +10% · SL −12% · jual 50% di +10%, sisa di +20% · maks 90 hari",
+   "total": 157.4,
+   "maxdd": -29.1,
+   "sharpe": 0.76,
+   "menang": 59.5,
+   "transaksi": 245
+  },
+  "3": {
+   "keluar": "TP1 +10% · SL −12% · jual 50% di +10%, sisa di +20% · maks 180 hari",
+   "total": 157.4,
+   "maxdd": -29.1,
+   "sharpe": 0.76,
+   "menang": 59.5,
+   "transaksi": 245
+  },
+  "4": {
+   "keluar": "TP1 +10% · SL −12% · jual semua di TP1 · maks 60 hari",
+   "total": 100.8,
+   "maxdd": -27.5,
+   "sharpe": 0.56,
+   "menang": 60.8,
+   "transaksi": 298
+  },
+  "5": {
+   "keluar": "TP1 +10% · SL −12% · jual semua di TP1 · maks 90 hari",
+   "total": 95.2,
+   "maxdd": -27.5,
+   "sharpe": 0.54,
+   "menang": 60.8,
+   "transaksi": 298
+  },
+  "6": {
+   "keluar": "TP1 +10% · SL −12% · jual semua di TP1 · maks 180 hari",
+   "total": 95.2,
+   "maxdd": -27.5,
+   "sharpe": 0.54,
+   "menang": 60.8,
+   "transaksi": 298
+  },
+  "7": {
+   "keluar": "TP1 +10% · SL −15% · jual 50% di +10%, sisa di +20% · maks 60 hari",
+   "total": 95.2,
+   "maxdd": -32.2,
+   "sharpe": 0.55,
+   "menang": 61.1,
+   "transaksi": 232
+  },
+  "8": {
+   "keluar": "TP1 +10% · SL −15% · jual 50% di +10%, sisa di +20% · maks 90 hari",
+   "total": 92.5,
+   "maxdd": -32.2,
+   "sharpe": 0.54,
+   "menang": 61.1,
+   "transaksi": 232
+  },
+  "9": {
+   "keluar": "TP1 +10% · SL −15% · jual 50% di +10%, sisa di +20% · maks 180 hari",
+   "total": 91.2,
+   "maxdd": -32.2,
+   "sharpe": 0.53,
+   "menang": 61.1,
+   "transaksi": 232
+  },
+  "10": {
+   "keluar": "TP1 +10% · SL −15% · jual semua di TP1 · maks 60 hari",
+   "total": 56.5,
+   "maxdd": -33.2,
+   "sharpe": 0.38,
+   "menang": 62.8,
+   "transaksi": 284
+  },
+  "11": {
+   "keluar": "TP1 +10% · SL −15% · jual semua di TP1 · maks 90 hari",
+   "total": 53.7,
+   "maxdd": -33.4,
+   "sharpe": 0.36,
+   "menang": 62.8,
+   "transaksi": 283
+  },
+  "12": {
+   "keluar": "TP1 +10% · SL −15% · jual semua di TP1 · maks 180 hari",
+   "total": 50.2,
+   "maxdd": -34.9,
+   "sharpe": 0.35,
+   "menang": 62.8,
+   "transaksi": 283
+  },
+  "13": {
+   "keluar": "TP1 +10% · SL −20% · jual 50% di +10%, sisa di +20% · maks 60 hari",
+   "total": 63.4,
+   "maxdd": -37.0,
+   "sharpe": 0.41,
+   "menang": 63.8,
+   "transaksi": 216
+  },
+  "14": {
+   "keluar": "TP1 +10% · SL −20% · jual 50% di +10%, sisa di +20% · maks 90 hari",
+   "total": 52.0,
+   "maxdd": -37.0,
+   "sharpe": 0.35,
+   "menang": 63.9,
+   "transaksi": 213
+  },
+  "15": {
+   "keluar": "TP1 +10% · SL −20% · jual 50% di +10%, sisa di +20% · maks 180 hari",
+   "total": 50.7,
+   "maxdd": -37.0,
+   "sharpe": 0.35,
+   "menang": 64.3,
+   "transaksi": 209
+  },
+  "16": {
+   "keluar": "TP1 +10% · SL −20% · jual semua di TP1 · maks 60 hari",
+   "total": 24.9,
+   "maxdd": -43.0,
+   "sharpe": 0.23,
+   "menang": 65.4,
+   "transaksi": 263
+  },
+  "17": {
+   "keluar": "TP1 +10% · SL −20% · jual semua di TP1 · maks 90 hari",
+   "total": 20.1,
+   "maxdd": -42.2,
+   "sharpe": 0.2,
+   "menang": 65.6,
+   "transaksi": 260
+  },
+  "18": {
+   "keluar": "TP1 +10% · SL −20% · jual semua di TP1 · maks 180 hari",
+   "total": 16.5,
+   "maxdd": -43.5,
+   "sharpe": 0.18,
+   "menang": 65.8,
+   "transaksi": 258
+  },
+  "19": {
+   "keluar": "TP1 +15% · SL −12% · jual 50% di +15%, sisa di +30% · maks 60 hari",
+   "total": 99.3,
+   "maxdd": -33.9,
+   "sharpe": 0.62,
+   "menang": 51.0,
+   "transaksi": 209
+  },
+  "20": {
+   "keluar": "TP1 +15% · SL −12% · jual 50% di +15%, sisa di +30% · maks 90 hari",
+   "total": 105.3,
+   "maxdd": -33.9,
+   "sharpe": 0.64,
+   "menang": 51.7,
+   "transaksi": 209
+  },
+  "21": {
+   "keluar": "TP1 +15% · SL −12% · jual 50% di +15%, sisa di +30% · maks 180 hari",
+   "total": 99.5,
+   "maxdd": -33.9,
+   "sharpe": 0.62,
+   "menang": 51.7,
+   "transaksi": 206
+  },
+  "22": {
+   "keluar": "TP1 +15% · SL −12% · jual semua di TP1 · maks 60 hari",
+   "total": 134.4,
+   "maxdd": -33.0,
+   "sharpe": 0.67,
+   "menang": 51.4,
+   "transaksi": 246
+  },
+  "23": {
+   "keluar": "TP1 +15% · SL −12% · jual semua di TP1 · maks 90 hari",
+   "total": 137.4,
+   "maxdd": -29.9,
+   "sharpe": 0.68,
+   "menang": 51.8,
+   "transaksi": 246
+  },
+  "24": {
+   "keluar": "TP1 +15% · SL −12% · jual semua di TP1 · maks 180 hari",
+   "total": 130.2,
+   "maxdd": -29.9,
+   "sharpe": 0.67,
+   "menang": 51.5,
+   "transaksi": 242
+  },
+  "25": {
+   "keluar": "TP1 +15% · SL −15% · jual 50% di +15%, sisa di +30% · maks 60 hari",
+   "total": 45.7,
+   "maxdd": -40.5,
+   "sharpe": 0.36,
+   "menang": 52.1,
+   "transaksi": 195
+  },
+  "26": {
+   "keluar": "TP1 +15% · SL −15% · jual 50% di +15%, sisa di +30% · maks 90 hari",
+   "total": 54.0,
+   "maxdd": -39.9,
+   "sharpe": 0.41,
+   "menang": 53.0,
+   "transaksi": 193
+  },
+  "27": {
+   "keluar": "TP1 +15% · SL −15% · jual 50% di +15%, sisa di +30% · maks 180 hari",
+   "total": 49.6,
+   "maxdd": -39.5,
+   "sharpe": 0.39,
+   "menang": 52.7,
+   "transaksi": 189
+  },
+  "28": {
+   "keluar": "TP1 +15% · SL −15% · jual semua di TP1 · maks 60 hari",
+   "total": 69.8,
+   "maxdd": -37.7,
+   "sharpe": 0.45,
+   "menang": 52.8,
+   "transaksi": 234
+  },
+  "29": {
+   "keluar": "TP1 +15% · SL −15% · jual semua di TP1 · maks 90 hari",
+   "total": 80.5,
+   "maxdd": -37.5,
+   "sharpe": 0.5,
+   "menang": 53.7,
+   "transaksi": 230
+  },
+  "30": {
+   "keluar": "TP1 +15% · SL −15% · jual semua di TP1 · maks 180 hari",
+   "total": 72.0,
+   "maxdd": -37.5,
+   "sharpe": 0.46,
+   "menang": 53.5,
+   "transaksi": 226
+  },
+  "31": {
+   "keluar": "TP1 +15% · SL −20% · jual 50% di +15%, sisa di +30% · maks 60 hari",
+   "total": 27.3,
+   "maxdd": -45.1,
+   "sharpe": 0.26,
+   "menang": 55.1,
+   "transaksi": 187
+  },
+  "32": {
+   "keluar": "TP1 +15% · SL −20% · jual 50% di +15%, sisa di +30% · maks 90 hari",
+   "total": 26.6,
+   "maxdd": -44.3,
+   "sharpe": 0.25,
+   "menang": 56.0,
+   "transaksi": 183
+  },
+  "33": {
+   "keluar": "TP1 +15% · SL −20% · jual 50% di +15%, sisa di +30% · maks 180 hari",
+   "total": 18.8,
+   "maxdd": -43.6,
+   "sharpe": 0.2,
+   "menang": 55.9,
+   "transaksi": 177
+  },
+  "34": {
+   "keluar": "TP1 +15% · SL −20% · jual semua di TP1 · maks 60 hari",
+   "total": 28.4,
+   "maxdd": -45.4,
+   "sharpe": 0.25,
+   "menang": 55.0,
+   "transaksi": 224
+  },
+  "35": {
+   "keluar": "TP1 +15% · SL −20% · jual semua di TP1 · maks 90 hari",
+   "total": 28.9,
+   "maxdd": -43.0,
+   "sharpe": 0.25,
+   "menang": 55.8,
+   "transaksi": 218
+  },
+  "36": {
+   "keluar": "TP1 +15% · SL −20% · jual semua di TP1 · maks 180 hari",
+   "total": 19.7,
+   "maxdd": -43.2,
+   "sharpe": 0.2,
+   "menang": 55.7,
+   "transaksi": 211
+  },
+  "37": {
+   "keluar": "TP1 +20% · SL −12% · jual 50% di +20%, sisa di +40% · maks 60 hari",
+   "total": 111.3,
+   "maxdd": -32.0,
+   "sharpe": 0.62,
+   "menang": 45.9,
+   "transaksi": 189
+  },
+  "38": {
+   "keluar": "TP1 +20% · SL −12% · jual 50% di +20%, sisa di +40% · maks 90 hari",
+   "total": 116.0,
+   "maxdd": -32.0,
+   "sharpe": 0.64,
+   "menang": 46.7,
+   "transaksi": 188
+  },
+  "39": {
+   "keluar": "TP1 +20% · SL −12% · jual 50% di +20%, sisa di +40% · maks 180 hari",
+   "total": 109.8,
+   "maxdd": -32.0,
+   "sharpe": 0.62,
+   "menang": 46.3,
+   "transaksi": 184
+  },
+  "40": {
+   "keluar": "TP1 +20% · SL −12% · jual semua di TP1 · maks 60 hari",
+   "total": 220.6,
+   "maxdd": -29.3,
+   "sharpe": 0.76,
+   "menang": 46.3,
+   "transaksi": 231
+  },
+  "41": {
+   "keluar": "TP1 +20% · SL −12% · jual semua di TP1 · maks 90 hari",
+   "total": 219.6,
+   "maxdd": -29.3,
+   "sharpe": 0.76,
+   "menang": 46.7,
+   "transaksi": 231
+  },
+  "42": {
+   "keluar": "TP1 +20% · SL −12% · jual semua di TP1 · maks 180 hari",
+   "total": 191.4,
+   "maxdd": -29.3,
+   "sharpe": 0.72,
+   "menang": 46.0,
+   "transaksi": 226
+  },
+  "43": {
+   "keluar": "TP1 +20% · SL −15% · jual 50% di +20%, sisa di +40% · maks 60 hari",
+   "total": 67.2,
+   "maxdd": -36.4,
+   "sharpe": 0.44,
+   "menang": 47.3,
+   "transaksi": 180
+  },
+  "44": {
+   "keluar": "TP1 +20% · SL −15% · jual 50% di +20%, sisa di +40% · maks 90 hari",
+   "total": 76.6,
+   "maxdd": -35.5,
+   "sharpe": 0.48,
+   "menang": 48.0,
+   "transaksi": 177
+  },
+  "45": {
+   "keluar": "TP1 +20% · SL −15% · jual 50% di +20%, sisa di +40% · maks 180 hari",
+   "total": 66.3,
+   "maxdd": -35.5,
+   "sharpe": 0.44,
+   "menang": 47.7,
+   "transaksi": 174
+  },
+  "46": {
+   "keluar": "TP1 +20% · SL −15% · jual semua di TP1 · maks 60 hari",
+   "total": 101.6,
+   "maxdd": -35.3,
+   "sharpe": 0.51,
+   "menang": 47.0,
+   "transaksi": 219
+  },
+  "47": {
+   "keluar": "TP1 +20% · SL −15% · jual semua di TP1 · maks 90 hari",
+   "total": 104.2,
+   "maxdd": -35.3,
+   "sharpe": 0.52,
+   "menang": 47.4,
+   "transaksi": 217
+  },
+  "48": {
+   "keluar": "TP1 +20% · SL −15% · jual semua di TP1 · maks 180 hari",
+   "total": 87.4,
+   "maxdd": -35.3,
+   "sharpe": 0.46,
+   "menang": 46.9,
+   "transaksi": 213
+  },
+  "49": {
+   "keluar": "TP1 +20% · SL −20% · jual 50% di +20%, sisa di +40% · maks 60 hari",
+   "total": 60.9,
+   "maxdd": -41.5,
+   "sharpe": 0.41,
+   "menang": 52.1,
+   "transaksi": 167
+  },
+  "50": {
+   "keluar": "TP1 +20% · SL −20% · jual 50% di +20%, sisa di +40% · maks 90 hari",
+   "total": 51.6,
+   "maxdd": -41.2,
+   "sharpe": 0.36,
+   "menang": 51.9,
+   "transaksi": 163
+  },
+  "51": {
+   "keluar": "TP1 +20% · SL −20% · jual 50% di +20%, sisa di +40% · maks 180 hari",
+   "total": 40.6,
+   "maxdd": -40.6,
+   "sharpe": 0.31,
+   "menang": 51.9,
+   "transaksi": 158
+  },
+  "52": {
+   "keluar": "TP1 +20% · SL −20% · jual semua di TP1 · maks 60 hari",
+   "total": 62.9,
+   "maxdd": -41.6,
+   "sharpe": 0.38,
+   "menang": 49.5,
+   "transaksi": 208
+  },
+  "53": {
+   "keluar": "TP1 +20% · SL −20% · jual semua di TP1 · maks 90 hari",
+   "total": 52.4,
+   "maxdd": -41.6,
+   "sharpe": 0.34,
+   "menang": 50.0,
+   "transaksi": 203
+  },
+  "54": {
+   "keluar": "TP1 +20% · SL −20% · jual semua di TP1 · maks 180 hari",
+   "total": 41.1,
+   "maxdd": -41.6,
+   "sharpe": 0.29,
+   "menang": 49.7,
+   "transaksi": 194
+  },
+  "55": {
+   "keluar": "TP1 +30% · SL −12% · jual 50% di +30%, sisa di +60% · maks 60 hari",
+   "total": 56.3,
+   "maxdd": -38.8,
+   "sharpe": 0.37,
+   "menang": 35.5,
+   "transaksi": 155
+  },
+  "56": {
+   "keluar": "TP1 +30% · SL −12% · jual 50% di +30%, sisa di +60% · maks 90 hari",
+   "total": 117.5,
+   "maxdd": -29.6,
+   "sharpe": 0.63,
+   "menang": 36.4,
+   "transaksi": 146
+  },
+  "57": {
+   "keluar": "TP1 +30% · SL −12% · jual 50% di +30%, sisa di +60% · maks 180 hari",
+   "total": 99.4,
+   "maxdd": -30.1,
+   "sharpe": 0.56,
+   "menang": 36.2,
+   "transaksi": 138
+  },
+  "58": {
+   "keluar": "TP1 +30% · SL −12% · jual semua di TP1 · maks 60 hari",
+   "total": 72.0,
+   "maxdd": -37.6,
+   "sharpe": 0.44,
+   "menang": 35.6,
+   "transaksi": 182
+  },
+  "59": {
+   "keluar": "TP1 +30% · SL −12% · jual semua di TP1 · maks 90 hari",
+   "total": 75.2,
+   "maxdd": -39.4,
+   "sharpe": 0.44,
+   "menang": 34.3,
+   "transaksi": 178
+  },
+  "60": {
+   "keluar": "TP1 +30% · SL −12% · jual semua di TP1 · maks 180 hari",
+   "total": 72.5,
+   "maxdd": -39.4,
+   "sharpe": 0.44,
+   "menang": 34.3,
+   "transaksi": 172
+  },
+  "61": {
+   "keluar": "TP1 +30% · SL −15% · jual 50% di +30%, sisa di +60% · maks 60 hari",
+   "total": 12.1,
+   "maxdd": -47.0,
+   "sharpe": 0.14,
+   "menang": 36.9,
+   "transaksi": 152
+  },
+  "62": {
+   "keluar": "TP1 +30% · SL −15% · jual 50% di +30%, sisa di +60% · maks 90 hari",
+   "total": 66.9,
+   "maxdd": -33.7,
+   "sharpe": 0.42,
+   "menang": 37.7,
+   "transaksi": 141
+  },
+  "63": {
+   "keluar": "TP1 +30% · SL −15% · jual 50% di +30%, sisa di +60% · maks 180 hari",
+   "total": 68.6,
+   "maxdd": -33.3,
+   "sharpe": 0.44,
+   "menang": 38.5,
+   "transaksi": 130
+  },
+  "64": {
+   "keluar": "TP1 +30% · SL −15% · jual semua di TP1 · maks 60 hari",
+   "total": 14.7,
+   "maxdd": -46.0,
+   "sharpe": 0.21,
+   "menang": 36.6,
+   "transaksi": 178
+  },
+  "65": {
+   "keluar": "TP1 +30% · SL −15% · jual semua di TP1 · maks 90 hari",
+   "total": 31.4,
+   "maxdd": -46.0,
+   "sharpe": 0.29,
+   "menang": 36.2,
+   "transaksi": 172
+  },
+  "66": {
+   "keluar": "TP1 +30% · SL −15% · jual semua di TP1 · maks 180 hari",
+   "total": 23.2,
+   "maxdd": -46.0,
+   "sharpe": 0.24,
+   "menang": 36.3,
+   "transaksi": 163
+  },
+  "67": {
+   "keluar": "TP1 +30% · SL −20% · jual 50% di +30%, sisa di +60% · maks 60 hari",
+   "total": 29.9,
+   "maxdd": -48.4,
+   "sharpe": 0.25,
+   "menang": 42.1,
+   "transaksi": 145
+  },
+  "68": {
+   "keluar": "TP1 +30% · SL −20% · jual 50% di +30%, sisa di +60% · maks 90 hari",
+   "total": 42.9,
+   "maxdd": -45.4,
+   "sharpe": 0.31,
+   "menang": 40.6,
+   "transaksi": 135
+  },
+  "69": {
+   "keluar": "TP1 +30% · SL −20% · jual 50% di +30%, sisa di +60% · maks 180 hari",
+   "total": 14.9,
+   "maxdd": -47.7,
+   "sharpe": 0.15,
+   "menang": 40.0,
+   "transaksi": 124
+  },
+  "70": {
+   "keluar": "TP1 +30% · SL −20% · jual semua di TP1 · maks 60 hari",
+   "total": 20.2,
+   "maxdd": -49.5,
+   "sharpe": 0.24,
+   "menang": 41.7,
+   "transaksi": 160
+  },
+  "71": {
+   "keluar": "TP1 +30% · SL −20% · jual semua di TP1 · maks 90 hari",
+   "total": 28.6,
+   "maxdd": -49.0,
+   "sharpe": 0.28,
+   "menang": 41.2,
+   "transaksi": 151
+  },
+  "72": {
+   "keluar": "TP1 +30% · SL −20% · jual semua di TP1 · maks 180 hari",
+   "total": 16.2,
+   "maxdd": -49.0,
+   "sharpe": 0.22,
+   "menang": 40.7,
+   "transaksi": 142
+  },
+  "73": {
+   "keluar": "Trailing stop 15% dari harga tertinggi · SL awal −12% · maks 180 hari",
+   "total": 158.1,
+   "maxdd": -49.8,
+   "sharpe": 0.66,
+   "menang": 32.2,
+   "transaksi": 148
+  },
+  "74": {
+   "keluar": "Trailing stop 15% dari harga tertinggi · SL awal −15% · maks 180 hari",
+   "total": 137.3,
+   "maxdd": -55.8,
+   "sharpe": 0.62,
+   "menang": 34.0,
+   "transaksi": 141
+  },
+  "75": {
+   "keluar": "Trailing stop 15% dari harga tertinggi · SL awal −20% · maks 180 hari",
+   "total": 79.9,
+   "maxdd": -65.0,
+   "sharpe": 0.5,
+   "menang": 34.5,
+   "transaksi": 139
+  },
+  "76": {
+   "keluar": "Trailing stop 20% dari harga tertinggi · SL awal −12% · maks 180 hari",
+   "total": 126.8,
+   "maxdd": -41.2,
+   "sharpe": 0.69,
+   "menang": 29.5,
+   "transaksi": 113
+  },
+  "77": {
+   "keluar": "Trailing stop 20% dari harga tertinggi · SL awal −15% · maks 180 hari",
+   "total": 127.8,
+   "maxdd": -38.0,
+   "sharpe": 0.71,
+   "menang": 33.7,
+   "transaksi": 102
+  },
+  "78": {
+   "keluar": "Trailing stop 20% dari harga tertinggi · SL awal −20% · maks 180 hari",
+   "total": 13.4,
+   "maxdd": -56.9,
+   "sharpe": 0.25,
+   "menang": 32.0,
+   "transaksi": 99
+  },
+  "79": {
+   "keluar": "Trailing stop 25% dari harga tertinggi · SL awal −12% · maks 180 hari",
+   "total": 112.7,
+   "maxdd": -49.4,
+   "sharpe": 0.59,
+   "menang": 28.1,
+   "transaksi": 99
+  },
+  "80": {
+   "keluar": "Trailing stop 25% dari harga tertinggi · SL awal −15% · maks 180 hari",
+   "total": 63.5,
+   "maxdd": -51.0,
+   "sharpe": 0.5,
+   "menang": 32.2,
+   "transaksi": 89
+  },
+  "81": {
+   "keluar": "Trailing stop 25% dari harga tertinggi · SL awal −20% · maks 180 hari",
+   "total": 63.0,
+   "maxdd": -46.5,
+   "sharpe": 0.46,
+   "menang": 33.7,
+   "transaksi": 84
+  },
+  "82": {
+   "keluar": "Trailing stop 30% dari harga tertinggi · SL awal −12% · maks 180 hari",
+   "total": 234.8,
+   "maxdd": -37.0,
+   "sharpe": 0.72,
+   "menang": 25.6,
+   "transaksi": 89
+  },
+  "83": {
+   "keluar": "Trailing stop 30% dari harga tertinggi · SL awal −15% · maks 180 hari",
+   "total": 230.6,
+   "maxdd": -44.1,
+   "sharpe": 0.69,
+   "menang": 29.1,
+   "transaksi": 81
+  },
+  "84": {
+   "keluar": "Trailing stop 30% dari harga tertinggi · SL awal −20% · maks 180 hari",
+   "total": 246.9,
+   "maxdd": -45.0,
+   "sharpe": 0.69,
+   "menang": 33.3,
+   "transaksi": 70
+  },
+  "85": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA20 · SL awal −12% · maks 180 hari",
+   "total": 145.8,
+   "maxdd": -52.8,
+   "sharpe": 0.68,
+   "menang": 33.8,
+   "transaksi": 236
+  },
+  "86": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −12% · maks 180 hari",
+   "total": 191.0,
+   "maxdd": -53.5,
+   "sharpe": 0.66,
+   "menang": 33.2,
+   "transaksi": 201
+  },
+  "87": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA20 · SL awal −15% · maks 180 hari",
+   "total": 115.7,
+   "maxdd": -56.5,
+   "sharpe": 0.6,
+   "menang": 33.3,
+   "transaksi": 233
+  },
+  "88": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −15% · maks 180 hari",
+   "total": 166.5,
+   "maxdd": -58.4,
+   "sharpe": 0.62,
+   "menang": 33.3,
+   "transaksi": 198
+  },
+  "89": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA20 · SL awal −20% · maks 180 hari",
+   "total": 102.6,
+   "maxdd": -56.7,
+   "sharpe": 0.57,
+   "menang": 34.3,
+   "transaksi": 230
+  },
+  "90": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA20 2 hari · SL awal −20% · maks 180 hari",
+   "total": 144.9,
+   "maxdd": -59.0,
+   "sharpe": 0.61,
+   "menang": 34.7,
+   "transaksi": 194
+  },
+  "91": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −12% · maks 180 hari",
+   "total": 76.2,
+   "maxdd": -48.0,
+   "sharpe": 0.51,
+   "menang": 32.7,
+   "transaksi": 159
+  },
+  "92": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA50 2 hari · SL awal −12% · maks 180 hari",
+   "total": 66.5,
+   "maxdd": -44.8,
+   "sharpe": 0.51,
+   "menang": 34.0,
+   "transaksi": 147
+  },
+  "93": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −15% · maks 180 hari",
+   "total": 52.7,
+   "maxdd": -49.1,
+   "sharpe": 0.43,
+   "menang": 33.2,
+   "transaksi": 156
+  },
+  "94": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA50 2 hari · SL awal −15% · maks 180 hari",
+   "total": 41.3,
+   "maxdd": -46.9,
+   "sharpe": 0.39,
+   "menang": 33.9,
+   "transaksi": 143
+  },
+  "95": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −20% · maks 180 hari",
+   "total": 37.8,
+   "maxdd": -50.5,
+   "sharpe": 0.39,
+   "menang": 34.0,
+   "transaksi": 155
+  },
+  "96": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA50 2 hari · SL awal −20% · maks 180 hari",
+   "total": 18.1,
+   "maxdd": -52.2,
+   "sharpe": 0.29,
+   "menang": 35.1,
+   "transaksi": 141
+  },
+  "97": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA100 · SL awal −12% · maks 180 hari",
+   "total": 71.3,
+   "maxdd": -46.9,
+   "sharpe": 0.47,
+   "menang": 30.2,
+   "transaksi": 130
+  },
+  "98": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA100 2 hari · SL awal −12% · maks 180 hari",
+   "total": 101.6,
+   "maxdd": -44.5,
+   "sharpe": 0.49,
+   "menang": 27.1,
+   "transaksi": 117
+  },
+  "99": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA100 · SL awal −15% · maks 180 hari",
+   "total": 58.6,
+   "maxdd": -49.6,
+   "sharpe": 0.42,
+   "menang": 30.5,
+   "transaksi": 129
+  },
+  "100": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA100 2 hari · SL awal −15% · maks 180 hari",
+   "total": 82.5,
+   "maxdd": -48.0,
+   "sharpe": 0.45,
+   "menang": 27.7,
+   "transaksi": 115
+  },
+  "101": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA100 · SL awal −20% · maks 180 hari",
+   "total": 7.9,
+   "maxdd": -54.4,
+   "sharpe": 0.21,
+   "menang": 31.7,
+   "transaksi": 127
+  },
+  "102": {
+   "keluar": "Ikuti tren: jual bila tutup di bawah MA100 2 hari · SL awal −20% · maks 180 hari",
+   "total": 20.0,
+   "maxdd": -46.2,
+   "sharpe": 0.27,
+   "menang": 30.1,
+   "transaksi": 111
+  }
+ },
+ "putusan": {
+  "pakai": false,
+  "alasan": "di luar sampel: jangka menengah +113.3% · maks turun -53.1% · Sharpe 0.59 · menang 39.6% · 205 transaksi — rencana sekarang +108.5% · maks turun -20.8% · Sharpe 0.77 · menang 74.0% · 330 transaksi"
+ },
+ "model": {
+  "versi": 1,
+  "dibuat": "2026-12-04T03:03:33+00:00",
+  "dibuat_wib": "4 Des 2026 10:03 WIB",
+  "pakai": false,
+  "putusan": "di luar sampel: jangka menengah +113.3% · maks turun -53.1% · Sharpe 0.59 · menang 39.6% · 205 transaksi — rencana sekarang +108.5% · maks turun -20.8% · Sharpe 0.77 · menang 74.0% · 330 transaksi",
+  "batas_skor": 4,
+  "keluar": {
+   "radar_naik": {
+    "jenis": "tren",
+    "ma": 50,
+    "sl": 12,
+    "konf": 1,
+    "maks": 180,
+    "idx": 91,
+    "teks": "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −12% · maks 180 hari"
+   },
+   "awal_stage2": {
+    "jenis": "rencana",
+    "tp1": 5,
+    "sl": 12,
+    "porsi": 0.5,
+    "maks": 30,
+    "idx": 0,
+    "teks": "TP1 +5% · SL −12% · jual 50% di +5%, sisa di +10% · maks 30 hari"
+   },
+   "tembus_dasar": {
+    "jenis": "rencana",
+    "tp1": 15,
+    "sl": 15,
+    "porsi": 1.0,
+    "maks": 180,
+    "idx": 30,
+    "teks": "TP1 +15% · SL −15% · jual semua di TP1 · maks 180 hari"
+   },
+   "pullback_fib": null
+  },
+  "uji": {
+   "radar_naik": {
+    "n": 213,
+    "bulan": 29,
+    "menang": 37.6,
+    "rata": 10.31,
+    "median": -3.01,
+    "t": 1.28
+   },
+   "awal_stage2": {
+    "n": 335,
+    "bulan": 32,
+    "menang": 39.1,
+    "rata": 6.49,
+    "median": -3.3,
+    "t": 1.84
+   },
+   "tembus_dasar": {
+    "n": 5,
+    "bulan": 4,
+    "menang": 40.0,
+    "rata": -2.37,
+    "median": -15.36,
+    "t": -0.23
+   },
+   "pullback_fib": {
+    "n": 229,
+    "bulan": 18,
+    "menang": 50.7,
+    "rata": 2.58,
+    "median": 0.24,
+    "t": 1.71
+   }
+  }
+ }
+}

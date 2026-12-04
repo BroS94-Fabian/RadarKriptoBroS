@@ -1,0 +1,72 @@
+{
+ "versi": 1,
+ "dibuat": "2026-12-04T03:03:33+00:00",
+ "dibuat_wib": "4 Des 2026 10:03 WIB",
+ "pakai": false,
+ "putusan": "di luar sampel: jangka menengah +113.3% · maks turun -53.1% · Sharpe 0.59 · menang 39.6% · 205 transaksi — rencana sekarang +108.5% · maks turun -20.8% · Sharpe 0.77 · menang 74.0% · 330 transaksi",
+ "batas_skor": 4,
+ "keluar": {
+  "radar_naik": {
+   "jenis": "tren",
+   "ma": 50,
+   "sl": 12,
+   "konf": 1,
+   "maks": 180,
+   "idx": 91,
+   "teks": "Ikuti tren: jual bila tutup di bawah MA50 · SL awal −12% · maks 180 hari"
+  },
+  "awal_stage2": {
+   "jenis": "rencana",
+   "tp1": 5,
+   "sl": 12,
+   "porsi": 0.5,
+   "maks": 30,
+   "idx": 0,
+   "teks": "TP1 +5% · SL −12% · jual 50% di +5%, sisa di +10% · maks 30 hari"
+  },
+  "tembus_dasar": {
+   "jenis": "rencana",
+   "tp1": 15,
+   "sl": 15,
+   "porsi": 1.0,
+   "maks": 180,
+   "idx": 30,
+   "teks": "TP1 +15% · SL −15% · jual semua di TP1 · maks 180 hari"
+  },
+  "pullback_fib": null
+ },
+ "uji": {
+  "radar_naik": {
+   "n": 213,
+   "bulan": 29,
+   "menang": 37.6,
+   "rata": 10.31,
+   "median": -3.01,
+   "t": 1.28
+  },
+  "awal_stage2": {
+   "n": 335,
+   "bulan": 32,
+   "menang": 39.1,
+   "rata": 6.49,
+   "median": -3.3,
+   "t": 1.84
+  },
+  "tembus_dasar": {
+   "n": 5,
+   "bulan": 4,
+   "menang": 40.0,
+   "rata": -2.37,
+   "median": -15.36,
+   "t": -0.23
+  },
+  "pullback_fib": {
+   "n": 229,
+   "bulan": 18,
+   "menang": 50.7,
+   "rata": 2.58,
+   "median": 0.24,
+   "t": 1.71
+  }
+ }
+}
