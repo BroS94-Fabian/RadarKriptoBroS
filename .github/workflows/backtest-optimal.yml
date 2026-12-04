@@ -1,0 +1,69 @@
+name: Optimasi Hasil
+
+on:
+  workflow_dispatch:
+    inputs:
+      tahap:
+        description: "data = tarik candle harian · model = optimasi dari candle tersimpan · semua"
+        default: "semua"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar-optimal
+  cancel-in-progress: false
+
+jobs:
+  uji:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      TAHAP: ${{ github.event.inputs.tahap || 'semua' }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Pasang library
+        run: pip install -r requirements.txt
+
+      - name: Tarik candle harian
+        if: env.TAHAP != 'model'
+        run: python backtest_optimal.py data
+
+      - name: Simpan candle ke cabang data-optimal
+        if: env.TAHAP != 'model'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          b1=$(git hash-object -w backtest_optimal/candle.csv.gz)
+          b2=$(git hash-object -w backtest_optimal/meta.json)
+          t1=$(printf '100644 blob %s\tcandle.csv.gz\n100644 blob %s\tmeta.json\n' "$b1" "$b2" | git mktree)
+          t2=$(printf '040000 tree %s\tbacktest_optimal\n' "$t1" | git mktree)
+          c=$(git commit-tree "$t2" -m "candle harian $(date -u +%F)")
+          git push -f origin "$c:refs/heads/data-optimal"
+
+      - name: Ambil candle tersimpan
+        if: env.TAHAP == 'model'
+        run: |
+          git fetch --depth 1 origin data-optimal
+          mkdir -p backtest_optimal
+          git show FETCH_HEAD:backtest_optimal/candle.csv.gz > backtest_optimal/candle.csv.gz
+          git show FETCH_HEAD:backtest_optimal/meta.json > backtest_optimal/meta.json
+
+      - name: Optimasi walk-forward
+        if: env.TAHAP != 'data'
+        run: python backtest_optimal.py model
+
+      - name: Simpan hasil
+        if: always() && env.TAHAP != 'data'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add backtest_optimal/ || exit 0
+          git commit -m "optimasi: perbarui hasil" || exit 0
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
