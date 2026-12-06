@@ -13,25 +13,25 @@
   "model_aktif": true,
   "nama": "LEMAH",
   "nilai": {
-   "alt_r30": -35.6,
-   "alt_rs": 7.8,
+   "alt_r30": -35.4,
+   "alt_rs": 7.9,
    "btc_r30": -43.4,
-   "d_lebar50": -2.2,
+   "d_lebar50": -2.3,
    "lebar50": 3.0,
-   "n_koin": 134.0,
+   "n_koin": 132.0,
    "s2": 2.3,
-   "s4": 84.6
+   "s4": 84.4
   },
   "skor": -3,
-  "ts": "2026-12-06T01:39:09+00:00"
+  "ts": "2026-12-06T05:16:42+00:00"
  },
  "last_summary": "2026-12-06",
  "pasar": {
-  "harga": 43541.9,
+  "harga": 43864.0,
   "ma": 69926.836,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-06T01:39:09+00:00"
+  "ts": "2026-12-06T05:16:42+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -1699,7 +1699,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-06T01:39:09+00:00"
+  "ts": "2026-12-06T05:16:42+00:00"
  },
  "siklus": {
   "btc": {
@@ -1722,15 +1722,15 @@
    "1": 5,
    "2": 3,
    "3": 12,
-   "4": 110
+   "4": 108
   },
   "persen_naik": 2,
-  "persen_turun": 85,
+  "persen_turun": 84,
   "siap_tembus": [
    "STRK"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-06T01:39:09+00:00"
+  "ts": "2026-12-06T05:16:42+00:00"
  },
  "stage2": {}
 }
