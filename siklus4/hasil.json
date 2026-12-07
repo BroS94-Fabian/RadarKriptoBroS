@@ -2,119 +2,119 @@
  "jangkauan": [
   {
    "akhir": {
-    "p10": -27.1,
-    "p25": -14.1,
-    "p50": 2.8,
-    "p75": 27.5,
-    "p90": 55.4
+    "p10": -26.2,
+    "p25": -13.7,
+    "p50": 2.9,
+    "p75": 25.5,
+    "p90": 50.5
    },
    "tertinggi": {
-    "p10": 2.9,
-    "p25": 8.2,
-    "p50": 18.1,
-    "p75": 39.0,
-    "p90": 71.6
+    "p10": 2.6,
+    "p25": 7.5,
+    "p50": 16.7,
+    "p75": 36.0,
+    "p90": 68.1
    },
    "terendah": {
-    "p10": -39.8,
-    "p25": -25.0,
-    "p50": -13.3,
-    "p75": -5.5,
-    "p90": -1.9
+    "p10": -37.4,
+    "p25": -24.0,
+    "p50": -12.4,
+    "p75": -5.1,
+    "p90": -1.7
    },
    "kondisi": "Semua hari sejak 2017",
-   "n": 3329,
-   "sentuh_turun_10": 59.4,
-   "sentuh_naik_10": 70.2,
-   "sentuh_turun_20": 35.0,
-   "sentuh_naik_20": 46.6
+   "n": 3343,
+   "sentuh_turun_10": 56.8,
+   "sentuh_naik_10": 68.2,
+   "sentuh_turun_20": 33.2,
+   "sentuh_naik_20": 43.8
   },
   {
    "akhir": {
-    "p10": -23.4,
-    "p25": -12.6,
+    "p10": -22.6,
+    "p25": -11.2,
     "p50": 3.4,
-    "p75": 22.6,
-    "p90": 38.3
+    "p75": 18.4,
+    "p90": 36.4
    },
    "tertinggi": {
-    "p10": 5.8,
-    "p25": 10.5,
-    "p50": 17.8,
-    "p75": 31.5,
-    "p90": 48.6
+    "p10": 5.6,
+    "p25": 9.7,
+    "p50": 16.8,
+    "p75": 28.8,
+    "p90": 43.9
    },
    "terendah": {
-    "p10": -34.8,
-    "p25": -20.1,
-    "p50": -9.7,
-    "p75": -5.2,
+    "p10": -33.5,
+    "p25": -19.1,
+    "p50": -9.2,
+    "p75": -5.1,
     "p90": -2.5
    },
    "kondisi": "Stage harian BTC sama (Stage 4)",
    "n": 632,
-   "sentuh_turun_10": 48.9,
-   "sentuh_naik_10": 75.8,
-   "sentuh_turun_20": 25.2,
-   "sentuh_naik_20": 44.8
+   "sentuh_turun_10": 46.0,
+   "sentuh_naik_10": 73.4,
+   "sentuh_turun_20": 22.5,
+   "sentuh_naik_20": 41.3
   },
   {
    "akhir": {
-    "p10": -16.8,
-    "p25": -4.8,
-    "p50": 19.3,
-    "p75": 34.8,
-    "p90": 53.1
+    "p10": -26.2,
+    "p25": -15.9,
+    "p50": 1.2,
+    "p75": 23.0,
+    "p90": 40.0
    },
    "tertinggi": {
-    "p10": 9.6,
-    "p25": 16.0,
-    "p50": 31.7,
-    "p75": 45.3,
-    "p90": 75.4
+    "p10": 1.7,
+    "p25": 7.1,
+    "p50": 15.9,
+    "p75": 30.6,
+    "p90": 49.2
    },
    "terendah": {
-    "p10": -26.8,
-    "p25": -19.6,
-    "p50": -8.4,
-    "p75": -3.6,
-    "p90": -1.2
+    "p10": -39.6,
+    "p25": -22.5,
+    "p50": -9.9,
+    "p75": -3.9,
+    "p90": -1.6
    },
-   "kondisi": "Stage mingguan BTC sama (Stage 1)",
-   "n": 441,
-   "sentuh_turun_10": 46.7,
-   "sentuh_naik_10": 89.6,
-   "sentuh_turun_20": 24.0,
-   "sentuh_naik_20": 73.5
+   "kondisi": "Stage mingguan BTC sama (Stage 4)",
+   "n": 812,
+   "sentuh_turun_10": 49.6,
+   "sentuh_naik_10": 66.6,
+   "sentuh_turun_20": 31.9,
+   "sentuh_naik_20": 39.0
   },
   {
    "akhir": {
-    "p10": -14.1,
-    "p25": 8.6,
-    "p50": 27.5,
-    "p75": 42.6,
-    "p90": 78.8
+    "p10": -13.5,
+    "p25": 3.7,
+    "p50": 24.1,
+    "p75": 40.5,
+    "p90": 68.8
    },
    "tertinggi": {
-    "p10": 6.4,
-    "p25": 17.4,
-    "p50": 37.0,
-    "p75": 50.9,
-    "p90": 86.6
+    "p10": 4.9,
+    "p25": 16.2,
+    "p50": 31.0,
+    "p75": 49.2,
+    "p90": 79.8
    },
    "terendah": {
-    "p10": -20.6,
-    "p25": -14.8,
-    "p50": -6.0,
-    "p75": -2.6,
-    "p90": -0.9
+    "p10": -21.2,
+    "p25": -13.1,
+    "p50": -5.8,
+    "p75": -2.5,
+    "p90": -0.8
    },
-   "kondisi": "Fase siklus sama: 344–494 hari setelah puncak siklus",
-   "n": 315,
-   "sentuh_turun_10": 35.2,
-   "sentuh_naik_10": 85.7,
-   "sentuh_turun_20": 11.1,
-   "sentuh_naik_20": 70.8
+   "kondisi": "Fase siklus sama: 351–501 hari setelah puncak siklus",
+   "n": 322,
+   "sentuh_turun_10": 32.3,
+   "sentuh_naik_10": 83.5,
+   "sentuh_turun_20": 11.5,
+   "sentuh_naik_20": 68.6
   }
  ],
  "perbandingan": {
@@ -132,10 +132,10 @@
     "turun_pct": -86.9,
     "hari_puncak_ke_dasar": 410,
     "selesai": true,
-    "pulih_hari_sama": 53.6,
-    "dari_puncak_hari_sama": -79.9,
-    "mirip_halving": 0.54,
-    "mirip_puncak": 0.24
+    "pulih_hari_sama": 38.4,
+    "dari_puncak_hari_sama": -80.3,
+    "mirip_halving": 0.53,
+    "mirip_puncak": 0.23
    },
    {
     "siklus": "2016",
@@ -150,9 +150,9 @@
     "turun_pct": -84.1,
     "hari_puncak_ke_dasar": 363,
     "selesai": true,
-    "pulih_hari_sama": 24.5,
-    "dari_puncak_hari_sama": -81.5,
-    "mirip_halving": 0.4,
+    "pulih_hari_sama": 2.3,
+    "dari_puncak_hari_sama": -81.7,
+    "mirip_halving": 0.39,
     "mirip_puncak": 0.33
    },
    {
@@ -168,9 +168,9 @@
     "turun_pct": -77.6,
     "hari_puncak_ke_dasar": 376,
     "selesai": true,
-    "pulih_hari_sama": 6.2,
-    "dari_puncak_hari_sama": -75.8,
-    "mirip_halving": 0.74,
+    "pulih_hari_sama": 4.9,
+    "dari_puncak_hari_sama": -74.7,
+    "mirip_halving": 0.73,
     "mirip_puncak": 0.75
    },
    {
@@ -181,13 +181,13 @@
     "naik_halving_ke_puncak": 1.9,
     "hari_halving_ke_puncak": 534,
     "naik_dasar_ke_puncak": 8.2,
-    "dasar": 55130.0,
-    "dasar_tgl": "2026-11-21",
-    "turun_pct": -56.3,
-    "hari_puncak_ke_dasar": 411,
+    "dasar": 40832.87,
+    "dasar_tgl": "2026-12-05",
+    "turun_pct": -67.6,
+    "hari_puncak_ke_dasar": 425,
     "selesai": false,
-    "pulih_hari_sama": 8.9,
-    "dari_puncak_hari_sama": -52.4
+    "pulih_hari_sama": 13.7,
+    "dari_puncak_hari_sama": -63.2
    }
   ],
   "pasangan": [
@@ -207,38 +207,38 @@
     "r": 0.61
    }
   ],
-  "hari_sejak_halving": 953,
-  "hari_sejak_puncak": 419,
-  "hari_sejak_dasar": 8
+  "hari_sejak_halving": 960,
+  "hari_sejak_puncak": 426,
+  "hari_sejak_dasar": 1
  },
- "dibuat": "2026-11-30T02:44:53+00:00",
- "dibuat_wib": "30 Nov 2026 09:44 WIB",
+ "dibuat": "2026-12-07T10:30:22+00:00",
+ "dibuat_wib": "7 Des 2026 17:30 WIB",
  "sekarang": {
-  "tanggal": "2026-11-29",
-  "harga": 60013.02,
+  "tanggal": "2026-12-06",
+  "harga": 46428.74,
   "ath": 126199.63,
-  "turun_dari_ath": -52.4,
+  "turun_dari_ath": -63.2,
   "stage_harian": 4,
-  "fase": "3→4",
-  "fase_teks": "baru jebol dari puncak (awal tren turun)",
-  "stage_mingguan": 1,
-  "ma30w": 72065.41033333333,
-  "ma30w_slope": -1.83,
-  "ma200": 71668.8379,
-  "ma200w": 68357.04854999999,
-  "hari_sejak_halving": 953,
-  "hari_sejak_puncak": 419,
-  "hari_ke_halving_berikut": 503,
-  "horizon_hari": 63,
+  "fase": "4-awal",
+  "fase_teks": "awal tren turun",
+  "stage_mingguan": 4,
+  "ma30w": 70872.69933333334,
+  "ma30w_slope": -3.63,
+  "ma200": 70763.3736,
+  "ma200w": 68474.52769999999,
+  "hari_sejak_halving": 960,
+  "hari_sejak_puncak": 426,
+  "hari_ke_halving_berikut": 496,
+  "horizon_hari": 56,
   "tujuan": "2027-01-31",
-  "alt_dari_puncak": -92.4,
+  "alt_dari_puncak": -93.0,
   "alt_puncak_tgl": "2021-05-09",
-  "alt_dari_puncak_siklus": -83.0,
+  "alt_dari_puncak_siklus": -84.8,
   "alt_puncak_siklus_tgl": "2024-12-06",
-  "alt_dari_terendah_siklus": 1.5,
-  "alt_terendah_siklus_tgl": "2026-11-20",
-  "naik_dari_terendah": 8.9,
-  "hari_sejak_terendah": 8
+  "alt_dari_terendah_siklus": 5.1,
+  "alt_terendah_siklus_tgl": "2026-12-05",
+  "naik_dari_terendah": 13.7,
+  "hari_sejak_terendah": 1
  },
  "siklus": [
   {
@@ -279,10 +279,10 @@
    "puncak_tgl": "2025-10-06",
    "puncak": 126199.63,
    "hari_halving_ke_puncak": 534,
-   "dasar_tgl": "2026-11-21",
-   "dasar": 55130.0,
-   "hari_puncak_ke_dasar": 411,
-   "turun_pct": -56.3,
+   "dasar_tgl": "2026-12-05",
+   "dasar": 40832.87,
+   "hari_puncak_ke_dasar": 425,
+   "turun_pct": -67.6,
    "data_mulai": "2024-04-20",
    "dasar_final": false
   }
@@ -291,14 +291,14 @@
   {
    "siklus": "2012",
    "acuan": "halving",
-   "dari": "2015-07-09",
+   "dari": "2015-07-16",
    "sampai": "2015-09-10",
-   "harga_dari": 268.92,
+   "harga_dari": 277.89,
    "harga_sampai": 238.66,
-   "hasil": -11.3,
-   "terendah": -26.3,
-   "tertinggi": 18.2,
-   "turun_dari_puncak": -76.9,
+   "hasil": -14.1,
+   "terendah": -28.7,
+   "tertinggi": 7.0,
+   "turun_dari_puncak": -76.1,
    "dasar_sudah_lewat": true,
    "stage": 1,
    "puncak": "2013-11-30"
@@ -306,14 +306,14 @@
   {
    "siklus": "2012",
    "acuan": "puncak",
-   "dari": "2015-01-23",
+   "dari": "2015-01-30",
    "sampai": "2015-03-27",
-   "harga_dari": 233.64,
+   "harga_dari": 228.98,
    "harga_sampai": 247.94,
-   "hasil": 6.1,
-   "terendah": -10.8,
-   "tertinggi": 32.6,
-   "turun_dari_puncak": -79.9,
+   "hasil": 8.3,
+   "terendah": -9.0,
+   "tertinggi": 30.1,
+   "turun_dari_puncak": -80.3,
    "dasar_sudah_lewat": true,
    "stage": 4,
    "puncak": "2013-11-30"
@@ -321,14 +321,14 @@
   {
    "siklus": "2016",
    "acuan": "halving",
-   "dari": "2019-02-17",
+   "dari": "2019-02-24",
    "sampai": "2019-04-21",
-   "harga_dari": 3667.58,
+   "harga_dari": 3743.56,
    "harga_sampai": 5256.14,
-   "hasil": 43.3,
-   "terendah": -1.7,
-   "tertinggi": 47.8,
-   "turun_dari_puncak": -81.5,
+   "hasil": 40.4,
+   "terendah": -1.9,
+   "tertinggi": 44.8,
+   "turun_dari_puncak": -81.1,
    "dasar_sudah_lewat": true,
    "stage": 1,
    "puncak": "2017-12-17"
@@ -336,29 +336,29 @@
   {
    "siklus": "2016",
    "acuan": "puncak",
-   "dari": "2019-02-09",
+   "dari": "2019-02-16",
    "sampai": "2019-04-13",
-   "harga_dari": 3665.18,
+   "harga_dari": 3618.41,
    "harga_sampai": 5045.22,
-   "hasil": 37.7,
-   "terendah": -2.6,
-   "tertinggi": 47.9,
-   "turun_dari_puncak": -81.5,
+   "hasil": 39.4,
+   "terendah": -0.6,
+   "tertinggi": 49.8,
+   "turun_dari_puncak": -81.7,
    "dasar_sudah_lewat": true,
-   "stage": 4,
+   "stage": 1,
    "puncak": "2017-12-17"
   },
   {
    "siklus": "2020",
    "acuan": "halving",
-   "dari": "2022-12-20",
+   "dari": "2022-12-27",
    "sampai": "2023-02-21",
-   "harga_dari": 16895.56,
+   "harga_dari": 16706.36,
    "harga_sampai": 24452.16,
-   "hasil": 44.7,
-   "terendah": -3.3,
-   "tertinggi": 49.4,
-   "turun_dari_puncak": -75.5,
+   "hasil": 46.4,
+   "terendah": -2.2,
+   "tertinggi": 51.1,
+   "turun_dari_puncak": -75.8,
    "dasar_sudah_lewat": true,
    "stage": 4,
    "puncak": "2021-11-10"
@@ -366,16 +366,16 @@
   {
    "siklus": "2020",
    "acuan": "puncak",
-   "dari": "2023-01-03",
+   "dari": "2023-01-10",
    "sampai": "2023-03-07",
-   "harga_dari": 16675.18,
+   "harga_dari": 17440.66,
    "harga_sampai": 22197.96,
-   "hasil": 33.1,
-   "terendah": -0.4,
-   "tertinggi": 51.4,
-   "turun_dari_puncak": -75.8,
+   "hasil": 27.3,
+   "terendah": -1.7,
+   "tertinggi": 44.8,
+   "turun_dari_puncak": -74.7,
    "dasar_sudah_lewat": true,
-   "stage": 4,
+   "stage": 1,
    "puncak": "2021-11-10"
   }
  ],
@@ -383,37 +383,37 @@
   {
    "kondisi": "Semua hari sejak 2011",
    "btc": {
-    "n": 5520,
-    "bulan": 182,
-    "naik": 58.2,
-    "median": 7.3,
-    "p25": -12.8,
-    "p75": 35.2,
-    "rata": 22.5,
-    "naik_10": 47.1,
-    "turun_10": 28.6
+    "n": 5534,
+    "bulan": 183,
+    "naik": 58.6,
+    "median": 6.0,
+    "p25": -12.3,
+    "p75": 31.6,
+    "rata": 19.3,
+    "naik_10": 44.9,
+    "turun_10": 27.7
    },
    "alt": {
-    "n": 2153,
-    "bulan": 71,
-    "naik": 44.5,
-    "median": -4.9,
-    "p25": -22.4,
-    "p75": 20.0,
-    "rata": 8.1,
-    "naik_10": 34.0,
-    "turun_10": 44.1
+    "n": 2167,
+    "bulan": 72,
+    "naik": 44.1,
+    "median": -4.2,
+    "p25": -21.2,
+    "p75": 19.4,
+    "rata": 6.8,
+    "naik_10": 32.4,
+    "turun_10": 42.3
    },
    "eth": {
-    "n": 2523,
-    "bulan": 83,
-    "naik": 57.9,
-    "median": 7.6,
-    "p25": -17.1,
-    "p75": 36.7,
-    "rata": 13.9,
-    "naik_10": 47.6,
-    "turun_10": 32.6
+    "n": 2537,
+    "bulan": 84,
+    "naik": 57.6,
+    "median": 6.6,
+    "p25": -16.5,
+    "p75": 32.4,
+    "rata": 12.0,
+    "naik_10": 45.9,
+    "turun_10": 31.3
    }
   },
   {
@@ -421,107 +421,107 @@
    "btc": {
     "n": 880,
     "bulan": 45,
-    "naik": 55.0,
-    "median": 2.8,
-    "p25": -13.1,
-    "p75": 19.9,
-    "rata": 4.7,
-    "naik_10": 37.5,
-    "turun_10": 30.5
+    "naik": 55.7,
+    "median": 3.0,
+    "p25": -11.8,
+    "p75": 17.1,
+    "rata": 4.1,
+    "naik_10": 35.2,
+    "turun_10": 28.1
    },
    "alt": {
     "n": 402,
     "bulan": 19,
-    "naik": 47.8,
-    "median": -1.2,
-    "p25": -18.2,
-    "p75": 17.2,
-    "rata": 0.7,
-    "naik_10": 33.3,
-    "turun_10": 37.1
+    "naik": 45.8,
+    "median": -2.9,
+    "p25": -15.4,
+    "p75": 13.6,
+    "rata": 0.6,
+    "naik_10": 29.6,
+    "turun_10": 35.8
    },
    "eth": {
     "n": 462,
     "bulan": 22,
-    "naik": 63.2,
-    "median": 13.9,
-    "p25": -8.2,
-    "p75": 37.4,
-    "rata": 13.6,
-    "naik_10": 53.7,
-    "turun_10": 22.7
+    "naik": 64.1,
+    "median": 12.8,
+    "p25": -6.5,
+    "p75": 33.2,
+    "rata": 12.0,
+    "naik_10": 53.9,
+    "turun_10": 21.2
    }
   },
   {
-   "kondisi": "Stage mingguan BTC sama (Stage 1)",
+   "kondisi": "Stage mingguan BTC sama (Stage 4)",
    "btc": {
-    "n": 637,
-    "bulan": 32,
-    "naik": 68.1,
-    "median": 21.8,
-    "p25": -6.4,
-    "p75": 40.4,
-    "rata": 20.1,
-    "naik_10": 60.9,
-    "turun_10": 21.0
+    "n": 1127,
+    "bulan": 44,
+    "naik": 47.8,
+    "median": -1.3,
+    "p25": -16.6,
+    "p75": 15.9,
+    "rata": 1.8,
+    "naik_10": 31.6,
+    "turun_10": 36.9
    },
    "alt": {
-    "n": 203,
-    "bulan": 11,
-    "naik": 60.6,
-    "median": 9.7,
-    "p25": -8.8,
-    "p75": 45.3,
-    "rata": 17.8,
-    "naik_10": 49.8,
-    "turun_10": 24.1
+    "n": 476,
+    "bulan": 18,
+    "naik": 42.2,
+    "median": -5.4,
+    "p25": -20.0,
+    "p75": 14.2,
+    "rata": 0.3,
+    "naik_10": 28.8,
+    "turun_10": 43.3
    },
    "eth": {
-    "n": 266,
-    "bulan": 14,
-    "naik": 81.2,
-    "median": 17.8,
-    "p25": 5.5,
-    "p75": 35.5,
-    "rata": 21.8,
-    "naik_10": 66.2,
-    "turun_10": 11.3
+    "n": 532,
+    "bulan": 21,
+    "naik": 55.1,
+    "median": 5.1,
+    "p25": -13.9,
+    "p75": 32.2,
+    "rata": 8.3,
+    "naik_10": 45.7,
+    "turun_10": 30.3
    }
   },
   {
-   "kondisi": "Turun 42–62% dari ATH",
+   "kondisi": "Turun 53–73% dari ATH",
    "btc": {
-    "n": 1694,
-    "bulan": 85,
-    "naik": 51.9,
-    "median": 2.2,
-    "p25": -16.2,
-    "p75": 25.4,
-    "rata": 17.1,
-    "naik_10": 41.8,
-    "turun_10": 34.4
+    "n": 1787,
+    "bulan": 82,
+    "naik": 55.6,
+    "median": 3.7,
+    "p25": -13.1,
+    "p75": 25.7,
+    "rata": 8.3,
+    "naik_10": 39.1,
+    "turun_10": 30.0
    },
    "alt": {
-    "n": 527,
-    "bulan": 26,
-    "naik": 54.3,
-    "median": 2.7,
-    "p25": -13.7,
-    "p75": 29.6,
-    "rata": 10.6,
-    "naik_10": 41.0,
-    "turun_10": 31.3
+    "n": 469,
+    "bulan": 19,
+    "naik": 30.7,
+    "median": -8.0,
+    "p25": -17.2,
+    "p75": 4.5,
+    "rata": -2.6,
+    "naik_10": 18.3,
+    "turun_10": 45.8
    },
    "eth": {
-    "n": 769,
-    "bulan": 38,
-    "naik": 65.1,
-    "median": 11.1,
-    "p25": -8.4,
-    "p75": 37.6,
-    "rata": 14.8,
-    "naik_10": 50.8,
-    "turun_10": 23.9
+    "n": 654,
+    "bulan": 28,
+    "naik": 57.2,
+    "median": 3.6,
+    "p25": -11.2,
+    "p75": 26.6,
+    "rata": 11.1,
+    "naik_10": 40.4,
+    "turun_10": 27.7
    }
   },
   {
@@ -529,160 +529,160 @@
    "btc": {
     "n": 1387,
     "bulan": 57,
-    "naik": 44.2,
-    "median": -5.2,
-    "p25": -20.2,
-    "p75": 18.9,
-    "rata": 0.7,
-    "naik_10": 32.9,
-    "turun_10": 43.5
+    "naik": 45.3,
+    "median": -2.6,
+    "p25": -19.2,
+    "p75": 16.8,
+    "rata": 0.8,
+    "naik_10": 31.7,
+    "turun_10": 40.0
    },
    "alt": {
     "n": 611,
     "bulan": 25,
-    "naik": 38.3,
-    "median": -12.4,
-    "p25": -26.1,
-    "p75": 14.9,
-    "rata": -4.1,
-    "naik_10": 28.8,
-    "turun_10": 52.0
+    "naik": 36.5,
+    "median": -10.1,
+    "p25": -22.9,
+    "p75": 11.6,
+    "rata": -3.3,
+    "naik_10": 26.0,
+    "turun_10": 50.4
    },
    "eth": {
     "n": 713,
     "bulan": 30,
-    "naik": 48.0,
-    "median": -2.2,
-    "p25": -23.8,
-    "p75": 34.7,
-    "rata": 5.5,
-    "naik_10": 43.1,
-    "turun_10": 40.3
+    "naik": 50.8,
+    "median": 0.8,
+    "p25": -23.5,
+    "p75": 34.8,
+    "rata": 6.2,
+    "naik_10": 42.8,
+    "turun_10": 37.4
    }
   },
   {
-   "kondisi": "Fase siklus sama: 344–494 hari setelah puncak siklus",
+   "kondisi": "Fase siklus sama: 351–501 hari setelah puncak siklus",
    "btc": {
-    "n": 466,
-    "bulan": 19,
-    "naik": 63.5,
-    "median": 12.0,
-    "p25": -10.8,
-    "p75": 37.3,
-    "rata": 15.9,
-    "naik_10": 52.4,
-    "turun_10": 25.8
+    "n": 473,
+    "bulan": 20,
+    "naik": 62.4,
+    "median": 11.8,
+    "p25": -8.3,
+    "p75": 35.4,
+    "rata": 14.2,
+    "naik_10": 51.6,
+    "turun_10": 23.0
    },
    "alt": {
-    "n": 164,
-    "bulan": 7,
-    "naik": 53.0,
-    "median": 2.3,
-    "p25": -13.7,
-    "p75": 23.8,
-    "rata": 5.2,
-    "naik_10": 42.1,
-    "turun_10": 32.3
+    "n": 171,
+    "bulan": 8,
+    "naik": 46.2,
+    "median": -1.4,
+    "p25": -13.0,
+    "p75": 22.4,
+    "rata": 2.8,
+    "naik_10": 31.6,
+    "turun_10": 30.4
    },
    "eth": {
-    "n": 164,
-    "bulan": 7,
-    "naik": 80.5,
-    "median": 16.7,
-    "p25": 8.0,
-    "p75": 28.8,
-    "rata": 13.2,
-    "naik_10": 70.7,
-    "turun_10": 17.1
+    "n": 171,
+    "bulan": 8,
+    "naik": 77.8,
+    "median": 14.5,
+    "p25": 1.6,
+    "p75": 26.7,
+    "rata": 9.6,
+    "naik_10": 58.5,
+    "turun_10": 18.7
    }
   },
   {
-   "kondisi": "Fase siklus sama: 878–1028 hari setelah halving",
+   "kondisi": "Fase siklus sama: 885–1035 hari setelah halving",
    "btc": {
-    "n": 466,
+    "n": 473,
     "bulan": 19,
-    "naik": 74.7,
-    "median": 21.4,
-    "p25": -0.8,
-    "p75": 40.5,
-    "rata": 25.1,
-    "naik_10": 67.8,
-    "turun_10": 18.0
+    "naik": 74.6,
+    "median": 21.0,
+    "p25": -0.7,
+    "p75": 39.4,
+    "rata": 22.5,
+    "naik_10": 65.8,
+    "turun_10": 17.8
    },
    "alt": {
-    "n": 164,
-    "bulan": 7,
-    "naik": 53.0,
-    "median": 2.3,
-    "p25": -20.2,
-    "p75": 23.8,
-    "rata": 3.8,
-    "naik_10": 42.1,
-    "turun_10": 36.6
+    "n": 171,
+    "bulan": 8,
+    "naik": 46.2,
+    "median": -1.4,
+    "p25": -16.3,
+    "p75": 22.4,
+    "rata": 2.2,
+    "naik_10": 31.6,
+    "turun_10": 32.2
    },
    "eth": {
-    "n": 164,
-    "bulan": 7,
-    "naik": 73.2,
-    "median": 15.6,
-    "p25": -3.9,
-    "p75": 28.8,
-    "rata": 11.7,
-    "naik_10": 65.9,
-    "turun_10": 17.7
+    "n": 171,
+    "bulan": 8,
+    "naik": 71.3,
+    "median": 14.5,
+    "p25": -2.9,
+    "p75": 26.7,
+    "rata": 8.7,
+    "naik_10": 57.3,
+    "turun_10": 21.6
    }
   }
  ],
  "musiman": [
   {
-   "tahun": "29 Nov 2017 → 31 Jan 2018",
-   "btc": 6.2
+   "tahun": "06 Dec 2017 → 31 Jan 2018",
+   "btc": -24.1
   },
   {
-   "tahun": "29 Nov 2018 → 31 Jan 2019",
-   "btc": -20.1
+   "tahun": "06 Dec 2018 → 31 Jan 2019",
+   "btc": -2.1
   },
   {
-   "tahun": "29 Nov 2019 → 31 Jan 2020",
-   "btc": 20.8
+   "tahun": "06 Dec 2019 → 31 Jan 2020",
+   "btc": 24.3
   },
   {
-   "tahun": "29 Nov 2020 → 31 Jan 2021",
-   "btc": 82.0,
-   "alt": 94.8
+   "tahun": "06 Dec 2020 → 31 Jan 2021",
+   "btc": 70.9,
+   "alt": 84.9
   },
   {
-   "tahun": "29 Nov 2021 → 31 Jan 2022",
-   "btc": -33.4,
-   "alt": -46.8
+   "tahun": "06 Dec 2021 → 31 Jan 2022",
+   "btc": -23.7,
+   "alt": -33.8
   },
   {
-   "tahun": "29 Nov 2022 → 31 Jan 2023",
-   "btc": 40.6,
-   "alt": 25.3
+   "tahun": "06 Dec 2022 → 31 Jan 2023",
+   "btc": 35.3,
+   "alt": 20.1
   },
   {
-   "tahun": "29 Nov 2023 → 31 Jan 2024",
-   "btc": 12.5,
-   "alt": 6.8
+   "tahun": "06 Dec 2023 → 31 Jan 2024",
+   "btc": -2.7,
+   "alt": -0.3
   },
   {
-   "tahun": "29 Nov 2024 → 31 Jan 2025",
-   "btc": 5.1,
-   "alt": -12.9
+   "tahun": "06 Dec 2024 → 31 Jan 2025",
+   "btc": 2.7,
+   "alt": -32.6
   },
   {
-   "tahun": "29 Nov 2025 → 31 Jan 2026",
-   "btc": -13.3,
-   "alt": -26.0
+   "tahun": "06 Dec 2025 → 31 Jan 2026",
+   "btc": -11.8,
+   "alt": -22.0
   }
  ],
  "pasar": {
-  "dasar": 9.4,
-  "naik": 1.6,
-  "puncak": 10.9,
-  "turun": 78.1,
-  "n": 128,
+  "dasar": 0.8,
+  "naik": 2.4,
+  "puncak": 6.3,
+  "turun": 90.5,
+  "n": 126,
   "riwayat_bulanan": [
    {
     "bulan": "2020-06",
@@ -692,43 +692,43 @@
    },
    {
     "bulan": "2020-07",
-    "naik": 78.6,
+    "naik": 77.8,
     "turun": 0.0,
-    "dasar": 10.7
+    "dasar": 11.1
    },
    {
     "bulan": "2020-08",
-    "naik": 71.4,
+    "naik": 70.4,
     "turun": 0.0,
-    "dasar": 7.1
+    "dasar": 7.4
    },
    {
     "bulan": "2020-09",
-    "naik": 10.7,
-    "turun": 10.7,
-    "dasar": 10.7
+    "naik": 11.1,
+    "turun": 11.1,
+    "dasar": 11.1
    },
    {
     "bulan": "2020-10",
-    "naik": 21.4,
+    "naik": 18.5,
     "turun": 0.0,
-    "dasar": 17.9
+    "dasar": 18.5
    },
    {
     "bulan": "2020-11",
-    "naik": 64.3,
+    "naik": 63.0,
     "turun": 0.0,
-    "dasar": 7.1
+    "dasar": 7.4
    },
    {
     "bulan": "2020-12",
-    "naik": 42.9,
+    "naik": 40.7,
     "turun": 0.0,
-    "dasar": 17.9
+    "dasar": 18.5
    },
    {
     "bulan": "2021-01",
-    "naik": 96.6,
+    "naik": 96.4,
     "turun": 0.0,
     "dasar": 0.0
    },
@@ -740,63 +740,63 @@
    },
    {
     "bulan": "2021-03",
-    "naik": 83.8,
+    "naik": 83.3,
     "turun": 0.0,
-    "dasar": 2.7
+    "dasar": 2.8
    },
    {
     "bulan": "2021-04",
-    "naik": 90.7,
+    "naik": 90.5,
     "turun": 0.0,
     "dasar": 0.0
    },
    {
     "bulan": "2021-05",
-    "naik": 25.5,
+    "naik": 26.1,
     "turun": 0.0,
-    "dasar": 10.6
+    "dasar": 10.9
    },
    {
     "bulan": "2021-06",
     "naik": 0.0,
-    "turun": 16.7,
-    "dasar": 31.2
+    "turun": 17.0,
+    "dasar": 31.9
    },
    {
     "bulan": "2021-07",
-    "naik": 6.1,
-    "turun": 10.2,
-    "dasar": 28.6
+    "naik": 6.2,
+    "turun": 10.4,
+    "dasar": 29.2
    },
    {
     "bulan": "2021-08",
-    "naik": 48.0,
+    "naik": 46.9,
     "turun": 0.0,
-    "dasar": 8.0
+    "dasar": 8.2
    },
    {
     "bulan": "2021-09",
-    "naik": 26.4,
+    "naik": 24.5,
     "turun": 7.5,
-    "dasar": 18.9
+    "dasar": 20.8
    },
    {
     "bulan": "2021-10",
-    "naik": 27.8,
+    "naik": 25.9,
     "turun": 3.7,
-    "dasar": 27.8
+    "dasar": 29.6
    },
    {
     "bulan": "2021-11",
-    "naik": 18.2,
+    "naik": 20.0,
     "turun": 20.0,
     "dasar": 30.9
    },
    {
     "bulan": "2021-12",
     "naik": 10.3,
-    "turun": 37.9,
-    "dasar": 24.1
+    "turun": 36.2,
+    "dasar": 25.9
    },
    {
     "bulan": "2022-01",
@@ -807,20 +807,20 @@
    {
     "bulan": "2022-02",
     "naik": 0.0,
-    "turun": 63.3,
+    "turun": 65.0,
     "dasar": 21.7
    },
    {
     "bulan": "2022-03",
     "naik": 6.5,
-    "turun": 4.8,
+    "turun": 6.5,
     "dasar": 69.4
    },
    {
     "bulan": "2022-04",
-    "naik": 3.0,
-    "turun": 62.1,
-    "dasar": 28.8
+    "naik": 3.1,
+    "turun": 60.0,
+    "dasar": 30.8
    },
    {
     "bulan": "2022-05",
@@ -831,326 +831,332 @@
    {
     "bulan": "2022-06",
     "naik": 0.0,
-    "turun": 97.1,
-    "dasar": 2.9
+    "turun": 97.0,
+    "dasar": 3.0
    },
    {
     "bulan": "2022-07",
     "naik": 0.0,
-    "turun": 49.3,
-    "dasar": 50.7
+    "turun": 50.0,
+    "dasar": 50.0
    },
    {
     "bulan": "2022-08",
     "naik": 2.9,
-    "turun": 74.3,
-    "dasar": 22.9
+    "turun": 73.9,
+    "dasar": 23.2
    },
    {
     "bulan": "2022-09",
     "naik": 2.9,
-    "turun": 80.0,
-    "dasar": 14.3
+    "turun": 79.7,
+    "dasar": 14.5
    },
    {
     "bulan": "2022-10",
-    "naik": 2.8,
-    "turun": 64.8,
-    "dasar": 31.0
+    "naik": 2.9,
+    "turun": 65.2,
+    "dasar": 30.4
    },
    {
     "bulan": "2022-11",
     "naik": 2.9,
-    "turun": 84.3,
-    "dasar": 11.4
+    "turun": 85.5,
+    "dasar": 10.1
    },
    {
     "bulan": "2022-12",
     "naik": 0.0,
-    "turun": 81.9,
-    "dasar": 15.3
+    "turun": 81.7,
+    "dasar": 15.5
    },
    {
     "bulan": "2023-01",
-    "naik": 26.0,
+    "naik": 26.4,
     "turun": 0.0,
-    "dasar": 71.2
+    "dasar": 70.8
    },
    {
     "bulan": "2023-02",
-    "naik": 41.1,
+    "naik": 43.1,
     "turun": 0.0,
-    "dasar": 54.8
+    "dasar": 52.8
    },
    {
     "bulan": "2023-03",
-    "naik": 8.2,
-    "turun": 20.5,
-    "dasar": 57.5
+    "naik": 8.3,
+    "turun": 20.8,
+    "dasar": 58.3
    },
    {
     "bulan": "2023-04",
-    "naik": 12.2,
-    "turun": 18.9,
-    "dasar": 47.3
+    "naik": 11.0,
+    "turun": 17.8,
+    "dasar": 47.9
    },
    {
     "bulan": "2023-05",
     "naik": 1.3,
-    "turun": 55.3,
-    "dasar": 21.1
+    "turun": 54.7,
+    "dasar": 21.3
    },
    {
     "bulan": "2023-06",
     "naik": 5.3,
-    "turun": 76.3,
+    "turun": 76.0,
     "dasar": 5.3
    },
    {
     "bulan": "2023-07",
-    "naik": 13.2,
-    "turun": 11.8,
-    "dasar": 55.3
+    "naik": 13.3,
+    "turun": 10.7,
+    "dasar": 57.3
    },
    {
     "bulan": "2023-08",
-    "naik": 3.9,
-    "turun": 72.4,
-    "dasar": 9.2
+    "naik": 4.0,
+    "turun": 72.0,
+    "dasar": 10.7
    },
    {
     "bulan": "2023-09",
-    "naik": 3.9,
-    "turun": 70.1,
-    "dasar": 14.3
+    "naik": 4.0,
+    "turun": 68.0,
+    "dasar": 16.0
    },
    {
     "bulan": "2023-10",
-    "naik": 16.0,
-    "turun": 12.3,
-    "dasar": 67.9
+    "naik": 16.5,
+    "turun": 11.4,
+    "dasar": 68.4
    },
    {
     "bulan": "2023-11",
-    "naik": 56.8,
+    "naik": 57.0,
     "turun": 0.0,
-    "dasar": 39.5
+    "dasar": 39.2
    },
    {
     "bulan": "2023-12",
-    "naik": 77.4,
-    "turun": 1.2,
-    "dasar": 11.9
+    "naik": 80.5,
+    "turun": 0.0,
+    "dasar": 11.0
    },
    {
     "bulan": "2024-01",
-    "naik": 23.8,
-    "turun": 9.5,
-    "dasar": 13.1
+    "naik": 24.4,
+    "turun": 8.5,
+    "dasar": 13.4
    },
    {
     "bulan": "2024-02",
-    "naik": 81.4,
-    "turun": 1.2,
-    "dasar": 5.8
+    "naik": 82.1,
+    "turun": 0.0,
+    "dasar": 6.0
    },
    {
     "bulan": "2024-03",
-    "naik": 86.2,
-    "turun": 1.1,
-    "dasar": 3.4
+    "naik": 88.2,
+    "turun": 0.0,
+    "dasar": 3.5
    },
    {
     "bulan": "2024-04",
-    "naik": 8.0,
-    "turun": 20.7,
-    "dasar": 2.3
+    "naik": 9.4,
+    "turun": 17.6,
+    "dasar": 2.4
    },
    {
     "bulan": "2024-05",
-    "naik": 23.0,
-    "turun": 3.4,
-    "dasar": 8.0
+    "naik": 23.5,
+    "turun": 3.5,
+    "dasar": 4.7
    },
    {
     "bulan": "2024-06",
-    "naik": 5.7,
-    "turun": 55.7,
-    "dasar": 4.5
+    "naik": 5.8,
+    "turun": 53.5,
+    "dasar": 4.7
    },
    {
     "bulan": "2024-07",
-    "naik": 11.1,
-    "turun": 30.0,
-    "dasar": 22.2
+    "naik": 11.4,
+    "turun": 28.4,
+    "dasar": 21.6
    },
    {
     "bulan": "2024-08",
-    "naik": 4.4,
-    "turun": 32.2,
-    "dasar": 40.0
+    "naik": 4.5,
+    "turun": 29.5,
+    "dasar": 42.0
    },
    {
     "bulan": "2024-09",
-    "naik": 4.3,
+    "naik": 5.5,
     "turun": 1.1,
-    "dasar": 74.2
+    "dasar": 72.5
    },
    {
     "bulan": "2024-10",
-    "naik": 8.4,
-    "turun": 34.7,
-    "dasar": 48.4
+    "naik": 8.6,
+    "turun": 35.5,
+    "dasar": 47.3
    },
    {
     "bulan": "2024-11",
-    "naik": 68.4,
+    "naik": 70.5,
     "turun": 0.0,
-    "dasar": 31.6
+    "dasar": 29.5
    },
    {
     "bulan": "2024-12",
     "naik": 33.7,
-    "turun": 2.0,
-    "dasar": 57.1
+    "turun": 3.2,
+    "dasar": 55.8
    },
    {
     "bulan": "2025-01",
-    "naik": 6.0,
-    "turun": 12.0,
-    "dasar": 35.0
+    "naik": 6.2,
+    "turun": 13.4,
+    "dasar": 33.0
    },
    {
     "bulan": "2025-02",
-    "naik": 2.0,
-    "turun": 22.0,
-    "dasar": 58.0
+    "naik": 2.1,
+    "turun": 21.6,
+    "dasar": 57.7
    },
    {
     "bulan": "2025-03",
     "naik": 0.0,
-    "turun": 76.2,
-    "dasar": 11.9
+    "turun": 75.5,
+    "dasar": 12.2
    },
    {
     "bulan": "2025-04",
     "naik": 2.0,
-    "turun": 29.4,
-    "dasar": 52.9
+    "turun": 29.3,
+    "dasar": 52.5
    },
    {
     "bulan": "2025-05",
-    "naik": 12.6,
-    "turun": 2.9,
-    "dasar": 74.8
+    "naik": 13.0,
+    "turun": 3.0,
+    "dasar": 74.0
    },
    {
     "bulan": "2025-06",
-    "naik": 1.9,
-    "turun": 79.8,
-    "dasar": 9.6
+    "naik": 2.0,
+    "turun": 79.2,
+    "dasar": 9.9
    },
    {
     "bulan": "2025-07",
-    "naik": 21.7,
-    "turun": 6.6,
-    "dasar": 71.7
+    "naik": 22.3,
+    "turun": 5.8,
+    "dasar": 71.8
    },
    {
     "bulan": "2025-08",
-    "naik": 18.5,
-    "turun": 19.4,
-    "dasar": 59.3
+    "naik": 19.0,
+    "turun": 19.0,
+    "dasar": 59.0
    },
    {
     "bulan": "2025-09",
-    "naik": 14.8,
-    "turun": 19.4,
-    "dasar": 49.1
+    "naik": 14.2,
+    "turun": 18.9,
+    "dasar": 50.0
    },
    {
     "bulan": "2025-10",
-    "naik": 6.4,
-    "turun": 78.9,
-    "dasar": 3.7
+    "naik": 6.6,
+    "turun": 78.3,
+    "dasar": 2.8
    },
    {
     "bulan": "2025-11",
-    "naik": 6.3,
-    "turun": 55.9,
-    "dasar": 27.0
+    "naik": 6.5,
+    "turun": 53.7,
+    "dasar": 27.8
    },
    {
     "bulan": "2025-12",
     "naik": 1.8,
-    "turun": 75.4,
-    "dasar": 14.0
+    "turun": 74.8,
+    "dasar": 14.4
    },
    {
     "bulan": "2026-01",
-    "naik": 4.3,
-    "turun": 73.9,
-    "dasar": 17.4
+    "naik": 4.5,
+    "turun": 73.2,
+    "dasar": 17.9
    },
    {
     "bulan": "2026-02",
-    "naik": 1.7,
-    "turun": 88.7,
-    "dasar": 5.2
+    "naik": 1.8,
+    "turun": 88.4,
+    "dasar": 5.4
    },
    {
     "bulan": "2026-03",
-    "naik": 2.6,
-    "turun": 75.0,
-    "dasar": 20.7
+    "naik": 2.7,
+    "turun": 75.2,
+    "dasar": 20.4
    },
    {
     "bulan": "2026-04",
-    "naik": 4.2,
-    "turun": 17.5,
-    "dasar": 77.5
+    "naik": 4.3,
+    "turun": 17.2,
+    "dasar": 77.6
    },
    {
     "bulan": "2026-05",
-    "naik": 5.7,
-    "turun": 61.5,
+    "naik": 5.9,
+    "turun": 61.3,
     "dasar": 30.3
    },
    {
     "bulan": "2026-06",
-    "naik": 2.4,
-    "turun": 80.6,
-    "dasar": 12.9
+    "naik": 2.5,
+    "turun": 81.8,
+    "dasar": 11.6
    },
    {
     "bulan": "2026-07",
     "naik": 0.8,
-    "turun": 58.9,
+    "turun": 58.7,
     "dasar": 34.7
    },
    {
     "bulan": "2026-08",
-    "naik": 19.0,
-    "turun": 19.0,
-    "dasar": 56.3
+    "naik": 19.5,
+    "turun": 18.7,
+    "dasar": 56.1
    },
    {
     "bulan": "2026-09",
-    "naik": 66.1,
+    "naik": 65.6,
     "turun": 1.6,
-    "dasar": 29.9
+    "dasar": 30.4
    },
    {
     "bulan": "2026-10",
-    "naik": 21.1,
-    "turun": 7.0,
-    "dasar": 50.8
+    "naik": 21.4,
+    "turun": 7.9,
+    "dasar": 49.2
    },
    {
     "bulan": "2026-11",
     "naik": 1.6,
-    "turun": 78.1,
-    "dasar": 9.4
+    "turun": 77.8,
+    "dasar": 9.5
+   },
+   {
+    "bulan": "2026-12",
+    "naik": 2.4,
+    "turun": 90.5,
+    "dasar": 0.8
    }
   ]
  },
@@ -1890,6 +1896,10 @@
   {
    "bulan": "2026-11",
    "stage": 4
+  },
+  {
+   "bulan": "2026-12",
+   "stage": 4
   }
  ],
  "btc_bulanan": [
@@ -1983,9 +1993,13 @@
   },
   {
    "bulan": "2026-11",
-   "close": 60013.0
+   "close": 59613.0
+  },
+  {
+   "bulan": "2026-12",
+   "close": 46429.0
   }
  ],
- "koin": 132,
- "koin_indeks": 47
+ "koin": 130,
+ "koin_indeks": 46
 }
