@@ -14,24 +14,24 @@
   "nama": "LEMAH",
   "nilai": {
    "alt_r30": -33.0,
-   "alt_rs": 5.7,
+   "alt_rs": 5.8,
    "btc_r30": -38.8,
    "d_lebar50": 1.6,
-   "lebar50": 7.0,
-   "n_koin": 128.0,
-   "s2": 2.4,
-   "s4": 89.5
+   "lebar50": 7.1,
+   "n_koin": 126.0,
+   "s2": 2.5,
+   "s4": 89.3
   },
   "skor": -3,
-  "ts": "2026-12-07T08:57:01+00:00"
+  "ts": "2026-12-07T11:26:58+00:00"
  },
  "last_summary": "2026-12-07",
  "pasar": {
-  "harga": 48570.1,
+  "harga": 47731.9,
   "ma": 69225.59,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-07T08:57:01+00:00"
+  "ts": "2026-12-07T11:26:58+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -1465,52 +1465,6 @@
  },
  "riwayat": [
   {
-   "base": "AR",
-   "batal": 2.99227,
-   "batal_pct": -4.5,
-   "btc_chg": -2.41,
-   "btc_harga": 78313.4,
-   "bursa": "Binance",
-   "chg": -4.46,
-   "harga": 3.132,
-   "harga_now": 2.99227,
-   "hasil": "kena batal",
-   "hasil_rencana": "kena SL",
-   "id": "ARUSDT|naik|2026-11-02T09:05:12+00:00",
-   "isi_ulang": false,
-   "kelas": "naik",
-   "maks": 3.185,
-   "maks_pct": 1.69,
-   "meme": false,
-   "min": 2.978,
-   "min_pct": -4.92,
-   "pnl_rencana": -3.0,
-   "pnl_rencana_bersih": -3.4,
-   "pola": "Falling Wedge",
-   "rank": 126,
-   "rencana": {
-    "arah": "naik",
-    "entry": 3.132,
-    "maks_hari": 30,
-    "porsi_tp1": 0.5,
-    "rr": 21.19,
-    "sl": 3.03804,
-    "sl_pct": -3.0,
-    "tp1": 3.22596,
-    "tp1_pct": 3.0,
-    "tp2": 5.12268,
-    "tp2_pct": 63.56
-   },
-   "rencana_retro": true,
-   "skor": 55,
-   "symbol": "ARUSDT",
-   "target": 5.12268,
-   "target_pct": 63.6,
-   "ts": "2026-11-02T09:05:12+00:00",
-   "ts_hasil": "2026-11-04T03:00:00+00:00",
-   "ts_update": "2026-11-04T03:55:01+00:00"
-  },
-  {
    "base": "DEXE",
    "batal": 1.9593,
    "batal_pct": 38.6,
@@ -1662,7 +1616,7 @@
   "sinyal": [
    "CKB"
   ],
-  "ts": "2026-12-07T08:57:01+00:00"
+  "ts": "2026-12-07T11:26:58+00:00"
  },
  "siklus": {
   "btc": {
@@ -1688,15 +1642,15 @@
    "1": 1,
    "2": 3,
    "3": 9,
-   "4": 111
+   "4": 109
   },
   "persen_naik": 2,
-  "persen_turun": 90,
+  "persen_turun": 89,
   "siap_tembus": [
    "STRK"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-07T08:57:01+00:00"
+  "ts": "2026-12-07T11:26:58+00:00"
  },
  "stage2": {}
 }
