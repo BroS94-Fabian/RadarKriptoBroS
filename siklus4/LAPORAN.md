@@ -1,19 +1,19 @@
 # 🔄 Siklus 4 Tahun Kripto
 
-Dibuat 7 Des 2026 17:30 WIB · BTC sejak 2011-08-18 · 130 koin lain sejak akhir 2019 · horizon 56 hari (s/d 2027-01-31)
+Dibuat 14 Des 2026 23:20 WIB · BTC sejak 2011-08-18 · 131 koin lain sejak akhir 2019 · horizon 49 hari (s/d 2027-01-31)
 
 ![grafik](grafik.png)
 
 ## Posisi sekarang
 
-- Harga BTC $46.429 · ATH $126.200 · **-63,2% dari ATH**
+- Harga BTC $47.601 · ATH $126.200 · **-62,3% dari ATH**
 - Stage harian (MA200): **Stage 4 Turun** — awal tren turun
-- Stage mingguan (MA 30 minggu, Weinstein klasik): **Stage 4 Turun** (MA30 minggu $70.873, kemiringan 4 minggu -3,63%)
-- MA200 harian $70.763 · MA 200 minggu $68.475
-- 960 hari setelah halving April 2024 · 426 hari setelah puncak siklus (2025-10-06, $126.200) · ±496 hari ke halving berikutnya
-- Peta pasar (126 koin): Dasar 0.8% · Naik 2.4% · Puncak 6.3% · Turun 90.5%
-- Terendah siklus ini $40.833 (2026-12-05, 1 hari lalu) · sekarang +13,7% dari titik itu
-- Indeks altcoin -84,8% dari puncak siklus ini (2024-12-06), +5,1% dari terendahnya (2026-12-05) · -93,0% dari puncak 2021
+- Stage mingguan (MA 30 minggu, Weinstein klasik): **Stage 4 Turun** (MA30 minggu $69.877, kemiringan 4 minggu -4,62%)
+- MA200 harian $69.762 · MA 200 minggu $68.604
+- 967 hari setelah halving April 2024 · 433 hari setelah puncak siklus (2025-10-06, $126.200) · ±489 hari ke halving berikutnya
+- Peta pasar (127 koin): Dasar 1.6% · Naik 3.9% · Puncak 6.3% · Turun 88.2%
+- Terendah siklus ini $40.833 (2026-12-05, 8 hari lalu) · sekarang +16,6% dari titik itu
+- Indeks altcoin -84,7% dari puncak siklus ini (2024-12-06), +3,8% dari terendahnya (2026-12-05) · -93,2% dari puncak 2021
 
 ## Siklus halving
 
@@ -30,76 +30,76 @@ Data BTC mulai 2011-08-18 (Bitstamp sebelum Agustus 2017, Binance sesudahnya).
 
 ![perbandingan](perbandingan.png)
 
-| Siklus | Harga saat halving | Puncak | Naik halving→puncak | Naik dari dasar sebelumnya | Hari halving→puncak | Turun puncak→dasar | Hari puncak→dasar | Pulih 1 hari setelah dasar | 426 hari setelah puncak | Kemiripan bentuk vs sekarang (dari halving / dari puncak) |
+| Siklus | Harga saat halving | Puncak | Naik halving→puncak | Naik dari dasar sebelumnya | Hari halving→puncak | Turun puncak→dasar | Hari puncak→dasar | Pulih 8 hari setelah dasar | 433 hari setelah puncak | Kemiripan bentuk vs sekarang (dari halving / dari puncak) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2012 | $12 | $1.163 (2013-11-30) | 95.2× | - | 367 | -86,9% | 410 | +38,4% | -80,3% | 0.53 / 0.23 |
-| 2016 | $648 | $19.799 (2017-12-17) | 30.6× | 129.9× | 526 | -84,1% | 363 | +2,3% | -81,7% | 0.39 / 0.33 |
-| 2020 | $8.562 | $69.000 (2021-11-10) | 8.1× | 21.9× | 548 | -77,6% | 376 | +4,9% | -74,7% | 0.73 / 0.75 |
-| 2024 | $64.941 | $126.200 (2025-10-06) | 1.9× | 8.2× | 534 | -67,6% (sejauh ini) | 425 | +13,7% | -63,2% | - / - |
+| 2012 | $12 | $1.163 (2013-11-30) | 95.2× | - | 367 | -86,9% | 410 | +53,6% | -80,8% | 0.51 / 0.22 |
+| 2016 | $648 | $19.799 (2017-12-17) | 30.6× | 129.9× | 526 | -84,1% | 363 | +24,5% | -79,2% | 0.38 / 0.32 |
+| 2020 | $8.562 | $69.000 (2021-11-10) | 8.1× | 21.9× | 548 | -77,6% | 376 | +6,2% | -69,4% | 0.73 / 0.75 |
+| 2024 | $64.941 | $126.200 (2025-10-06) | 1.9× | 8.2× | 534 | -67,6% (sejauh ini) | 425 | +16,6% | -62,3% | - / - |
 
 Kemiripan = korelasi bentuk grafik (log harga), 1 = identik, 0 = tidak mirip. Siklus lengkap satu sama lain (halving → ±1.300 hari): 2012 vs 2016 = 0.82; 2012 vs 2020 = 0.72; 2016 vs 2020 = 0.61
 
-## Posisi yang sama di siklus sebelumnya (horizon 56 hari)
+## Posisi yang sama di siklus sebelumnya (horizon 49 hari)
 
 | Siklus | Disejajarkan dari | Periode | Turun dari puncak saat itu | Dasar sudah lewat? | Hasil | Terendah | Tertinggi |
 |---|---|---|---|---|---|---|---|
-| 2012 | halving | 2015-07-16 → 2015-09-10 | -76,1% | ya | **-14,1%** | -28,7% | +7,0% |
-| 2012 | puncak | 2015-01-30 → 2015-03-27 | -80,3% | ya | **+8,3%** | -9,0% | +30,1% |
-| 2016 | halving | 2019-02-24 → 2019-04-21 | -81,1% | ya | **+40,4%** | -1,9% | +44,8% |
-| 2016 | puncak | 2019-02-16 → 2019-04-13 | -81,7% | ya | **+39,4%** | -0,6% | +49,8% |
-| 2020 | halving | 2022-12-27 → 2023-02-21 | -75,8% | ya | **+46,4%** | -2,2% | +51,1% |
-| 2020 | puncak | 2023-01-10 → 2023-03-07 | -74,7% | ya | **+27,3%** | -1,7% | +44,8% |
+| 2012 | halving | 2015-07-23 → 2015-09-10 | -76,2% | ya | **-13,7%** | -28,4% | +7,5% |
+| 2012 | puncak | 2015-02-06 → 2015-03-27 | -80,8% | ya | **+11,0%** | -5,7% | +33,4% |
+| 2016 | halving | 2019-03-03 → 2019-04-21 | -80,8% | ya | **+38,0%** | -3,6% | +42,4% |
+| 2016 | puncak | 2019-02-23 → 2019-04-13 | -79,2% | ya | **+22,5%** | -10,9% | +31,7% |
+| 2020 | halving | 2023-01-03 → 2023-02-21 | -75,8% | ya | **+46,6%** | -0,4% | +51,4% |
+| 2020 | puncak | 2023-01-17 → 2023-03-07 | -69,4% | ya | **+5,0%** | -3,4% | +19,5% |
 
-## Peluang dari sejarah: perubahan 56 hari ke depan
+## Peluang dari sejarah: perubahan 49 hari ke depan
 
 Setiap hari dalam sejarah dengan kondisi serupa dihitung hasilnya H hari kemudian. Hari-hari berurutan saling tumpang tindih, jadi sampel sebenarnya ±jumlah bulan.
 
 | Kondisi | Aset | Hari (bulan) | Peluang naik | Median | Kisaran tengah (25–75%) | Naik ≥10% | Turun ≥10% |
 |---|---|---|---|---|---|---|---|
-| Semua hari sejak 2011 | BTC | 5534 (183) | **58.6%** | +6,0% | -12,3% s/d +31,6% | 44.9% | 27.7% |
-| Semua hari sejak 2011 | Altcoin | 2167 (72) | **44.1%** | -4,2% | -21,2% s/d +19,4% | 32.4% | 42.3% |
-| Semua hari sejak 2011 | ETH | 2537 (84) | **57.6%** | +6,6% | -16,5% s/d +32,4% | 45.9% | 31.3% |
-| Stage harian BTC sama (Stage 4) | BTC | 880 (45) | **55.7%** | +3,0% | -11,8% s/d +17,1% | 35.2% | 28.1% |
-| Stage harian BTC sama (Stage 4) | Altcoin | 402 (19) | **45.8%** | -2,9% | -15,4% s/d +13,6% | 29.6% | 35.8% |
-| Stage harian BTC sama (Stage 4) | ETH | 462 (22) | **64.1%** | +12,8% | -6,5% s/d +33,2% | 53.9% | 21.2% |
-| Stage mingguan BTC sama (Stage 4) | BTC | 1127 (44) | **47.8%** | -1,3% | -16,6% s/d +15,9% | 31.6% | 36.9% |
-| Stage mingguan BTC sama (Stage 4) | Altcoin | 476 (18) | **42.2%** | -5,4% | -20,0% s/d +14,2% | 28.8% | 43.3% |
-| Stage mingguan BTC sama (Stage 4) | ETH | 532 (21) | **55.1%** | +5,1% | -13,9% s/d +32,2% | 45.7% | 30.3% |
-| Turun 53–73% dari ATH | BTC | 1787 (82) | **55.6%** | +3,7% | -13,1% s/d +25,7% | 39.1% | 30.0% |
-| Turun 53–73% dari ATH | Altcoin | 469 (19) | **30.7%** | -8,0% | -17,2% s/d +4,5% | 18.3% | 45.8% |
-| Turun 53–73% dari ATH | ETH | 654 (28) | **57.2%** | +3,6% | -11,2% s/d +26,6% | 40.4% | 27.7% |
-| Harga di bawah MA200 yang menurun | BTC | 1387 (57) | **45.3%** | -2,6% | -19,2% s/d +16,8% | 31.7% | 40.0% |
-| Harga di bawah MA200 yang menurun | Altcoin | 611 (25) | **36.5%** | -10,1% | -22,9% s/d +11,6% | 26.0% | 50.4% |
-| Harga di bawah MA200 yang menurun | ETH | 713 (30) | **50.8%** | +0,8% | -23,5% s/d +34,8% | 42.8% | 37.4% |
-| Fase siklus sama: 351–501 hari setelah puncak siklus | BTC | 473 (20) | **62.4%** | +11,8% | -8,3% s/d +35,4% | 51.6% | 23.0% |
-| Fase siklus sama: 351–501 hari setelah puncak siklus | Altcoin | 171 (8) | **46.2%** | -1,4% | -13,0% s/d +22,4% | 31.6% | 30.4% |
-| Fase siklus sama: 351–501 hari setelah puncak siklus | ETH | 171 (8) | **77.8%** | +14,5% | +1,6% s/d +26,7% | 58.5% | 18.7% |
-| Fase siklus sama: 885–1035 hari setelah halving | BTC | 473 (19) | **74.6%** | +21,0% | -0,7% s/d +39,4% | 65.8% | 17.8% |
-| Fase siklus sama: 885–1035 hari setelah halving | Altcoin | 171 (8) | **46.2%** | -1,4% | -16,3% s/d +22,4% | 31.6% | 32.2% |
-| Fase siklus sama: 885–1035 hari setelah halving | ETH | 171 (8) | **71.3%** | +14,5% | -2,9% s/d +26,7% | 57.3% | 21.6% |
+| Semua hari sejak 2011 | BTC | 5548 (183) | **58.6%** | +5,1% | -11,5% s/d +28,0% | 42.7% | 26.6% |
+| Semua hari sejak 2011 | Altcoin | 2181 (72) | **44.3%** | -4,0% | -19,9% s/d +18,2% | 32.0% | 41.8% |
+| Semua hari sejak 2011 | ETH | 2551 (84) | **56.7%** | +6,1% | -15,1% s/d +28,8% | 44.5% | 31.1% |
+| Stage harian BTC sama (Stage 4) | BTC | 880 (45) | **57.0%** | +2,8% | -9,7% s/d +14,3% | 32.4% | 24.8% |
+| Stage harian BTC sama (Stage 4) | Altcoin | 402 (19) | **43.5%** | -3,2% | -14,6% s/d +11,8% | 26.9% | 32.6% |
+| Stage harian BTC sama (Stage 4) | ETH | 462 (22) | **66.9%** | +11,5% | -7,1% s/d +28,5% | 52.8% | 20.8% |
+| Stage mingguan BTC sama (Stage 4) | BTC | 1127 (44) | **49.3%** | -0,3% | -15,8% s/d +14,4% | 31.1% | 33.5% |
+| Stage mingguan BTC sama (Stage 4) | Altcoin | 476 (18) | **42.4%** | -5,2% | -18,5% s/d +13,3% | 29.0% | 40.1% |
+| Stage mingguan BTC sama (Stage 4) | ETH | 532 (21) | **57.3%** | +7,1% | -15,6% s/d +28,6% | 46.6% | 29.3% |
+| Turun 52–72% dari ATH | BTC | 1815 (83) | **55.6%** | +3,5% | -12,7% s/d +24,2% | 38.4% | 28.2% |
+| Turun 52–72% dari ATH | Altcoin | 462 (20) | **34.6%** | -7,0% | -16,5% s/d +4,7% | 19.7% | 43.7% |
+| Turun 52–72% dari ATH | ETH | 672 (29) | **57.1%** | +4,8% | -11,6% s/d +26,5% | 42.4% | 26.5% |
+| Harga di bawah MA200 yang menurun | BTC | 1387 (57) | **47.7%** | -1,2% | -17,6% s/d +15,4% | 31.1% | 35.5% |
+| Harga di bawah MA200 yang menurun | Altcoin | 611 (25) | **38.0%** | -8,0% | -20,6% s/d +11,2% | 26.2% | 45.2% |
+| Harga di bawah MA200 yang menurun | ETH | 713 (30) | **54.3%** | +5,3% | -21,1% s/d +30,9% | 45.7% | 34.4% |
+| Fase siklus sama: 358–508 hari setelah puncak siklus | BTC | 480 (20) | **63.5%** | +8,8% | -6,5% s/d +32,7% | 48.3% | 21.7% |
+| Fase siklus sama: 358–508 hari setelah puncak siklus | Altcoin | 178 (8) | **45.5%** | -2,8% | -13,2% s/d +16,0% | 28.7% | 32.6% |
+| Fase siklus sama: 358–508 hari setelah puncak siklus | ETH | 178 (8) | **73.0%** | +11,0% | -0,7% s/d +24,1% | 52.8% | 18.5% |
+| Fase siklus sama: 892–1042 hari setelah halving | BTC | 480 (20) | **75.0%** | +18,3% | -0,2% s/d +36,6% | 61.5% | 19.0% |
+| Fase siklus sama: 892–1042 hari setelah halving | Altcoin | 178 (8) | **45.5%** | -2,8% | -16,7% s/d +16,0% | 28.7% | 33.1% |
+| Fase siklus sama: 892–1042 hari setelah halving | ETH | 178 (8) | **66.9%** | +11,0% | -7,6% s/d +24,1% | 52.8% | 23.0% |
 
-## Jangkauan harga BTC dalam 56 hari (data sejak Agustus 2017, dari harga $46.429)
+## Jangkauan harga BTC dalam 49 hari (data sejak Agustus 2017, dari harga $47.601)
 
 | Kondisi | Hari | Terendah tersentuh (tengah / 10% terburuk) | Harga akhir (25% · median · 75%) | Tertinggi tersentuh (tengah / 10% terbaik) | Sentuh −10% / −20% | Sentuh +10% / +20% |
 |---|---|---|---|---|---|---|
-| Semua hari sejak 2017 | 3343 | $40.672 / $29.064 | $40.068 · $47.775 · $58.268 | $54.182 / $78.047 | 56.8% / 33.2% | 68.2% / 43.8% |
-| Stage harian BTC sama (Stage 4) | 632 | $42.157 / $30.875 | $41.229 · $48.007 · $54.972 | $54.229 / $66.811 | 46.0% / 22.5% | 73.4% / 41.3% |
-| Stage mingguan BTC sama (Stage 4) | 812 | $41.832 / $28.043 | $39.047 · $46.986 · $57.107 | $53.811 / $69.272 | 49.6% / 31.9% | 66.6% / 39.0% |
-| Fase siklus sama: 351–501 hari setelah puncak siklus | 322 | $43.736 / $36.586 | $48.147 · $57.618 · $65.232 | $60.822 / $83.479 | 32.3% / 11.5% | 83.5% / 68.6% |
+| Semua hari sejak 2017 | 3357 | $42.127 / $30.893 | $41.556 · $48.886 · $58.454 | $55.027 / $76.210 | 54.7% / 30.6% | 66.0% / 40.5% |
+| Stage harian BTC sama (Stage 4) | 632 | $43.555 / $32.226 | $44.317 · $49.362 · $54.789 | $54.741 / $66.594 | 42.4% / 19.6% | 71.7% / 37.0% |
+| Stage mingguan BTC sama (Stage 4) | 812 | $43.222 / $29.322 | $40.556 · $48.125 · $56.217 | $54.503 / $69.069 | 46.9% / 29.4% | 65.3% / 35.7% |
+| Fase siklus sama: 358–508 hari setelah puncak siklus | 329 | $45.174 / $37.700 | $48.458 · $57.359 · $65.642 | $60.358 / $82.160 | 30.1% / 10.9% | 82.1% / 61.4% |
 
-## Musiman: tanggal yang sama tiap tahun (+56 hari)
+## Musiman: tanggal yang sama tiap tahun (+49 hari)
 
 | Periode | BTC | Altcoin |
 |---|---|---|
-| 06 Dec 2017 → 31 Jan 2018 | -24,1% | - |
-| 06 Dec 2018 → 31 Jan 2019 | -2,1% | - |
-| 06 Dec 2019 → 31 Jan 2020 | +24,3% | - |
-| 06 Dec 2020 → 31 Jan 2021 | +70,9% | +84,9% |
-| 06 Dec 2021 → 31 Jan 2022 | -23,7% | -33,8% |
-| 06 Dec 2022 → 31 Jan 2023 | +35,3% | +20,1% |
-| 06 Dec 2023 → 31 Jan 2024 | -2,7% | -0,3% |
-| 06 Dec 2024 → 31 Jan 2025 | +2,7% | -32,6% |
-| 06 Dec 2025 → 31 Jan 2026 | -11,8% | -22,0% |
+| 13 Dec 2017 → 31 Jan 2018 | -35,9% | - |
+| 13 Dec 2018 → 31 Jan 2019 | +4,0% | - |
+| 13 Dec 2019 → 31 Jan 2020 | +28,9% | - |
+| 13 Dec 2020 → 31 Jan 2021 | +72,6% | +84,6% |
+| 13 Dec 2021 → 31 Jan 2022 | -17,6% | -23,5% |
+| 13 Dec 2022 → 31 Jan 2023 | +30,1% | +21,5% |
+| 13 Dec 2023 → 31 Jan 2024 | -0,7% | -6,4% |
+| 13 Dec 2024 → 31 Jan 2025 | +1,0% | -25,5% |
+| 13 Dec 2025 → 31 Jan 2026 | -12,7% | -21,5% |
 
 ## Keterbatasan
 
