@@ -344,7 +344,7 @@ def agen(results, cfg, ps, stage2, shorts, kand_short, tahan, D, riw, now, src_r
     g0 = gerak[0] if gerak else None
     A.append(dict(id="pindai", nama="Pemindai", ikon="📡", peran="masuk",
                   teks=f"{n} koin · top {top_n}", level=max(1, min(5, round(5 * n / max(1, top_n)))),
-                  aktif=True, chip=f"{g0['base']} {_num(g0['chg24'])}% 24j" if g0 else None,
+                  aktif=True, chip=f"{g0['base']} {'+' if g0['chg24'] > 0 else ''}{_num(g0['chg24'])}% 24j" if g0 else None,
                   koin=g0["base"] if g0 else None))
     # 2 lonjakan volume
     vol = [(r, (r.get("akumulasi") or {}).get("rvol_h") or 0, (r.get("akumulasi") or {}).get("rvol_d") or 0)
@@ -384,9 +384,12 @@ def agen(results, cfg, ps, stage2, shorts, kand_short, tahan, D, riw, now, src_r
     s2 = [r for r in stage2]
     sh = [r for r in shorts]
     if s2 or sh:
+        lolos = [r for r in s2 if not r["stage2"].get("ditahan")] + [r for r in sh if not r["short"].get("ditahan")]
         bag = ([f"{len(s2)} awal Stage 2"] if s2 else []) + ([f"{len(sh)} pantulan Stage 4"] if sh else [])
-        x = (s2 + sh)[0]
-        teks, chip, koin = " · ".join(bag), f"masuk {x['base']}?", x["base"]
+        if len(lolos) < len(s2) + len(sh):
+            bag.append(f"{len(s2) + len(sh) - len(lolos)} ditahan")
+        x = (lolos or (s2 + sh))[0]
+        teks, chip, koin = " · ".join(bag), (f"masuk {x['base']}" if lolos else f"{x['base']} ditahan"), x["base"]
     elif kand_short:
         teks, chip, koin = f"{len(kand_short)} kandidat jual dulu (tunggu candle merah)", \
             f"tunggu {kand_short[0]['base']}", kand_short[0]["base"]

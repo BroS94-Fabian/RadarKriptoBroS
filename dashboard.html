@@ -915,7 +915,7 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
       s += `<line x1="0" x2="${W - padR}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${c}" stroke-dasharray="5 4"/>`;
       lab.push({y: yy, pr: 2, svg: `<text x="${W - padR + 6}" y="${(yy + 3).toFixed(1)}" style="fill:${c}">${nm} ${fp(v)}</text>`});
     });
-    const last = cs[n - 1][4], yl = y(last);
+    const last = F.harga != null && isFinite(F.harga) ? F.harga : cs[n - 1][4], yl = y(Math.min(hi, Math.max(lo, last)));
     s += `<line x1="0" x2="${W - padR}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="var(--ink)" stroke-opacity=".35"/>`;
     lab.push({y: yl, pr: 3, svg: `<rect x="${W - padR + 2}" y="${(yl - 8).toFixed(1)}" width="${padR - 2}" height="16" rx="4" fill="var(--ink)"/><text x="${W - padR + 6}" y="${(yl + 3.5).toFixed(1)}" style="fill:var(--page);font-weight:700">${fp(last)}</text>`});
     s += dkLabels(lab, H);
