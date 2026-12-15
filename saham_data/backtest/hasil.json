@@ -1,0 +1,195 @@
+{
+ "dibuat": "2026-12-15T12:52:57+00:00",
+ "data": {
+  "saham": 498,
+  "event": 17688,
+  "dari": "2014-01-02",
+  "sampai": "2026-12-14"
+ },
+ "aturan": {
+  "rencana": [
+   "TP1 +5% (jual 50%) · TP2 +10% · SL −6% · maks 30 hari bursa",
+   "TP1 +5% (jual 50%) · TP2 +10% · SL −6% · maks 60 hari bursa",
+   "TP1 +5% (jual 50%) · TP2 +10% · SL −8% · maks 30 hari bursa",
+   "TP1 +5% (jual 50%) · TP2 +10% · SL −8% · maks 60 hari bursa",
+   "TP1 +5% (jual 50%) · TP2 +10% · SL −12% · maks 30 hari bursa",
+   "TP1 +5% (jual 50%) · TP2 +10% · SL −12% · maks 60 hari bursa",
+   "TP1 +8% (jual 50%) · TP2 +16% · SL −6% · maks 30 hari bursa",
+   "TP1 +8% (jual 50%) · TP2 +16% · SL −6% · maks 60 hari bursa",
+   "TP1 +8% (jual 50%) · TP2 +16% · SL −8% · maks 30 hari bursa",
+   "TP1 +8% (jual 50%) · TP2 +16% · SL −8% · maks 60 hari bursa",
+   "TP1 +8% (jual 50%) · TP2 +16% · SL −12% · maks 30 hari bursa",
+   "TP1 +8% (jual 50%) · TP2 +16% · SL −12% · maks 60 hari bursa",
+   "TP1 +10% (jual 50%) · TP2 +20% · SL −6% · maks 30 hari bursa",
+   "TP1 +10% (jual 50%) · TP2 +20% · SL −6% · maks 60 hari bursa",
+   "TP1 +10% (jual 50%) · TP2 +20% · SL −8% · maks 30 hari bursa",
+   "TP1 +10% (jual 50%) · TP2 +20% · SL −8% · maks 60 hari bursa",
+   "TP1 +10% (jual 50%) · TP2 +20% · SL −12% · maks 30 hari bursa",
+   "TP1 +10% (jual 50%) · TP2 +20% · SL −12% · maks 60 hari bursa"
+  ],
+  "susunan": {
+   "awal_stage2": [
+    "awal_stage2"
+   ],
+   "tembus_dasar": [
+    "tembus_dasar"
+   ],
+   "pullback_fib": [
+    "pullback_fib"
+   ],
+   "stage2+tembus": [
+    "awal_stage2",
+    "tembus_dasar"
+   ],
+   "semua_event": [
+    "awal_stage2",
+    "tembus_dasar",
+    "pullback_fib"
+   ]
+  },
+  "filter": [
+   "semua",
+   "SPY naik",
+   "SPY tidak turun"
+  ],
+  "biaya_persen": 0.2,
+  "maks_posisi": 10,
+  "min_latih": 60
+ },
+ "per_tahun": {
+  "2019": {
+   "susunan": "pullback_fib",
+   "filter": "semua",
+   "rencana": 13,
+   "t": 2.63,
+   "n": 1172,
+   "rata": 1.03,
+   "menang": 47.5
+  },
+  "2020": {
+   "susunan": "semua_event",
+   "filter": "semua",
+   "rencana": 17,
+   "t": 2.93,
+   "n": 6669,
+   "rata": 1.34,
+   "menang": 60.2
+  },
+  "2021": {
+   "susunan": "pullback_fib",
+   "filter": "semua",
+   "rencana": 11,
+   "t": 3.25,
+   "n": 1723,
+   "rata": 0.68,
+   "menang": 61.3
+  },
+  "2022": {
+   "susunan": "pullback_fib",
+   "filter": "semua",
+   "rencana": 11,
+   "t": 3.62,
+   "n": 2177,
+   "rata": 1.18,
+   "menang": 63.5
+  },
+  "2023": {
+   "susunan": "pullback_fib",
+   "filter": "semua",
+   "rencana": 5,
+   "t": 3.44,
+   "n": 2572,
+   "rata": 0.58,
+   "menang": 73.4
+  },
+  "2024": {
+   "susunan": "pullback_fib",
+   "filter": "semua",
+   "rencana": 5,
+   "t": 3.44,
+   "n": 2830,
+   "rata": 0.45,
+   "menang": 72.6
+  },
+  "2025": {
+   "susunan": "pullback_fib",
+   "filter": "semua",
+   "rencana": 11,
+   "t": 3.75,
+   "n": 3178,
+   "rata": 0.94,
+   "menang": 62.7
+  },
+  "2026": {
+   "susunan": "pullback_fib",
+   "filter": "semua",
+   "rencana": 11,
+   "t": 4.26,
+   "n": 3562,
+   "rata": 0.8,
+   "menang": 62.2
+  }
+ },
+ "oos": {
+  "dari": "2019-01-01",
+  "sampai": "2026-12-14",
+  "portofolio": {
+   "total": 30.5,
+   "cagr": 3.4,
+   "maxdd": -30.2,
+   "sharpe": 0.32,
+   "per_tahun": {
+    "2019": 11.0,
+    "2020": -5.6,
+    "2021": 15.0,
+    "2022": -5.4,
+    "2023": 1.5,
+    "2024": 21.6,
+    "2025": -8.7,
+    "2026": 1.5
+   },
+   "transaksi": 658,
+   "menang": 62.6,
+   "rata": 0.53,
+   "terisi": 99.9,
+   "total_min": 1.9,
+   "total_maks": 60.0
+  },
+  "transaksi": 4026,
+  "rata": 0.86,
+  "menang": 62.4,
+  "t": 2.71,
+  "spy": {
+   "total": NaN,
+   "cagr": NaN,
+   "maxdd": -33.7,
+   "sharpe": 0.91,
+   "per_tahun": {
+    "2019": NaN,
+    "2020": 18.3,
+    "2021": 28.7,
+    "2022": -18.2,
+    "2023": 26.2,
+    "2024": 24.9,
+    "2025": 17.7,
+    "2026": 3.1
+   }
+  }
+ },
+ "syarat": {
+  "sharpe": false,
+  "rata": true,
+  "maxdd": true
+ },
+ "lolos": false,
+ "final": {
+  "susunan": "pullback_fib",
+  "filter": "semua",
+  "rencana": 11,
+  "t": 4.28,
+  "n": 4072,
+  "rata": 0.76,
+  "menang": 62.3
+ },
+ "durasi_detik": 19
+}

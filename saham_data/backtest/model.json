@@ -1,0 +1,20 @@
+{
+ "dibuat": "2026-12-15T12:52:57+00:00",
+ "pakai": false,
+ "final": {
+  "susunan": "pullback_fib",
+  "filter": "semua",
+  "rencana": 11,
+  "t": 4.28,
+  "n": 4072,
+  "rata": 0.76,
+  "menang": 62.3
+ },
+ "rencana": {
+  "tp1": 8,
+  "sl": 12,
+  "maks": 60
+ },
+ "teks": "pullback_fib · filter semua · TP1 +8% (jual 50%) · TP2 +16% · SL −12% · maks 60 hari bursa",
+ "putusan": "TIDAK LOLOS — di luar sampel 2019-01-01 s/d 2026-12-14: portofolio +30.5% (Sharpe 0.32, maks turun -30.2%) vs SPY +nan% (Sharpe 0.91, maks turun -33.7%)"
+}
