@@ -48,6 +48,9 @@ def mode_graham(tes: bool = False) -> dict:
     gagal = fund[fund.get("galat").notna()] if "galat" in fund else fund.iloc[0:0]
     print(f"Fundamental: {len(fund) - len(gagal)} berhasil, {len(gagal)} gagal")
     rows = G.hitung(daftar, fund, Y["nilai"])
+    if tes and "catatan_eps" in fund:
+        for _, f in fund.iterrows():
+            print(f"  {f['ticker']}: eps_tahunan={f.get('eps_tahunan')} catatan={f.get('catatan_eps')}")
     rk = G.ringkas(rows)
     hasil = dict(dibuat=now.isoformat(timespec="seconds"), dibuat_wib=wib(now), yield_aaa=Y,
                  rumus="V = EPS × (8,5 + 2g) × 4,4 / Y", g=dict(maks=G.G_MAKS, min=G.G_MIN, bawaan=G.G_BAWAAN, video=G.G_VIDEO),

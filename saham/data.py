@@ -129,17 +129,28 @@ def harga(tickers: list[str], mulai: str = "2015-01-01", potong: int = 100) -> d
     return out
 
 
-def _eps_tahunan(t) -> list[tuple[str, float]]:
-    try:
-        inc = t.get_income_stmt(freq="yearly")
-    except Exception:
-        return []
-    if inc is None or inc.empty:
-        return []
-    for key in ("DilutedEPS", "BasicEPS"):
-        if key in inc.index:
-            s = inc.loc[key].dropna()
-            return sorted([(str(pd.Timestamp(k).date()), float(v)) for k, v in s.items()])
+def _eps_tahunan(t, catat: list | None = None) -> list[tuple[str, float]]:
+    """EPS tahunan (diluted, cadangan basic) dari laporan laba rugi tahunan Yahoo."""
+    for cara in ("get_income_stmt", "income_stmt", "financials"):
+        try:
+            inc = getattr(t, cara)
+            inc = inc(freq="yearly") if callable(inc) else inc
+        except Exception as ex:
+            if catat is not None:
+                catat.append(f"{cara}: {ex}")
+            continue
+        if inc is None or getattr(inc, "empty", True):
+            if catat is not None:
+                catat.append(f"{cara}: kosong")
+            continue
+        idx = {str(i).replace(" ", "").lower(): i for i in inc.index}
+        for key in ("dilutedeps", "basiceps"):
+            if key in idx:
+                s = pd.to_numeric(inc.loc[idx[key]], errors="coerce").dropna()
+                if len(s):
+                    return sorted([(str(pd.Timestamp(k).date()), float(v)) for k, v in s.items()])
+        if catat is not None:
+            catat.append(f"{cara}: baris EPS tidak ada ({list(inc.index)[:6]}…)")
     return []
 
 
@@ -152,12 +163,13 @@ def fundamental(tickers: list[str], pekerja: int = 6) -> pd.DataFrame:
             try:
                 t = yf.Ticker(tk)
                 info = t.get_info() or {}
-                eps_th = _eps_tahunan(t)
+                catat = []
+                eps_th = _eps_tahunan(t, catat)
                 return dict(ticker=tk, harga=info.get("currentPrice") or info.get("regularMarketPrice"),
                             eps=info.get("trailingEps"), eps_maju=info.get("forwardEps"), pe=info.get("trailingPE"),
                             mcap=info.get("marketCap"), nama_yahoo=info.get("shortName"),
                             mata_uang=info.get("financialCurrency") or info.get("currency"),
-                            eps_tahunan=eps_th)
+                            eps_tahunan=eps_th, catatan_eps="; ".join(catat)[:300])
             except Exception as ex:
                 err = str(ex)
                 time.sleep(4 * (coba + 1))
