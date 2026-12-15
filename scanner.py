@@ -44,6 +44,7 @@ from analisa import BULAN, analisa_koin, fmt_pct, fmt_price
 import rekam_jejak as rekam
 import pasar as PS
 import pilihan as PL
+import desk as DK
 import strategi as ST
 from grafik import buat_grafik
 
@@ -871,7 +872,8 @@ def header_text(naik, turun, n_scan, src_rank, src_bursa, now, dash, rz=None, te
     lines.append(f"🟢 Potensi naik: <b>{len(naik)}</b> · 🔴 Potensi turun: <b>{len(turun)}</b>"
                  + (f" · ⏸ ditahan filter: {tertahan}" if tertahan else ""))
     if dash:
-        lines.append(f'📊 <a href="{html.escape(dash)}">Buka dashboard lengkap</a>')
+        lines.append(f'📊 <a href="{html.escape(dash)}">Buka dashboard lengkap</a> · '
+                     f'🤖 <a href="{html.escape(dash)}#desk">Agent Desk</a>')
     lines.append("<i>Target = proyeksi pola grafik, bukan jaminan. Bukan ajakan beli/jual.</i>")
     return "\n".join(lines)
 
@@ -933,7 +935,8 @@ def summary_text(results, now, src_rank, dash, rk=None, rz=None, ps=None, btc_st
         lines.append(f"\n📈 <b>Rekam jejak {rk['hari']} hari</b>")
         lines += [html.escape(x) for x in rt]
     if dash:
-        lines.append(f'\n📊 <a href="{html.escape(dash)}">Dashboard lengkap</a>')
+        lines.append(f'\n📊 <a href="{html.escape(dash)}">Dashboard lengkap</a> · '
+                     f'🤖 <a href="{html.escape(dash)}#desk">Agent Desk</a>')
     return "\n".join(lines)
 
 
@@ -1465,6 +1468,17 @@ def main() -> int:
         if not demo:
             state["last_summary"] = today
 
+    # 🤖 Agent Desk: status agen, saldo simulasi dari sinyal yang benar-benar dikirim, live feed (desk.py)
+    pil_hari_ini = (pil or (state.get("pilihan") if (state.get("pilihan") or {}).get("symbol")
+                            and state["pilihan"].get("tanggal") == today else None))
+    try:
+        desk = DK.bangun(state, results, now, cfg, rz=rz, kp=kp, model=model, pakai_model=pakai_model, ps=ps,
+                         stage2=stage2, shorts=shorts, kand_short=kand_short, pilihan=pil_hari_ini,
+                         pilihan_baru=bool(pil), src_rank=src_rank, demo=demo)
+    except Exception as ex:
+        print(f"  ! agent desk gagal: {ex}")
+        desk = None
+
     meta = dict(updated=now.isoformat(timespec="seconds"), updated_wib=waktu, sumber_ranking=src_rank,
                 sumber_harga=src_harga, jumlah=len(results), top_n=int(cfg["top_n"]),
                 tidak_tersedia=tidak_ada, dashboard=dash, demo=demo,
@@ -1472,8 +1486,7 @@ def main() -> int:
                 pasar=rz, tertahan=tertahan, siklus=ps, stage2_aktif=bool(cfg.get("sinyal_stage2", True)),
                 short_aktif=bool(cfg.get("sinyal_short", True)), short_leverage=cfg.get("short_leverage_maks", 2),
                 btc_siklus=(r_btc or {}).get("siklus"), kondisi_pasar=kp,
-                pilihan=(pil or (state.get("pilihan") if (state.get("pilihan") or {}).get("symbol")
-                                 and state["pilihan"].get("tanggal") == today else None)),
+                pilihan=pil_hari_ini, desk=desk,
                 model_pasar=dict(aktif=pakai_model, baris=model_baris, pengaturan=mp,
                                  putusan=model.get("putusan"), dibuat=model.get("dibuat_wib"),
                                  beli=model.get("beli"), jual=model.get("jual")) if model else None,

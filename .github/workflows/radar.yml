@@ -59,6 +59,15 @@ jobs:
             git push || (git pull --rebase && git push)
           fi
 
+      - name: Salin data dashboard ke cabang data-situs (untuk pengecekan)
+        if: contains(fromJSON('["normal","ringkasan"]'), github.event.inputs.mode || 'normal') && hashFiles('site/data.json') != ''
+        continue-on-error: true
+        run: |
+          b=$(git hash-object -w site/data.json)
+          t=$(printf '100644 blob %s\tdata.json\n' "$b" | git mktree)
+          c=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$t" -m "data dashboard terakhir")
+          git push -f origin "$c:refs/heads/data-situs"
+
       - name: Siapkan dashboard
         if: contains(fromJSON('["normal","ringkasan"]'), github.event.inputs.mode || 'normal') && hashFiles('site/index.html') != ''
         uses: actions/upload-pages-artifact@v5

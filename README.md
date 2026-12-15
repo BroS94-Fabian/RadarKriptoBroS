@@ -98,6 +98,19 @@ Hasil: `model_pasar/LAPORAN.md`, `model_pasar/model.json` dan tab 🌡️ Model 
 Radar membaca `model.json`; dengan `model_pasar: auto` (bawaan) batas skor hanya dipakai bila model baru menang di uji itu.
 Jalankan ulang: **Actions → Model Kondisi Pasar → Run workflow** (otomatis tiap tanggal 1).
 
+## 🤖 Agent Desk (tab pertama di dashboard)
+Tampilan "meja agen" dari radar yang sama (`desk.py` + tab 🤖 di `dashboard.html`, link langsung: `…/#desk`):
+- **10 agen → 1 otak**: Pemindai, Volume, Pelacak whale, Siklus 4 stage, Waktu masuk (analisa) · Perisai meme,
+  Ukuran posisi (risiko) · Kirim sinyal, Take profit, Stop guard (keluar). Agen menyala bila ada kejadian di putaran
+  terakhir. **Otak** = model kondisi pasar (tren BTC + skor −6…+6) yang mengizinkan/menahan beli dan jual dulu.
+- **Fokus otak**: posisi berjalan → koin pantauan hari ini → kandidat terkuat, dengan grafik candle, checklist 6 butir
+  dan keputusan (SINYAL / TAHAN / PANTAU).
+- **Saldo simulasi live**: mulai $100, mengikuti **semua sinyal yang benar-benar dikirim** (modal dibagi rata, maks 5 posisi
+  bersamaan, sinyal ke-6 dilewati, sudah termasuk biaya & pajak). Angkanya apa adanya, termasuk saat minus.
+  Tombol **Uji 2023–kini** menampilkan aturan yang sama pada data lama (dari `model_pasar/`).
+- **Live feed**: sinyal masuk, ditahan (+alasan), TP1/TP2/SL, koin pantauan, posisi dilewati karena slot penuh.
+Tidak ada transaksi sungguhan — radar tetap hanya mengirim sinyal ke Telegram.
+
 ## 🚀 Optimasi hasil (rencana jual per jenis sinyal)
 `backtest_optimal.py` mensimulasikan ulang 4.767 sinyal dengan 36 rencana jual (TP1 3/5/8%, SL 8/12/15%, jual 50%/100% di TP1,
 maks 15/30 hari) dan 5 jenis sinyal tambahan, dipilih walk-forward. Hasil 4 Des 2026: **tidak dipasang** — optimasi +155%

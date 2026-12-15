@@ -172,6 +172,9 @@ def perbarui(state: dict, res_map: dict, now: datetime, cfg: dict | None = None,
             selesai = now - ts >= timedelta(days=int(e["rencana"].get("maks_hari", 30)))
             res = ST.simulasi(e["rencana"], hi_a, lo_a, np.array([price]), selesai=selesai)
             e["hasil_rencana"] = res["hasil"]
+            e["tp1_kena"] = bool(res.get("tp1"))
+            if res["hasil"] != "berjalan":
+                e["ts_rencana"] = now.isoformat(timespec="seconds")   # waktu rencana selesai (Agent Desk)
             e["pnl_rencana"] = _f(res["pnl"], 2)
             e["pnl_rencana_bersih"] = _f(ST.bersih(res["pnl"], B), 2)
         e["ts_update"] = now.isoformat(timespec="seconds")

@@ -116,6 +116,131 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
 @media (max-width:420px){.siklus-grid{grid-template-columns:1fr}}
 .theme{float:right;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);border-radius:8px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}
 @media (max-width:420px){.grid{grid-template-columns:1fr}.stat b{font-size:22px}}
+/* ================= 🤖 Agent Desk ================= */
+.desk{display:flex;flex-direction:column;gap:14px;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.dk-card{background:var(--surface);box-shadow:var(--shadow);border-radius:16px;padding:14px 16px;min-width:0;position:relative}
+.dk-cap{display:flex;justify-content:space-between;gap:8px;align-items:center;font:600 11px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:12px}
+.dk-cap b{color:var(--warn);font-weight:700}
+.dk-cap .r{letter-spacing:.04em;text-transform:none;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.dk-dot{width:8px;height:8px;border-radius:50%;background:var(--good);display:inline-block;flex:none;animation:dk-pulse 1.8s ease-in-out infinite}
+.dk-dot.off{background:var(--muted);animation:none}
+.dk-head{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
+.dk-logo{width:56px;height:56px;border-radius:17px;background:var(--ink);display:grid;place-items:center;flex:none;overflow:hidden}
+.dk-logo svg{width:44px;height:44px}
+.dk-head h2{margin:0;font-size:clamp(21px,4.4vw,34px);letter-spacing:-.02em;line-height:1.05;font-weight:800}
+.dk-head h2 span{color:var(--warn)}
+.dk-meta{font:12px/1.4 var(--mono);color:var(--muted);margin-top:5px;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}
+.dk-bal{text-align:right;min-width:0}
+.dk-bal small{display:block;font:600 10px var(--mono);letter-spacing:.16em;color:var(--muted)}
+.dk-bal b{display:block;font-size:clamp(25px,6vw,42px);font-variant-numeric:tabular-nums;letter-spacing:-.02em;line-height:1.08;font-weight:800}
+.dk-bal span{font:12px var(--mono);color:var(--muted)}
+.dk-hub{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,1.05fr) minmax(0,1fr);gap:clamp(8px,2.4vw,34px);align-items:center}
+.dk-wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:visible}
+.dk-wires path{fill:none;stroke:var(--line-2);stroke-width:1;opacity:.8}
+.dk-wires path.on{stroke:var(--c);stroke-width:1.6;opacity:1;stroke-dasharray:5 5;animation:dk-flow 1.1s linear infinite}
+.dk-wchips{position:absolute;inset:0;pointer-events:none;z-index:3}
+.dk-wchip{position:absolute;transform:translate(-50%,-50%);background:var(--c);color:#fff;font:700 10px/1.2 var(--mono);padding:3px 7px;border-radius:6px;white-space:nowrap;max-width:46%;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 8px rgba(0,0,0,.18);opacity:.95}
+.dk-col{display:flex;flex-direction:column;gap:clamp(8px,1.4vw,14px);position:relative;z-index:2;min-width:0}
+.dk-agen{--c:var(--accent);display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:3px 8px;align-items:center;background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0;transition:border-color .3s,background .3s}
+.dk-agen[data-p="risiko"]{--c:var(--warn)} .dk-agen[data-p="keluar"]{--c:var(--good)}
+.dk-agen .ic{grid-row:span 2;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line);font-size:15px;line-height:1}
+.dk-agen .nm{font:700 10.5px/1.2 var(--mono);letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dk-agen .tx{grid-column:2/4;font:11px/1.3 var(--mono);color:var(--ink-2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.dk-bars{display:flex;gap:2px;align-items:flex-end;height:12px}
+.dk-bars i{width:3px;border-radius:1px;background:var(--line-2)}
+.dk-bars i.f{background:var(--ink-2)}
+.dk-agen.on{border-color:var(--c);background:var(--surface);box-shadow:0 0 0 1px var(--c) inset,0 4px 14px rgba(0,0,0,.06)}
+.dk-agen.on .nm{color:var(--c)}
+.dk-agen.on .ic{border-color:var(--c);animation:dk-glow 2.4s ease-in-out infinite}
+.dk-agen.on .dk-bars i.f{background:var(--c)}
+.dk-mid{display:flex;flex-direction:column;align-items:center;gap:8px;position:relative;z-index:1;min-width:0}
+.dk-core{position:relative;width:100%;max-width:300px;aspect-ratio:1}
+.dk-core svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dk-spin{transform-box:view-box;transform-origin:100px 100px;animation:dk-spin 60s linear infinite}
+.dk-spin.r{animation-duration:38s;animation-direction:reverse}
+.dk-sweep{transform-box:view-box;transform-origin:100px 100px;animation:dk-spin 4s linear infinite}
+.dk-otak{grid-column:1/-1;font:600 11px/1.45 var(--mono);text-align:center;color:var(--ink-2);position:relative;z-index:2;margin-top:-4px}
+.dk-otak b{letter-spacing:.14em;color:var(--ink)}
+.dk-otak .st{font-weight:700}
+.dk-otak .sub{font-size:inherit;font-weight:500} .dk-otak .crit{color:var(--crit)} .dk-otak .warn{color:var(--warn)} .dk-otak .good{color:var(--good)}
+.dk-fokus{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:12px}
+.dk-box{border:1px solid var(--line);border-radius:14px;padding:12px;background:var(--surface-2);min-width:0;position:relative}
+.dk-box.hl{border-color:var(--warn);box-shadow:0 0 0 1px var(--warn) inset}
+.dk-ftop{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.dk-coin{display:flex;gap:10px;align-items:center;min-width:0}
+.dk-av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 10px var(--mono);flex:none;background:var(--surface);border:1px solid var(--line-2);color:var(--ink)}
+.dk-av.naik{background:var(--good-bg);color:var(--good);border-color:var(--good)} .dk-av.turun{background:var(--crit-bg);color:var(--crit);border-color:var(--crit)}
+.dk-coin b{font:800 15px var(--mono)} .dk-coin small{display:block;font:11px var(--mono);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dk-price{font:700 clamp(18px,3.4vw,24px) var(--mono);font-variant-numeric:tabular-nums;margin:6px 0 2px}
+.dk-pill{display:inline-flex;align-items:center;gap:4px;font:700 11px/1.2 var(--mono);border-radius:999px;padding:4px 9px;white-space:nowrap;background:var(--surface);border:1px solid var(--line-2);color:var(--ink-2)}
+.dk-pill.good{background:var(--good-bg);color:var(--good);border-color:transparent} .dk-pill.crit{background:var(--crit-bg);color:var(--crit);border-color:transparent}
+.dk-pill.warn{background:var(--warn-bg);color:var(--warn);border-color:transparent} .dk-pill.acc{background:var(--accent);color:#fff;border-color:transparent}
+.dk-term{font:12px/1.4 var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 10px;margin:8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;box-shadow:0 2px 8px rgba(0,0,0,.05)}
+.dk-term i{display:inline-block;width:7px;height:13px;background:var(--ink);vertical-align:-2px;margin-left:3px;animation:dk-blink 1s steps(1) infinite}
+.dk-svg{display:block;width:100%;height:auto;overflow:visible;touch-action:pan-y}
+.dk-svg text{font:10px var(--mono);fill:var(--muted)}
+.dk-cks{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.dk-ck{font:600 11px var(--mono);border-radius:999px;padding:3px 9px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink-2);white-space:nowrap}
+.dk-ck.y{border-color:var(--good);color:var(--good)} .dk-ck.n{border-color:var(--crit);color:var(--crit);background:var(--crit-bg)}
+.dk-list{display:flex;flex-direction:column;gap:8px;min-width:0}
+.dk-kand{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:8px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--surface-2);cursor:pointer;min-width:0}
+.dk-kand:hover{border-color:var(--line-2)}
+.dk-kand svg{width:72px;height:24px;display:block}
+.dk-row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.dk-pos{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--surface-2);display:flex;flex-direction:column;gap:6px}
+.dk-pos .top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.dk-pos .pn{font:800 18px var(--mono);font-variant-numeric:tabular-nums}
+.dk-pos .ln{font:11px var(--mono);color:var(--muted)}
+.dk-track{position:relative;height:6px;border-radius:3px;background:var(--line);margin:8px 0 2px}
+.dk-track i{position:absolute;top:0;bottom:0;border-radius:3px}
+.dk-track b{position:absolute;top:-4px;width:3px;height:14px;border-radius:2px;background:var(--ink);transform:translateX(-50%)}
+.dk-track span{position:absolute;top:10px;font:10px var(--mono);color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+.dk-slot{border:1px dashed var(--line-2);border-radius:12px;padding:16px 12px;text-align:center;font:12px/1.5 var(--mono);color:var(--muted)}
+.dk-slot .dots i{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--warn);margin:0 2px;animation:dk-pulse 1.2s ease-in-out infinite}
+.dk-slot .dots i:nth-child(2){animation-delay:.2s} .dk-slot .dots i:nth-child(3){animation-delay:.4s}
+.dk-amt{font:800 clamp(22px,4vw,28px) var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.dk-amt small{font:12px var(--mono);color:var(--muted);letter-spacing:0;margin-left:6px}
+.dk-seg{display:inline-flex;border:1px solid var(--line-2);border-radius:999px;overflow:hidden}
+.dk-seg button{border:0;background:transparent;color:var(--ink-2);font:600 10.5px var(--mono);padding:4px 9px;cursor:pointer;letter-spacing:.02em}
+.dk-seg button[aria-pressed="true"]{background:var(--ink);color:var(--page)}
+.dk-stat{list-style:none;margin:8px 0 0;padding:0;font:12px/1.4 var(--mono);display:flex;flex-direction:column;gap:5px}
+.dk-stat li{display:flex;justify-content:space-between;gap:8px}
+.dk-stat li span{display:inline-flex;align-items:center;gap:7px;color:var(--ink-2)}
+.dk-stat li span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--k,var(--muted))}
+.dk-feed{list-style:none;margin:0;padding:0;max-height:440px;overflow:auto}
+.dk-feed li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.dk-feed li:last-child{border-bottom:0}
+.dk-feed .fi{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);border:1px solid var(--line);font-size:13px}
+.dk-feed b{font-size:13px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dk-feed small{display:block;font:11px/1.35 var(--mono);color:var(--muted);overflow-wrap:anywhere}
+.dk-feed .nv{font:700 12px var(--mono);text-align:right;white-space:nowrap}
+.dk-feed .good{color:var(--good)} .dk-feed .crit{color:var(--crit)} .dk-feed .muted{color:var(--muted);font-weight:500}
+.dk-tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--page);font:11px/1.4 var(--mono);padding:5px 8px;border-radius:6px;white-space:nowrap;z-index:5;transform:translate(-50%,-110%);display:none}
+.dk-note{font-size:12px;color:var(--muted);margin:0}
+@keyframes dk-spin{to{transform:rotate(360deg)}}
+@keyframes dk-flow{to{stroke-dashoffset:-20}}
+@keyframes dk-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.8)}}
+@keyframes dk-glow{0%,100%{box-shadow:0 0 0 0 transparent}50%{box-shadow:0 0 0 4px var(--line)}}
+@keyframes dk-blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.desk *{animation:none!important}}
+@media (max-width:900px){.dk-row3{grid-template-columns:1fr}}
+@media (max-width:720px){.dk-fokus{grid-template-columns:1fr}}
+@media (max-width:560px){
+  .dk-card{padding:12px}
+  .dk-head{grid-template-columns:auto minmax(0,1fr);gap:10px}
+  .dk-logo{width:46px;height:46px;border-radius:14px} .dk-logo svg{width:36px;height:36px}
+  .dk-bal{grid-column:1/-1;text-align:left;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+  .dk-bal small{width:100%}
+  .dk-hub{grid-template-columns:minmax(0,1fr) minmax(88px,.82fr) minmax(0,1fr);gap:8px}
+  .dk-agen{padding:6px 6px;gap:2px 5px;border-radius:10px;grid-template-columns:auto minmax(0,1fr)}
+  .dk-agen .ic{width:20px;height:20px;font-size:11px;border-radius:6px;grid-row:auto}
+  .dk-agen .nm{font-size:8.5px;letter-spacing:.02em;white-space:normal;line-height:1.15}
+  .dk-agen .tx{grid-column:1/-1;font-size:9.5px}
+  .dk-bars{display:none}
+  .dk-wchip{font-size:9px;padding:2px 5px}
+  .dk-otak{font-size:10px}
+  .dk-term{white-space:normal}
+}
 </style>
 </head>
 <body>
@@ -163,7 +288,7 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const KELAS = {"naik":"🟢 Potensi naik","turun":"🔴 Potensi turun","pantau-naik":"🟡 Pantau naik","pantau-turun":"🟡 Pantau turun","netral":"Netral"};
   const POSISI = {"bawah":"di bawah zona","dalam-bawah":"di bawah POC","dalam-atas":"di atas POC","atas":"di atas zona","-":"-"};
-  let TABS = [["naik","🟢 Potensi naik"],["short","🔻 Short"],["turun","🔴 Potensi turun"],["pantau","🟡 Pantau"],["siklus","🔄 Siklus 4 stage"],["semua","Semua koin"],["jejak","📈 Rekam jejak"]];
+  let TABS = [["desk","🤖 Agent Desk"],["naik","🟢 Potensi naik"],["short","🔻 Short"],["turun","🔴 Potensi turun"],["pantau","🟡 Pantau"],["siklus","🔄 Siklus 4 stage"],["semua","Semua koin"],["jejak","📈 Rekam jejak"]];
   const STAGE = {1:["🟦","Stage 1 · Dasar","akumulasi / pembentukan dasar"],2:["🟩","Stage 2 · Naik","tren naik (markup)"],
                  3:["🟨","Stage 3 · Puncak","distribusi / pembentukan puncak"],4:["🟥","Stage 4 · Turun","tren turun (markdown)"]};
   const FASE = {"1":"membentuk dasar","1-akhir":"akhir dasar, siap tembus","1→2":"baru tembus dari dasar","2-awal":"awal naik","2":"naik berjalan",
@@ -698,11 +823,304 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
     return h + `<p class="sub">Keterbatasan: data per jam tidak dipakai; daftar koin = top 200 saat ini (survivorship bias); masuk di harga penutupan harian.</p></div>`;
   }
 
+  // ================= 🤖 Agent Desk =================
+  let DKSALDO = "live", DKC = {};
+  const DKP = {masuk: "var(--accent)", risiko: "var(--warn)", keluar: "var(--good)"};
+  const DKKEP = {"SINYAL": "good", "TAHAN": "crit", "PANTAU": "warn", "POSISI BERJALAN": "acc"};
+  const usd = (x, tanda) => x == null || !isFinite(x) ? "-" : (x < 0 ? "−" : tanda && x > 0 ? "+" : "") + "$" + num(Math.abs(x), 2);
+  const inisial = b => esc(String(b || "?").slice(0, 3).toUpperCase());
+
+  function dkLogo(){
+    return `<svg viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="24" cy="24" r="17" fill="none" stroke="var(--page)" stroke-opacity=".35"/>
+      <circle cx="24" cy="24" r="9" fill="none" stroke="var(--page)" stroke-opacity=".35"/>
+      <g class="dk-sweep" style="transform-origin:24px 24px"><path d="M24 24 L24 7 A17 17 0 0 1 38.7 15.5 Z" fill="var(--good)" opacity=".6"/></g>
+      <circle cx="24" cy="24" r="2.6" fill="var(--page)"/><circle cx="31" cy="16.5" r="1.9" fill="var(--warn)"/></svg>`;
+  }
+  function dkBars(n){
+    return `<span class="dk-bars" aria-hidden="true">${[4, 6, 8, 10, 12].map((h, i) => `<i class="${i < n ? "f" : ""}" style="height:${h}px"></i>`).join("")}</span>`;
+  }
+  function dkAgen(a){
+    const cc = (a.id === "perisai" || a.id === "sl") ? "var(--crit)" : "";
+    return `<div class="dk-agen${a.aktif ? " on" : ""}" data-p="${esc(a.peran)}" data-chip="${esc(a.chip || "")}" data-cc="${cc}" title="${esc(a.nama + ": " + a.teks)}">
+      <span class="ic">${esc(a.ikon)}</span><span class="nm">${esc(a.nama)}</span>${dkBars(a.level)}<span class="tx">${esc(a.teks)}</span></div>`;
+  }
+  function dkCore(O, nTahan){
+    const sk = O.skor, frac = sk == null ? 0 : Math.max(.02, (sk + 6) / 12);
+    const col = sk == null ? "var(--muted)" : sk <= -2 ? "var(--crit)" : sk >= 2 ? "var(--good)" : "var(--warn)";
+    const C = 2 * Math.PI * 82;
+    const xs = Array.from({length: Math.min(3, nTahan)}, (_, i) => {
+      const a = (-150 + i * 52) * Math.PI / 180; return [100 + 91 * Math.cos(a), 100 + 91 * Math.sin(a)];
+    });
+    return `<svg viewBox="0 0 200 200" aria-hidden="true">
+      <g class="dk-spin"><circle cx="100" cy="100" r="97" fill="none" stroke="var(--line-2)" stroke-dasharray="1.5 5"/>
+        <circle cx="100" cy="3" r="3.2" fill="var(--accent)"/><circle cx="197" cy="100" r="2.6" fill="var(--good)"/><circle cx="31.4" cy="168.6" r="2.6" fill="var(--warn)"/></g>
+      <circle cx="100" cy="100" r="82" fill="none" stroke="var(--line)" stroke-width="3"/>
+      <circle cx="100" cy="100" r="82" fill="none" stroke="${col}" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="${(C * frac).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 100 100)"/>
+      <g class="dk-spin r"><circle cx="100" cy="100" r="68" fill="none" stroke="var(--line-2)" stroke-dasharray="10 6 2 6"/></g>
+      ${xs.map(([x, y]) => `<path d="M${x - 4},${y - 4} L${x + 4},${y + 4} M${x + 4},${y - 4} L${x - 4},${y + 4}" stroke="var(--crit)" stroke-width="2.2" stroke-linecap="round"/>`).join("")}
+      <rect x="62" y="62" width="76" height="76" rx="20" fill="var(--ink)"/>
+      <circle cx="100" cy="100" r="26" fill="none" stroke="var(--page)" stroke-opacity=".3"/>
+      <circle cx="100" cy="100" r="14" fill="none" stroke="var(--page)" stroke-opacity=".3"/>
+      <g class="dk-sweep"><path d="M100 100 L100 74 A26 26 0 0 1 122.5 87 Z" fill="var(--good)" opacity=".6"/></g>
+      <circle cx="100" cy="100" r="3.6" fill="var(--page)"/>
+      <circle cx="111" cy="89" r="2.4" fill="var(--warn)"/><circle cx="89" cy="113" r="2" fill="var(--crit)"/></svg>`;
+  }
+  function dkSpark(a){
+    if (!a || a.length < 2) return "<span></span>";
+    const W = 72, H = 24, lo = Math.min(...a), hi = Math.max(...a);
+    const P = a.map((v, i) => [i / (a.length - 1) * (W - 6) + 1, 3 + (hi - v) / ((hi - lo) || 1) * (H - 6)]);
+    const col = a[a.length - 1] >= a[0] ? "var(--good)" : "var(--crit)";
+    const [lx, ly] = P[P.length - 1];
+    return `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline points="${P.map(p => p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" ")}" fill="none" stroke="${col}" stroke-width="1.5" stroke-linejoin="round"/><circle cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="2.3" fill="var(--ink)"/></svg>`;
+  }
+  function dkLabels(items, H){   // label sumbu kanan: buang yang bertumpuk (prioritas tinggi menang)
+    const keep = [];
+    items.sort((a, b) => b.pr - a.pr).forEach(it => { if (it.y > 4 && it.y < H - 12 && !keep.some(k => Math.abs(k.y - it.y) < 12)) keep.push(it); });
+    return keep.map(it => it.svg).join("");
+  }
+  function dkCandle(F, W){
+    const cs = F.candle || []; if (cs.length < 2) return "";
+    W = Math.max(260, Math.round(W || 600));
+    const H = Math.round(Math.max(170, Math.min(240, W * .38))), padR = 78, padB = 18, padT = 8;
+    let lo = Math.min(...cs.map(c => c[3])), hi = Math.max(...cs.map(c => c[2]));
+    const rc = F.rencana, lv = [];
+    if (rc) [["TP2", rc.tp2, "var(--good)"], ["TP1", rc.tp1, "var(--good)"], ["SL", rc.sl, "var(--crit)"]]
+      .forEach(([n, v, c]) => { if (v != null && isFinite(v)) lv.push([n, v, c]); });
+    lv.forEach(l => { lo = Math.min(lo, l[1]); hi = Math.max(hi, l[1]); });
+    if (F.zona && F.zona.atas && F.zona.bawah) { lo = Math.min(lo, F.zona.bawah); hi = Math.max(hi, F.zona.atas); }
+    const pad = (hi - lo) * .06 || hi * .01; lo -= pad; hi += pad;
+    const n = cs.length, step = (W - padR) / n, bw = Math.max(2, step * .62);
+    const y = v => padT + (hi - v) / (hi - lo) * (H - padT - padB);
+    let s = "", lab = [];
+    for (let i = 0; i <= 3; i++) {
+      const v = lo + (hi - lo) * (i / 3), yy = y(v);
+      s += `<line x1="0" x2="${W - padR}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="var(--line)" stroke-dasharray="2 4"/>`;
+      lab.push({y: yy, pr: 1, svg: `<text x="${W - padR + 6}" y="${(yy + 3).toFixed(1)}">${fp(v)}</text>`});
+    }
+    if (F.zona && F.zona.atas && F.zona.bawah) {
+      const ya = y(F.zona.atas), yb = y(F.zona.bawah);
+      s += `<rect x="0" width="${W - padR}" y="${ya.toFixed(1)}" height="${Math.max(1, yb - ya).toFixed(1)}" fill="var(--crit)" opacity=".1"/>
+        <text x="4" y="${(ya - 4).toFixed(1)}">zona pantulan Fibonacci</text>`;
+    }
+    cs.forEach((c, i) => {
+      const [, o, h, l, cl] = c, x = i * step + step / 2, col = cl >= o ? "var(--bar-up)" : "var(--bar-down)";
+      const y1 = y(Math.max(o, cl)), y2 = y(Math.min(o, cl));
+      s += `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(h).toFixed(1)}" y2="${y(l).toFixed(1)}" stroke="${col}"/>` +
+           `<rect x="${(x - bw / 2).toFixed(1)}" y="${y1.toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1, y2 - y1).toFixed(1)}" rx="1.5" fill="${col}"/>`;
+    });
+    lv.forEach(([nm, v, c]) => {
+      const yy = y(v);
+      s += `<line x1="0" x2="${W - padR}" y1="${yy.toFixed(1)}" y2="${yy.toFixed(1)}" stroke="${c}" stroke-dasharray="5 4"/>`;
+      lab.push({y: yy, pr: 2, svg: `<text x="${W - padR + 6}" y="${(yy + 3).toFixed(1)}" style="fill:${c}">${nm} ${fp(v)}</text>`});
+    });
+    const last = cs[n - 1][4], yl = y(last);
+    s += `<line x1="0" x2="${W - padR}" y1="${yl.toFixed(1)}" y2="${yl.toFixed(1)}" stroke="var(--ink)" stroke-opacity=".35"/>`;
+    lab.push({y: yl, pr: 3, svg: `<rect x="${W - padR + 2}" y="${(yl - 8).toFixed(1)}" width="${padR - 2}" height="16" rx="4" fill="var(--ink)"/><text x="${W - padR + 6}" y="${(yl + 3.5).toFixed(1)}" style="fill:var(--page);font-weight:700">${fp(last)}</text>`});
+    s += dkLabels(lab, H);
+    s += `<text x="0" y="${H - 3}">${esc(cs[0][0].slice(5).replace("-", "/"))}</text><text x="${W - padR}" y="${H - 3}" text-anchor="end">${esc(cs[n - 1][0].slice(5).replace("-", "/"))}</text>`;
+    s += `<line id="dk-cx" x1="0" x2="0" y1="${padT}" y2="${H - padB}" stroke="var(--ink-2)" stroke-dasharray="3 3" visibility="hidden"/>`;
+    DKC.candle = {cs, step, W, padR};
+    return `<div style="position:relative;margin-top:4px"><svg class="dk-svg" id="dk-candle" viewBox="0 0 ${W} ${H}" role="img" aria-label="Grafik candle harian ${esc(F.base)}">${s}</svg><div class="dk-tip" id="dk-ctip"></div></div>`;
+  }
+  function dkCurve(pts, base, W){
+    if (!pts || pts.length < 2) return `<div class="dk-slot">Kurva muncul setelah ada transaksi.</div>`;
+    W = Math.max(240, Math.round(W || 600));
+    const H = 190, padB = 18, padT = 26, padR = 8;
+    const ts = pts.map(p => Date.parse(p[0])), vs = pts.map(p => p[1]);
+    const t0 = ts[0], t1 = Math.max(ts[ts.length - 1], t0 + 1);
+    let lo = Math.min(base, ...vs), hi = Math.max(base, ...vs);
+    const pad = (hi - lo) * .08 || 1; lo -= pad; hi += pad;
+    const x = t => (t - t0) / (t1 - t0) * (W - padR), y = v => padT + (hi - v) / (hi - lo) * (H - padT - padB);
+    const d = ts.map((t, i) => `${i ? "L" : "M"}${x(t).toFixed(1)},${y(vs[i]).toFixed(1)}`).join(" ");
+    const lastV = vs[vs.length - 1], col = lastV >= base ? "var(--good)" : "var(--crit)";
+    const xl = x(ts[ts.length - 1]), yl = y(lastV), yb = y(base);
+    const BL = ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"], pendek = t1 - t0 < 120 * 864e5;
+    const fmt = t => { const z = new Date(t); return z.getDate() + " " + BL[z.getMonth()] + " " + (pendek ? String(z.getHours()).padStart(2, "0") + ":" + String(z.getMinutes()).padStart(2, "0") : z.getFullYear()); };
+    const pill = usd(lastV), pw = pill.length * 6.6 + 14, px = Math.min(Math.max(xl - pw / 2, 0), W - pw);
+    DKC.curve = {ts, vs, x, y, W, padR, fmt};
+    return `<div style="position:relative;margin-top:6px"><svg class="dk-svg" id="dk-curve" viewBox="0 0 ${W} ${H}" role="img" aria-label="Kurva saldo simulasi">
+      <line x1="0" x2="${W - padR}" y1="${yb.toFixed(1)}" y2="${yb.toFixed(1)}" stroke="var(--line-2)" stroke-dasharray="3 4"/>
+      <text x="${W - padR}" y="${(yb + 12).toFixed(1)}" text-anchor="end">mulai $100</text>
+      <path d="${d} L${xl.toFixed(1)},${(H - padB).toFixed(1)} L0,${(H - padB).toFixed(1)} Z" fill="${col}" opacity=".08"/>
+      <path d="${d}" fill="none" stroke="${col}" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="${xl.toFixed(1)}" cy="${yl.toFixed(1)}" r="5" fill="${col}" stroke="var(--surface)" stroke-width="2"/>
+      <rect x="${px.toFixed(1)}" y="${Math.max(0, yl - 26).toFixed(1)}" width="${pw.toFixed(1)}" height="18" rx="9" fill="${col}"/>
+      <text x="${(px + pw / 2).toFixed(1)}" y="${(Math.max(0, yl - 26) + 12.5).toFixed(1)}" text-anchor="middle" style="fill:#fff;font-weight:700">${pill}</text>
+      <text x="0" y="${H - 3}">${fmt(t0)}</text><text x="${W - padR}" y="${H - 3}" text-anchor="end">${fmt(ts[ts.length - 1])}</text>
+      <line id="dk-vx" x1="0" x2="0" y1="${padT}" y2="${H - padB}" stroke="var(--ink-2)" stroke-dasharray="3 3" visibility="hidden"/>
+      <circle id="dk-vd" r="4" fill="var(--ink)" visibility="hidden"/>
+    </svg><div class="dk-tip" id="dk-vtip"></div></div>`;
+  }
+  function dkKand(c, fokus){
+    const kep = DKKEP[c.keputusan] || "";
+    const chip = c.pnl != null ? `<span class="dk-pill ${c.pnl >= 0 ? "good" : "crit"}">${pct(c.pnl)}</span>`
+      : fokus ? `<span class="dk-pill warn">FOKUS${c.checklist ? " " + c.checklist.cocok + "/6" : ""}</span>`
+      : `<span class="dk-pill ${kep}">${esc(c.keputusan === "POSISI BERJALAN" ? "POSISI" : c.keputusan)}</span>`;
+    return `<div class="dk-kand${fokus ? " hl" : ""}" data-s="${esc(c.symbol)}" title="${esc(c.base + " · " + c.alasan)}">
+      <span class="dk-av ${esc(c.arah)}">${inisial(c.base)}</span>
+      <div style="min-width:0"><b style="font:800 13px var(--mono)">${esc(c.base)}</b><small style="display:block;font:10.5px var(--mono);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(c.alasan)}</small></div>
+      ${dkSpark(c.spark)}${chip}</div>`;
+  }
+  function dkPos(p){
+    const naik = p.kelas === "naik";
+    let now = 50, tp1 = null, ent = 50;
+    if (p.sl != null && (p.tp2 ?? p.tp1) != null && p.sl !== (p.tp2 ?? p.tp1)) {
+      const a = p.sl, b = p.tp2 ?? p.tp1, f = v => Math.max(0, Math.min(100, (v - a) / (b - a) * 100));
+      now = f(p.now ?? p.entry); ent = f(p.entry); tp1 = p.tp1 != null ? f(p.tp1) : null;
+    }
+    const umur = p.jam < 24 ? num(p.jam, 0) + " jam" : num(p.jam / 24, 0) + " hari";
+    const slp = p.sl_pct != null ? pct(naik ? -Math.abs(p.sl_pct) : Math.abs(p.sl_pct)) : "-";
+    return `<div class="dk-pos"><div class="top"><div class="dk-coin"><span class="dk-av ${esc(p.kelas)}">${inisial(p.base)}</span>
+      <div><b>${esc(p.base)}</b><small>${esc(p.ikon + " " + p.label)}${p.tp1_kena ? " · TP1 ✓" : ""}</small></div></div>
+      <span class="pn ${cls(p.pnl)}">${pct(p.pnl)}</span></div>
+      <div class="ln">${fp(p.entry)} → ${fp(p.now)} · ${umur} · modal ${usd(p.modal)}</div>
+      <div class="dk-track"><i style="left:0;width:${ent.toFixed(1)}%;background:var(--crit-bg)"></i><i style="left:${ent.toFixed(1)}%;right:0;background:var(--good-bg)"></i>
+        ${tp1 != null ? `<span style="left:${tp1.toFixed(1)}%">TP1</span>` : ""}<b style="left:${now.toFixed(1)}%"></b></div>
+      <div class="ln" style="display:flex;justify-content:space-between;margin-top:12px"><span class="neg">SL ${slp}</span><span class="pos">TP2 ${pct(p.tp2_pct)}</span></div></div>`;
+  }
+  function deskView(){
+    const K = DATA.desk;
+    if (!K) return `<div class="empty">🤖 Agent Desk muncul setelah radar berjalan sekali dengan versi terbaru.</div>`;
+    const O = K.otak, S = K.saldo, U = K.uji, P = K.posisi, F = K.fokus, ag = K.agen || [], feed = K.feed || [];
+    const umur = (Date.now() - Date.parse(K.waktu)) / 36e5, basi = umur > 1.6;
+    const stCls = O.beli && O.jual ? "good" : (O.beli || O.jual) ? "warn" : "crit";
+    const nTahan = feed.filter(f => f.jenis === "tahan" && Date.now() - Date.parse(f.ts) < 864e5).length;
+    const head = `<section class="dk-card dk-head"><div class="dk-logo">${dkLogo()}</div>
+      <div><h2>Radar Kripto <span>Agent Desk</span></h2>
+        <div class="dk-meta"><span class="dk-dot${basi ? " off" : ""}"></span><span>${esc(K.wib)} WIB</span>${basi ? `<span>(${num(umur, 0)} jam lalu)</span>` : ""}<span>·</span><span>${K.jumlah} koin</span><span>·</span><span>10 agen</span><span>·</span><span>spot &amp; futures</span></div></div>
+      <div class="dk-bal"><small>SALDO SIMULASI</small><b class="${S.saldo < 100 ? "neg" : ""}">${usd(S.saldo)}</b>
+        <span>x${num(S.x, 2)} dari $100 · ${S.transaksi} transaksi · <span class="pos">${S.menang}M</span>/<span class="neg">${S.kalah}K</span></span></div></section>`;
+    const hub = `<section class="dk-card"><div class="dk-cap"><span>10 agen → 1 otak · sinyal live</span><span class="r"><span class="dk-dot${basi ? " off" : ""}"></span>${ag.length}/${ag.length} online</span></div>
+      <div class="dk-hub" id="dk-hub"><svg class="dk-wires" aria-hidden="true"></svg><div class="dk-wchips"></div>
+        <div class="dk-col kiri">${ag.filter(a => a.peran === "masuk").map(dkAgen).join("")}</div>
+        <div class="dk-mid"><div class="dk-core">${dkCore(O, nTahan)}</div></div>
+        <div class="dk-col kanan">${ag.filter(a => a.peran !== "masuk").map(dkAgen).join("")}</div>
+        <div class="dk-otak"><b>OTAK</b> · <span class="st ${stCls}">${esc(O.status)}</span>
+          ${O.skor != null ? `<br>skor pasar ${sgn(O.skor)} ${esc(O.nama || "")}` : ""}${O.btc ? ` · BTC ${fp(O.btc)}` : ""}
+          ${O.terakhir ? `<br><span class="sub">${esc(O.terakhir.judul)} · ${esc(O.terakhir.wib)}</span>` : ""}</div></div></section>`;
+    let fokus = "";
+    DKC.F = F; DKC.kurvaData = null;
+    if (F) {
+      const ck = F.checklist, kep = DKKEP[F.keputusan] || "";
+      fokus = `<section class="dk-card"><div class="dk-cap"><span>Fokus otak · 1D · mengawasi <b>${esc(F.base)}</b></span><span class="r"><span class="dk-dot"></span>${P.daftar.length}/${P.maks} posisi</span></div>
+        <div class="dk-fokus"><div class="dk-box">
+          <div class="dk-ftop"><div class="dk-coin"><span class="dk-av ${esc(F.arah)}">${inisial(F.base)}</span><div><b>${esc(F.base)}</b><small>${esc(F.alasan)}${F.stage_nama ? " · " + esc(F.stage_nama) : ""}</small></div></div>
+            <span class="dk-pill ${F.chg24 > 0 ? "good" : F.chg24 < 0 ? "crit" : ""}">${pct(F.chg24)} 24j</span></div>
+          <div class="dk-price">${fp(F.harga)}</div>
+          <div class="dk-term">&gt; otak: ${esc(F.terminal)}<i></i></div>
+          <div id="dk-cw-candle" class="dk-cw"></div>
+          <div class="dk-cks">${ck ? ck.butir.map(b => `<span class="dk-ck ${b.nilai > 0 ? "y" : b.nilai < 0 ? "n" : ""}">${b.nilai > 0 ? "✓" : b.nilai < 0 ? "✗" : "•"} ${esc(b.nama)}</span>`).join("") : ""}
+            <span class="dk-pill ${kep}" style="margin-left:auto">${esc(F.keputusan)}${ck ? " · cek " + ck.cocok + "/6" : ""}</span></div>
+        </div>
+        <div class="dk-list">${[F].concat(K.kandidat || []).map((c, i) => dkKand(c, i === 0)).join("")}</div></div></section>`;
+    }
+    const bebas = Math.max(0, P.maks - P.daftar.length);
+    const tutupTerakhir = feed.find(f => f.jenis === "tutup");
+    const posCard = `<section class="dk-card"><div class="dk-cap"><span>Posisi terbuka</span><span class="r">${P.daftar.length}/${P.maks}</span></div>
+      <div class="dk-list">${P.daftar.map(dkPos).join("")}
+        ${bebas ? `<div class="dk-slot"><div class="dots"><i></i><i></i><i></i></div>${bebas} slot kosong · memindai${tutupTerakhir ? `<br>terakhir: ${esc(tutupTerakhir.judul.replace("Tutup ", ""))} ${esc(tutupTerakhir.nilai)}` : ""}</div>` : ""}</div></section>`;
+    const mode = DKSALDO === "uji" && U ? "uji" : "live";
+    let isi, xm;
+    if (mode === "live") {
+      const chg = S.saldo - 100; xm = S.x;
+      DKC.kurvaData = S.kurva;
+      isi = `<div class="dk-amt ${cls(chg)}">${usd(chg, true)}<small>sejak ${esc(S.mulai_wib || "-")}</small></div><div id="dk-cw-curve" class="dk-cw"></div>
+        <ul class="dk-stat"><li><span style="--k:var(--good)">ambil untung</span><b>${S.menang}</b></li>
+          <li><span style="--k:var(--crit)">kena stop / rugi</span><b class="${S.kalah ? "neg" : ""}">${S.kalah}${S.rugi_usd ? " · " + usd(S.rugi_usd) : ""}</b></li>
+          <li><span style="--k:var(--warn)">menang beruntun</span><b>${S.beruntun}</b></li>
+          <li><span style="--k:var(--accent)">transaksi terbaik</span><b>${S.terbaik ? esc(S.terbaik.base) + " " + pct(S.terbaik.pnl) : "-"}</b></li></ul>`;
+    } else {
+      const akhir = U.kurva[U.kurva.length - 1][1]; xm = akhir / 100;
+      DKC.kurvaData = U.kurva;
+      isi = `<div class="dk-amt ${cls(akhir - 100)}">${usd(akhir - 100, true)}<small>${esc(U.dari)} s/d ${esc(U.sampai)}</small></div><div id="dk-cw-curve" class="dk-cw"></div>
+        <ul class="dk-stat"><li><span style="--k:var(--good)">menang</span><b>${num(U.menang, 1)}% dari ${U.transaksi} transaksi</b></li>
+          <li><span style="--k:var(--crit)">penurunan terdalam</span><b class="neg">${pct(U.maxdd)}</b></li>
+          <li><span style="--k:var(--warn)">rata-rata per tahun</span><b>${pct(U.cagr)}</b></li>
+          <li><span style="--k:var(--accent)">per tahun</span><b style="text-align:right">${Object.entries(U.per_tahun || {}).map(([t, v]) => t + " " + pct(v)).join(" · ")}</b></li></ul>`;
+    }
+    const saldoCard = `<section class="dk-card"><div class="dk-cap"><span>Saldo · ${mode === "live" ? "live" : "uji ulang"}</span>
+        <span class="r">${U ? `<span class="dk-seg"><button data-m="live" aria-pressed="${mode === "live"}">Live</button><button data-m="uji" aria-pressed="${mode === "uji"}">Uji 2023–kini</button></span>` : ""}<b>x${num(xm, 2)}</b></span></div>${isi}</section>`;
+    const nMasuk = feed.filter(f => f.jenis === "buka").length, nKeluar = feed.filter(f => f.jenis === "tutup").length;
+    const feedCard = `<section class="dk-card"><div class="dk-cap"><span>Live feed</span><span class="r">${nMasuk} masuk · ${nKeluar} keluar</span></div>
+      ${feed.length ? `<ul class="dk-feed">${feed.slice(0, 30).map(f => `<li><span class="fi">${esc(f.ikon)}</span><div style="min-width:0"><b>${esc(f.judul)}</b><small>${esc(f.detail)}${f.detail ? " · " : ""}${esc(f.wib)}</small></div><span class="nv ${esc(f.nada)}">${esc(f.nilai)}</span></li>`).join("")}</ul>`
+        : `<div class="dk-slot">Belum ada kejadian.</div>`}</section>`;
+    const note = `<p class="dk-note">Saldo simulasi: mulai $100 pada ${esc(S.mulai_wib || "-")}, mengikuti semua sinyal yang benar-benar dikirim radar (modal dibagi rata, maks ${P.maks} posisi bersamaan, sudah termasuk biaya &amp; pajak). "Uji 2023–kini" = aturan yang sama diuji ulang pada data lama. Bukan uang sungguhan, bukan jaminan, bukan ajakan beli/jual.</p>`;
+    return `<div class="desk">${head}${hub}${fokus}<div class="dk-row3">${posCard}${saldoCard}${feedCard}</div>${note}</div>`;
+  }
+  function dkBez(P, t){
+    const u = 1 - t;
+    return [0, 1].map(k => u * u * u * P[0][k] + 3 * u * u * t * P[1][k] + 3 * u * t * t * P[2][k] + t * t * t * P[3][k]);
+  }
+  function deskLayout(){
+    const hub = document.getElementById("dk-hub"); if (!hub) return;
+    const wc = document.getElementById("dk-cw-candle"), wv = document.getElementById("dk-cw-curve");
+    if (wc && DKC.F) wc.innerHTML = dkCandle(DKC.F, wc.clientWidth);
+    if (wv && DKC.kurvaData) wv.innerHTML = dkCurve(DKC.kurvaData, 100, wv.clientWidth);
+    const R = hub.getBoundingClientRect(), core = hub.querySelector(".dk-core").getBoundingClientRect();
+    const cx = core.left + core.width / 2 - R.left, cy = core.top + core.height / 2 - R.top, rad = core.width / 2 * .84;
+    let paths = "", chips = "";
+    const kiriEl = hub.querySelector(".dk-col.kiri").getBoundingClientRect();
+    const lega = hub.clientWidth >= 640 && core.left - kiriEl.right >= 24;
+    hub.querySelectorAll(".dk-agen").forEach(el => {
+      const b = el.getBoundingClientRect(), kiri = !!el.closest(".kiri");
+      const x1 = (kiri ? b.right : b.left) - R.left, y1 = b.top + b.height / 2 - R.top;
+      const ang = Math.atan2(y1 - cy, x1 - cx), x2 = cx + Math.cos(ang) * rad, y2 = cy + Math.sin(ang) * rad;
+      const mx = x1 + (x2 - x1) * .55, P = [[x1, y1], [mx, y1], [mx, y2], [x2, y2]];
+      const on = el.classList.contains("on"), c = el.dataset.cc || DKP[el.dataset.p] || "var(--accent)";
+      paths += `<path d="M${x1.toFixed(1)},${y1.toFixed(1)} C${mx.toFixed(1)},${y1.toFixed(1)} ${mx.toFixed(1)},${y2.toFixed(1)} ${x2.toFixed(1)},${y2.toFixed(1)}" class="${on ? "on" : ""}" style="--c:${c}"/>`;
+      if (on && el.dataset.chip && lega) {
+        const p = dkBez(P, .42);
+        chips += `<span class="dk-wchip" style="left:${p[0].toFixed(1)}px;top:${p[1].toFixed(1)}px;--c:${c}">${esc(el.dataset.chip)}</span>`;
+      }
+    });
+    hub.querySelector(".dk-wires").innerHTML = paths;
+    hub.querySelector(".dk-wchips").innerHTML = chips;
+    const tipAt = (svg, tip, html, vx, vy) => {
+      const r = svg.getBoundingClientRect(), pr = svg.parentElement.getBoundingClientRect();
+      tip.innerHTML = html; tip.style.display = "block";
+      tip.style.left = Math.min(Math.max(vx / svg.viewBox.baseVal.width * r.width, 60), r.width - 60) + "px";
+      tip.style.top = (r.top - pr.top + vy / svg.viewBox.baseVal.height * r.height) + "px";
+    };
+    const svgX = (svg, e) => { const r = svg.getBoundingClientRect(); return (e.clientX - r.left) / r.width * svg.viewBox.baseVal.width; };
+    const cs = document.getElementById("dk-candle"), ct = document.getElementById("dk-ctip");
+    if (cs && DKC.candle) {
+      const C = DKC.candle, cx_ = document.getElementById("dk-cx");
+      cs.onpointermove = e => {
+        const vx = svgX(cs, e); if (vx > C.W - C.padR) { cs.onpointerleave(); return; }
+        const i = Math.max(0, Math.min(C.cs.length - 1, Math.floor(vx / C.step))), c = C.cs[i], xx = i * C.step + C.step / 2;
+        cx_.setAttribute("x1", xx); cx_.setAttribute("x2", xx); cx_.setAttribute("visibility", "visible");
+        tipAt(cs, ct, `${esc(+c[0].slice(8) + " " + ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"][+c[0].slice(5, 7) - 1] + " " + c[0].slice(0, 4))} · ${pct((c[4] / c[1] - 1) * 100)}<br>buka ${fp(c[1])} · tinggi ${fp(c[2])}<br>rendah ${fp(c[3])} · tutup ${fp(c[4])}`, xx, 30);
+      };
+      cs.onpointerleave = () => { ct.style.display = "none"; cx_.setAttribute("visibility", "hidden"); };
+    }
+    const cv = document.getElementById("dk-curve"), vt = document.getElementById("dk-vtip");
+    if (cv && DKC.curve) {
+      const V = DKC.curve, lx = document.getElementById("dk-vx"), ld = document.getElementById("dk-vd");
+      cv.onpointermove = e => {
+        const vx = svgX(cv, e);
+        let i = 0, best = 1e18; V.ts.forEach((t, k) => { const dd = Math.abs(V.x(t) - vx); if (dd < best) { best = dd; i = k; } });
+        const xx = V.x(V.ts[i]), yy = V.y(V.vs[i]);
+        lx.setAttribute("x1", xx); lx.setAttribute("x2", xx); lx.setAttribute("visibility", "visible");
+        ld.setAttribute("cx", xx); ld.setAttribute("cy", yy); ld.setAttribute("visibility", "visible");
+        tipAt(cv, vt, `${V.fmt(V.ts[i])}<br><b>${usd(V.vs[i])}</b> (${pct((V.vs[i] / 100 - 1) * 100)})`, xx, yy - 8);
+      };
+      cv.onpointerleave = () => { vt.style.display = "none"; lx.setAttribute("visibility", "hidden"); ld.setAttribute("visibility", "hidden"); };
+    }
+    document.querySelectorAll(".dk-seg button").forEach(b => b.onclick = () => { DKSALDO = b.dataset.m; render(); });
+    document.querySelectorAll(".dk-kand[data-s]").forEach(el => el.onclick = () => openCoin(el.dataset.s));
+  }
+  let dkRT = null;
+  window.addEventListener("resize", () => { clearTimeout(dkRT); dkRT = setTimeout(() => { if (tab === "desk") deskLayout(); }, 120); });
+
   function render(){
     renderStats(); renderTabs();
     const list = filtered();
     let html = "";
-    if (tab === "modelpasar") {
+    if (tab === "desk") {
+      html = deskView();
+    } else if (tab === "modelpasar") {
       html = modelPasarView();
     } else if (tab === "backtest") {
       html = backtest();
@@ -728,6 +1146,7 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
         : `<div class="empty">Belum ada koin di kategori ini saat ini.${tab !== "pantau" ? " Coba lihat tab 🟡 Pantau atau Semua koin." : ""}</div>`;
     }
     $("#view").innerHTML = html;
+    if (tab === "desk") requestAnimationFrame(deskLayout);
     $("#view").querySelectorAll("th").forEach(th => th.onclick = () => {
       const k = th.dataset.k; if (sortKey === k) sortDir *= -1; else { sortKey = k; sortDir = ["rank","base","kelas"].includes(k) ? 1 : -1; } render();
     });
@@ -749,6 +1168,7 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
   fetch("data.json?t=" + Date.now()).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
     DATA = d;
     try { const t = localStorage.getItem("radar-tab"); if (t) tab = t; } catch(e) {}
+    if (location.hash === "#desk") tab = "desk";
     $("#meta").textContent = `Diperbarui ${d.updated_wib} · Ranking: ${d.sumber_ranking} · Data harga: ${d.sumber_harga}${d.demo ? " · MODE DEMO" : ""}`;
     if (d.pasar) {
       const ik = {"naik":"📈 NAIK","turun":"📉 TURUN","netral":"➖ SIDEWAYS"}[d.pasar.rezim] || d.pasar.rezim;
@@ -780,6 +1200,12 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
       (na.length ? `Tidak ada di bursa sumber (${na.length}): ${na.slice(0, 40).join(", ")}${na.length > 40 ? "…" : ""}. ` : "") +
       `Ambang: skor ≥ ${d.ambang.skor_min}, selisih ≥ ${d.ambang.selisih_min}. Diperbarui otomatis tiap jam.`;
     render();
+    // muat ulang data diam-diam tiap 5 menit (radar memperbarui data tiap jam)
+    setInterval(() => {
+      fetch("data.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(x => {
+        if (x && x.updated !== DATA.updated) { DATA = x; $("#meta").textContent = `Diperbarui ${x.updated_wib} · Ranking: ${x.sumber_ranking} · Data harga: ${x.sumber_harga}`; render(); }
+      }).catch(() => {});
+    }, 5 * 60 * 1000);
   }).catch(e => { $("#meta").textContent = "Gagal memuat data (" + e.message + "). Coba muat ulang halaman."; });
 })();
 </script>
