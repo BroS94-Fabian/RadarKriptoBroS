@@ -159,6 +159,15 @@ def _eps_tahunan(t, catat: list | None = None) -> list[tuple[str, float]]:
             s = (a / b).replace([np.inf, -np.inf], np.nan).dropna()
             if len(s):
                 return sorted([(str(pd.Timestamp(k).date()), float(v)) for k, v in s.items()])
+        # cadangan terakhir: pertumbuhan LABA BERSIH untuk pemegang saham biasa (tanpa efek buyback → lebih konservatif)
+        laba = next((idx[k] for k in ("netincomecommonstockholders", "dilutedniavailtocomstockholders", "netincome")
+                     if k in idx), None)
+        if laba is not None:
+            s = pd.to_numeric(inc.loc[laba], errors="coerce").dropna()
+            if len(s):
+                if catat is not None:
+                    catat.append("laba bersih")
+                return sorted([(str(pd.Timestamp(k).date()), float(v) / 1e6) for k, v in s.items()])
         if catat is not None:
             catat.append(f"{cara}: baris EPS tidak ada ({sorted(idx)})")
     return []
@@ -179,7 +188,8 @@ def fundamental(tickers: list[str], pekerja: int = 6) -> pd.DataFrame:
                             eps=info.get("trailingEps"), eps_maju=info.get("forwardEps"), pe=info.get("trailingPE"),
                             mcap=info.get("marketCap"), nama_yahoo=info.get("shortName"),
                             mata_uang=info.get("financialCurrency") or info.get("currency"),
-                            eps_tahunan=eps_th, catatan_eps="; ".join(catat)[:300])
+                            eps_tahunan=eps_th, dasar_g="laba bersih (juta)" if "laba bersih" in catat else "EPS",
+                            catatan_eps="; ".join(c for c in catat if c != "laba bersih")[:300])
             except Exception as ex:
                 err = str(ex)
                 time.sleep(4 * (coba + 1))

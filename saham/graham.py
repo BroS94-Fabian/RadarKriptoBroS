@@ -65,6 +65,8 @@ def hitung(daftar, fund, Y: float, harga_akhir: dict | None = None) -> list[dict
         if eps is not None and not np.isfinite(eps):
             eps = None
         g_raw, sumber_g = pertumbuhan(f.get("eps_tahunan") or [])
+        if f.get("dasar_g", "EPS") != "EPS":
+            sumber_g = sumber_g.replace("CAGR EPS", "CAGR laba bersih")
         g = G_BAWAAN if g_raw is None else float(np.clip(g_raw, G_MIN, G_MAKS))
         if g_raw is None:
             sumber_g = f"{sumber_g} → bawaan {G_BAWAAN:g}%"
@@ -77,7 +79,8 @@ def hitung(daftar, fund, Y: float, harga_akhir: dict | None = None) -> list[dict
                         nilai=_r(V), potensi=_r(pot, 3), status=status(pot, eps),
                         nilai_g10=_r(V10), potensi_g10=_r(pot10, 3), status_g10=status(pot10, eps),
                         pe=_r(hrg / eps if eps and eps > 0 and hrg else None, 3), pe_wajar=round((8.5 + 2 * g) * 4.4 / Y, 1),
-                        mcap=f.get("mcap"), eps_tahunan=f.get("eps_tahunan") or [], galat=f.get("galat")))
+                        mcap=f.get("mcap"), riwayat=f.get("eps_tahunan") or [], dasar_g=f.get("dasar_g") or "EPS",
+                        galat=f.get("galat")))
     out.sort(key=lambda r: (r["potensi"] is None, -(r["potensi"] or 0)))
     return out
 
