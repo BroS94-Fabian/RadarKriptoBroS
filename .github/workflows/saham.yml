@@ -1,13 +1,15 @@
 name: Saham AS
 
 on:
+  schedule:
+    - cron: "41 21 * * 1-5"   # 04.41 WIB Selasa–Sabtu, setelah bursa AS tutup: Graham + radar harian
   workflow_dispatch:
     inputs:
       mode:
         description: "Mode jalan"
         type: choice
-        options: [graham, tes, uji-data, uji-jalan]
-        default: graham
+        options: [harian, graham, radar, tes, uji-data, uji-jalan]
+        default: harian
 
 permissions:
   contents: write
@@ -42,7 +44,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          MODE: ${{ github.event.inputs.mode || 'graham' }}
+          MODE: ${{ github.event.inputs.mode || 'harian' }}
         run: |
           set -o pipefail
           case "$MODE" in

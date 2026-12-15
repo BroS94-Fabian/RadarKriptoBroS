@@ -73,6 +73,21 @@ dialog::backdrop{background:rgba(0,0,0,.45)}
 .kv dt{color:var(--ink-2)} .kv dd{margin:0;font-weight:600}
 .calc{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;background:var(--surface-2);border-radius:8px;padding:8px 10px;margin:8px 0;overflow-x:auto}
 .empty{padding:24px;text-align:center;color:var(--ink-2)}
+.sec{margin:18px 0 8px;font-size:18px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0}
+.tile{background:var(--surface);box-shadow:var(--shadow);border-radius:10px;padding:10px 14px;border-top:4px solid var(--line-2)}
+.tile b{display:block;font-size:24px;line-height:1.15} .tile span{font-size:13px;color:var(--ink-2)}
+.t1{border-top-color:var(--accent)} .t2{border-top-color:var(--good)} .t3{border-top-color:var(--warn)} .t4{border-top-color:var(--crit)}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.chip{border:1px solid var(--line-2);border-radius:999px;padding:1px 8px;font-size:12px;background:var(--surface)}
+.verdict{font-weight:700;border-radius:8px;padding:6px 10px;display:inline-block;margin:4px 0}
+.v-no{background:var(--crit-bg);color:var(--crit)} .v-ok{background:var(--good-bg);color:var(--good)}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--ink-2);margin:6px 0}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:5px}
+.chartbox{position:relative}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--page);font:11px/1.4 ui-monospace,Menlo,monospace;padding:5px 8px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-115%);display:none}
+svg text{font:10px ui-monospace,Menlo,Consolas,monospace;fill:var(--muted)}
+.mini{font-size:12px}
 footer{margin-top:24px;font-size:12px;color:var(--muted)}
 </style>
 </head>
@@ -82,6 +97,9 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
     <div><h1>📈 Saham AS · S&amp;P 500</h1><div class="sub" id="meta">Memuat data…</div></div>
     <div style="display:flex;gap:8px"><a class="btn" href="../">← Radar kripto</a><a class="btn" href="../#desk">🤖 Agent Desk</a><button class="btn" id="theme" type="button">Tema</button></div>
   </div>
+  <div id="radar"></div>
+  <div id="uji"></div>
+  <h2 class="sec">💎 Nilai wajar (rumus Graham)</h2>
   <div class="card" style="margin-top:12px">
     <b>Rumus Graham</b> (Benjamin Graham, guru Warren Buffett):<br>
     <span class="formula">V = EPS × (8,5 + 2g) × 4,4 / Y</span>
@@ -178,6 +196,71 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
         <li>Yang paling sering terlihat murah: bank &amp; asuransi (P/E rendah) dan saham dengan laba sekali — perlu dicek manual.</li>
         <li>Semakin tinggi yield obligasi (Y), semakin rendah nilai wajar semua saham.</li></ul></div>`;
   }
+
+  // ===== Radar harian & uji sinyal =====
+  function radarView(R){
+    const p = R.pasar || {}, j = R.jumlah || {};
+    const rz = {naik: "📈 tren naik", turun: "📉 tren turun", netral: "➖ sideways"}[p.rezim] || p.rezim || "-";
+    const kand = R.kandidat || [];
+    $("#radar").innerHTML = `<h2 class="sec">📡 Radar hari ini <small class="sub">(data ${esc(R.tanggal_data || "-")} · pantauan)</small></h2>
+      <div class="card"><b>Pasar (SPY)</b> ${usd(p.harga)} <span class="${(p.chg1 || 0) >= 0 ? "pos" : "neg"}">${pct(p.chg1)}</span> hari ini · ${pct(p.chg20)} 20 hari<br>
+        <span class="sub">${rz} (${esc(p.teks || "")}) · siklus ${esc(p.stage_nama || "-")}: ${esc(p.fase || "")}</span></div>
+      <div class="tiles">${[[1, "🟦 Stage 1 · Dasar"], [2, "🟩 Stage 2 · Naik"], [3, "🟨 Stage 3 · Puncak"], [4, "🟥 Stage 4 · Turun"]].map(([k, l]) =>
+        `<div class="tile t${k}"><b>${j[k] ?? 0}</b><span>${l}</span>${k === 2 && R.baru.stage2.length ? `<div class="chips">${R.baru.stage2.slice(0, 12).map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div><span class="mini">baru masuk (≤3 hari)</span>` : ""}${k === 4 && R.baru.stage4.length ? `<div class="chips">${R.baru.stage4.slice(0, 12).map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div><span class="mini">baru masuk (≤3 hari)</span>` : ""}</div>`).join("")}</div>
+      <div class="card"><b>Kandidat hari ini (${kand.length})</b> <span class="sub">— event beli siklus 4 stage. ${R.model && R.model.pakai ? "Sinyal dikirim ke Telegram." : "<b>Tidak dikirim ke Telegram</b>: uji sinyal saham tidak lolos (lihat di bawah)."}</span>
+        ${kand.length ? `<div class="tbl-wrap" style="box-shadow:none;margin-top:8px"><table><thead><tr><th>Saham</th><th>Event</th><th>Harga</th><th>Hari ini</th><th>Graham</th><th>Rencana uji (TP1 / TP2 / SL)</th></tr></thead><tbody>
+          ${kand.map(k => `<tr data-t="${esc(k.ticker)}"><td><b>${esc(k.ticker)}</b> <small>${esc(k.nama || "")}</small></td><td>${esc(k.event_nama)}<br><small>${esc(k.fase || "")}</small></td>
+            <td>${usd(k.harga)}</td><td class="${(k.chg1 || 0) >= 0 ? "pos" : "neg"}">${pct(k.chg1)}</td><td>${k.graham ? `<span class="st st-${k.graham}">${ST[k.graham]}</span> ${pct(k.potensi)}` : "-"}</td>
+            <td><small>${usd(k.tp1)} / ${usd(k.tp2)} / ${usd(k.sl)}</small></td></tr>`).join("")}</tbody></table></div>`
+          : `<div class="empty">Tidak ada event beli hari ini.</div>`}</div>`;
+    $("#radar").querySelectorAll("tbody tr[data-t]").forEach(tr => tr.onclick = () => G && detail(tr.dataset.t));
+  }
+  function ujiView(U){
+    if (!U) { $("#uji").innerHTML = ""; return; }
+    const P = U.portofolio, S = U.spy;
+    const nm = {sharpe: "Sharpe ≥ SPY", rata: "rata-rata per transaksi > 0 (t ≥ 2)", maxdd: "penurunan tidak lebih dalam dari SPY"};
+    $("#uji").innerHTML = `<h2 class="sec">🧪 Uji sinyal saham (${esc(U.dari)} s/d ${esc(U.sampai)})</h2>
+      <div class="card"><span class="verdict ${U.lolos ? "v-ok" : "v-no"}">${U.lolos ? "LOLOS → sinyal dikirim ke Telegram" : "TIDAK LOLOS → hanya pantauan"}</span>
+        <div class="sub">${Object.entries(U.syarat).map(([k, v]) => `${v ? "✅" : "❌"} ${nm[k] || k}`).join(" · ")}</div>
+        <div class="legend"><span><i style="background:var(--accent)"></i>Sinyal saham (walk-forward, maks 10 posisi)</span><span><i style="background:var(--ink-2)"></i>SPY beli &amp; tahan</span></div>
+        <div class="chartbox" id="ujichart"></div>
+        <div class="tbl-wrap" style="box-shadow:none;margin-top:8px"><table><thead><tr><th></th><th>Sinyal saham</th><th>SPY beli &amp; tahan</th></tr></thead><tbody>
+          <tr><td>Total</td><td>${pct(P.total)}</td><td>${pct(S.total)}</td></tr><tr><td>Per tahun</td><td>${pct(P.cagr)}</td><td>${pct(S.cagr)}</td></tr>
+          <tr><td>Penurunan terdalam</td><td>${pct(P.maxdd)}</td><td>${pct(S.maxdd)}</td></tr><tr><td>Sharpe</td><td>${num(P.sharpe, 2)}</td><td>${num(S.sharpe, 2)}</td></tr>
+          <tr><td>Transaksi · menang · rata-rata</td><td>${U.transaksi} · ${num(U.menang, 1)}% · ${pct(U.rata)}</td><td>—</td></tr></tbody></table></div>
+        <div class="sub" style="margin-top:6px">Per tahun: ${Object.entries(P.per_tahun).map(([y, v]) => `${y} ${pct(v)} vs ${pct(S.per_tahun[y])}`).join(" · ")}</div>
+        <div class="sub">Artinya: rata-rata per transaksi positif, tetapi modal sering menganggur/terpotong stop loss sehingga kalah jauh dari sekadar memegang indeks. Data memakai anggota S&amp;P 500 saat ini (hasil cenderung terlalu bagus). Rincian: <code>saham_data/backtest/LAPORAN.md</code>.</div></div>`;
+    gambarUji(U);
+  }
+  function gambarUji(U){
+    const box = $("#ujichart"); if (!box || !U.kurva || U.kurva.length < 2) return;
+    const W = Math.max(280, box.clientWidth), H = 220, pb = 18, pt = 8, pr = 52;
+    const ts = U.kurva.map(r => Date.parse(r[0])), A = U.kurva.map(r => r[1]), B = U.kurva.map(r => r[2]);
+    const all = A.concat(B).filter(v => v != null), lo = Math.min(...all) * .95, hi = Math.max(...all) * 1.03;
+    const x = t => (t - ts[0]) / (ts[ts.length - 1] - ts[0]) * (W - pr), y = v => pt + (hi - v) / (hi - lo) * (H - pt - pb);
+    const path = arr => arr.map((v, i) => v == null ? "" : `${i ? "L" : "M"}${x(ts[i]).toFixed(1)},${y(v).toFixed(1)}`).join(" ");
+    const lab = v => `<text x="${W - pr + 4}" y="${(y(v) + 3).toFixed(1)}">${pct((v - 1) * 100)}</text>`;
+    box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" height="${H}" role="img" aria-label="Kurva modal sinyal saham vs SPY">
+      <line x1="0" x2="${W - pr}" y1="${y(1)}" y2="${y(1)}" stroke="var(--line-2)" stroke-dasharray="3 4"/>
+      <path d="${path(B)}" fill="none" stroke="var(--ink-2)" stroke-width="2"/><path d="${path(A)}" fill="none" stroke="var(--accent)" stroke-width="2"/>
+      ${lab(A[A.length - 1])}${lab(B[B.length - 1])}
+      <text x="0" y="${H - 3}">${esc(U.kurva[0][0].slice(0, 4))}</text><text x="${W - pr}" y="${H - 3}" text-anchor="end">${esc(U.kurva[U.kurva.length - 1][0].slice(0, 7))}</text>
+      <line id="ux" y1="${pt}" y2="${H - pb}" stroke="var(--ink-2)" stroke-dasharray="3 3" visibility="hidden"/></svg><div class="tip" id="utip"></div>`;
+    const svg = box.querySelector("svg"), tip = $("#utip"), ux = $("#ux");
+    svg.onpointermove = e => {
+      const r = svg.getBoundingClientRect(), vx = (e.clientX - r.left) / r.width * W;
+      let i = 0, b = 1e18; ts.forEach((t, k) => { const d = Math.abs(x(t) - vx); if (d < b) { b = d; i = k; } });
+      ux.setAttribute("x1", x(ts[i])); ux.setAttribute("x2", x(ts[i])); ux.setAttribute("visibility", "visible");
+      tip.style.display = "block"; tip.style.left = Math.min(Math.max(x(ts[i]) / W * r.width, 70), r.width - 70) + "px"; tip.style.top = "40px";
+      tip.innerHTML = `${esc(U.kurva[i][0])}<br>sinyal ${pct((A[i] - 1) * 100)} · SPY ${pct((B[i] - 1) * 100)}`;
+    };
+    svg.onpointerleave = () => { tip.style.display = "none"; ux.setAttribute("visibility", "hidden"); };
+  }
+  fetch("radar.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).then(R => {
+    if (!R) return;
+    radarView(R); ujiView(R.uji);
+    let t = null; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(() => gambarUji(R.uji), 150); });
+  }).catch(() => {});
   fetch("graham.json?t=" + Date.now()).then(r => r.json()).then(d => {
     G = d;
     const Y = d.yield_aaa;

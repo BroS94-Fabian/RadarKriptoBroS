@@ -3,6 +3,7 @@
 Jalankan bagian saham AS.
   python -m saham.jalan --mode graham   → hitung rumus Graham untuk semua saham S&P 500 → saham_data/graham.json
   python -m saham.jalan --mode tes      → sama, tetapi hanya 8 saham (cek sumber data)
+  python -m saham.jalan --mode harian   → Graham + radar harian (stage, kandidat) → saham_data/radar.json
 """
 from __future__ import annotations
 
@@ -96,11 +97,36 @@ def laporan_graham(H: dict) -> None:
         f.write("\n".join(L) + "\n")
 
 
+def mode_radar() -> dict:
+    from saham import radar as RD
+    now = datetime.now(timezone.utc)
+    daftar = SD.daftar_sp500()
+    mulai = (now - timedelta(days=560)).date().isoformat()
+    H = SD.harga(daftar["ticker"].tolist() + ["SPY"], mulai=mulai)
+    print(f"Harga: {len(H)} saham sejak {mulai}")
+    hasil = RD.jalankan(daftar, H, now)
+    hasil["dibuat_wib"] = wib(now)
+    tulis_json("radar.json", hasil)
+    p = hasil["pasar"] or {}
+    print(f"SPY {p.get('harga')} · {p.get('rezim')} · {p.get('stage_nama')} · peta {hasil['jumlah']} · kandidat {len(hasil['kandidat'])}")
+    for k in hasil["kandidat"][:20]:
+        print(f"  {k['ticker']:6} {k['event']:13} ${k['harga']} graham {k['graham']} {k['potensi']}")
+    return hasil
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", default="graham", choices=["graham", "tes"])
+    ap.add_argument("--mode", default="graham", choices=["graham", "tes", "harian", "radar"])
     a = ap.parse_args()
-    mode_graham(tes=a.mode == "tes")
+    if a.mode in ("graham", "tes", "harian"):
+        try:
+            mode_graham(tes=a.mode == "tes")
+        except Exception as ex:
+            if a.mode != "harian":
+                raise
+            print(f"  ! Graham gagal ({ex}) — radar tetap jalan dengan data Graham sebelumnya")
+    if a.mode in ("harian", "radar"):
+        mode_radar()
     return 0
 
 

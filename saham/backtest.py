@@ -242,7 +242,7 @@ def tahap_uji() -> int:
     port, kurva = uji_port(U, awal, akhir_data)
     tU = t_kluster(U) if len(U) else None
     s = spy[spy.index >= awal]
-    spy_k = (s / s.iloc[0]).reindex(pd.date_range(awal, akhir_data, freq="D")).ffill()
+    spy_k = (s / s.iloc[0]).reindex(pd.date_range(awal, akhir_data, freq="D")).ffill().bfill()
     spy_m = metrik(spy_k)
     syarat = dict(sharpe=bool(port["sharpe"] >= spy_m["sharpe"]),
                   rata=bool(len(U) > 0 and U["net"].mean() > 0 and (tU or 0) >= 2),

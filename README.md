@@ -98,6 +98,18 @@ Hasil: `model_pasar/LAPORAN.md`, `model_pasar/model.json` dan tab 🌡️ Model 
 Radar membaca `model.json`; dengan `model_pasar: auto` (bawaan) batas skor hanya dipakai bila model baru menang di uji itu.
 Jalankan ulang: **Actions → Model Kondisi Pasar → Run workflow** (otomatis tiap tanggal 1).
 
+## 📈 Saham AS (S&P 500) — halaman `/saham/`
+Workflow **Saham AS** jalan otomatis 04.41 WIB (Selasa–Sabtu, setelah bursa AS tutup), hasil di `saham_data/`
+dan tampil di dashboard lewat tombol "📈 Saham AS" pada putaran radar kripto berikutnya.
+- **Rumus Graham** (`saham/graham.py`): `V = EPS × (8,5 + 2g) × 4,4 / Y` untuk 503 saham. EPS 12 bulan (Yahoo),
+  g = pertumbuhan laba 3–4 tahun dibatasi 0–15% (bawaan 5%), Y = yield Aaa (FRED; bila tidak bisa diakses:
+  obligasi AS 10 tahun + 1,2%). Pembanding g tetap 10% seperti video. Murah ≥ +25%, mahal ≤ −25%.
+- **Radar harian** (`saham/radar.py`): tren SPY, peta siklus 4 stage S&P 500, kandidat event beli hari ini + status Graham.
+- **Uji sinyal** (`saham/backtest.py`, aturan ditetapkan di muka): walk-forward 2019–Des 2026, maks 10 posisi.
+  Hasil 15 Des 2026: **tidak lolos** — +30,5% (Sharpe 0,32, maks turun −30,2%) vs beli & tahan SPY +212,4%
+  (Sharpe 0,91, −33,7%), padahal rata-rata per transaksi +0,86% (t 2,7). Karena itu kandidat saham **tidak dikirim
+  ke Telegram**, hanya pantauan di halaman. Rincian: `saham_data/backtest/LAPORAN.md`.
+
 ## 🤖 Agent Desk (tab pertama di dashboard)
 Tampilan "meja agen" dari radar yang sama (`desk.py` + tab 🤖 di `dashboard.html`, link langsung: `…/#desk`):
 - **10 agen → 1 otak**: Pemindai, Volume, Pelacak whale, Siklus 4 stage, Waktu masuk (analisa) · Perisai meme,
