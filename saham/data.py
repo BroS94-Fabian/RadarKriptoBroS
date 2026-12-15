@@ -1,0 +1,151 @@
+# -*- coding: utf-8 -*-
+"""
+DATA SAHAM AS (gratis, tanpa API key)
+  - daftar S&P 500  : Wikipedia (cadangan: dataset GitHub datasets/s-and-p-500-companies)
+  - harga harian    : Yahoo Finance lewat yfinance (cadangan per saham: Stooq)
+  - EPS & riwayat   : Yahoo Finance (laba per saham 12 bulan terakhir + EPS tahunan untuk pertumbuhan)
+  - yield obligasi  : Moody's Seasoned Aaa Corporate Bond Yield (FRED, seri DAAA)
+"""
+from __future__ import annotations
+
+import io
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+
+import numpy as np
+import pandas as pd
+import requests
+
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
+WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+CADANGAN = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
+FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DAAA"
+
+
+def yahoo(sym: str) -> str:
+    return sym.replace(".", "-").strip().upper()
+
+
+def daftar_sp500() -> pd.DataFrame:
+    """Kolom: ticker (format Yahoo), nama, sektor, industri, sumber."""
+    try:
+        r = requests.get(WIKI, headers=UA, timeout=30)
+        r.raise_for_status()
+        t = pd.read_html(io.StringIO(r.text), attrs={"id": "constituents"})[0]
+        df = pd.DataFrame(dict(ticker=t["Symbol"].map(yahoo), nama=t["Security"], sektor=t["GICS Sector"],
+                               industri=t["GICS Sub-Industry"]))
+        df["sumber"] = "Wikipedia"
+    except Exception as ex:
+        print(f"  ! daftar S&P 500 dari Wikipedia gagal ({ex}) → pakai cadangan")
+        r = requests.get(CADANGAN, headers=UA, timeout=30)
+        r.raise_for_status()
+        t = pd.read_csv(io.StringIO(r.text))
+        df = pd.DataFrame(dict(ticker=t["Symbol"].map(yahoo), nama=t.get("Security", t.get("Name")),
+                               sektor=t.get("GICS Sector", t.get("Sector")), industri=t.get("GICS Sub-Industry", "")))
+        df["sumber"] = "datasets/s-and-p-500-companies"
+    df = df.dropna(subset=["ticker"]).drop_duplicates("ticker").reset_index(drop=True)
+    if len(df) < 450:
+        raise RuntimeError(f"daftar S&P 500 hanya {len(df)} saham")
+    return df
+
+
+def yield_aaa() -> dict:
+    r = requests.get(FRED, headers=UA, timeout=30)
+    r.raise_for_status()
+    t = pd.read_csv(io.StringIO(r.text))
+    t.columns = ["tanggal", "nilai"]
+    t["nilai"] = pd.to_numeric(t["nilai"], errors="coerce")
+    t = t.dropna()
+    return dict(nilai=float(t["nilai"].iloc[-1]), tanggal=str(t["tanggal"].iloc[-1]),
+                sumber="Moody's Seasoned Aaa Corporate Bond Yield (FRED: DAAA)")
+
+
+def harga(tickers: list[str], mulai: str = "2015-01-01", potong: int = 100) -> dict[str, pd.DataFrame]:
+    """Candle harian (disesuaikan split & dividen). Hasil: {ticker: DataFrame time, open, high, low, close, volume}."""
+    import yfinance as yf
+    out: dict[str, pd.DataFrame] = {}
+    for i in range(0, len(tickers), potong):
+        grp = tickers[i:i + potong]
+        for coba in range(3):
+            try:
+                d = yf.download(grp, start=mulai, auto_adjust=True, group_by="ticker", threads=True,
+                                progress=False, timeout=30)
+                break
+            except Exception as ex:
+                print(f"  ! unduh harga {grp[0]}… gagal ({ex}), coba lagi")
+                time.sleep(10 * (coba + 1))
+        else:
+            continue
+        for tk in grp:
+            try:
+                x = d[tk] if isinstance(d.columns, pd.MultiIndex) else d
+                x = x.dropna(subset=["Close"])
+                if len(x) < 30:
+                    continue
+                out[tk] = pd.DataFrame(dict(time=x.index.tz_localize(None) if x.index.tz is not None else x.index,
+                                            open=x["Open"].to_numpy(float), high=x["High"].to_numpy(float),
+                                            low=x["Low"].to_numpy(float), close=x["Close"].to_numpy(float),
+                                            volume=x["Volume"].to_numpy(float))).reset_index(drop=True)
+            except Exception:
+                pass
+        time.sleep(1)
+    kurang = [t for t in tickers if t not in out]
+    for tk in kurang:   # cadangan Stooq
+        try:
+            r = requests.get(f"https://stooq.com/q/d/l/?s={tk.lower().replace('-', '.')}.us&i=d", headers=UA, timeout=20)
+            t = pd.read_csv(io.StringIO(r.text))
+            t = t[pd.to_datetime(t["Date"]) >= pd.Timestamp(mulai)]
+            if len(t) >= 30:
+                out[tk] = pd.DataFrame(dict(time=pd.to_datetime(t["Date"]), open=t["Open"], high=t["High"], low=t["Low"],
+                                            close=t["Close"], volume=t["Volume"])).reset_index(drop=True)
+        except Exception:
+            pass
+    return out
+
+
+def _eps_tahunan(t) -> list[tuple[str, float]]:
+    try:
+        inc = t.get_income_stmt(freq="yearly")
+    except Exception:
+        return []
+    if inc is None or inc.empty:
+        return []
+    for key in ("DilutedEPS", "BasicEPS"):
+        if key in inc.index:
+            s = inc.loc[key].dropna()
+            return sorted([(str(pd.Timestamp(k).date()), float(v)) for k, v in s.items()])
+    return []
+
+
+def fundamental(tickers: list[str], pekerja: int = 6) -> pd.DataFrame:
+    """EPS 12 bulan terakhir, harga, valuasi pasar & EPS tahunan (untuk pertumbuhan)."""
+    import yfinance as yf
+
+    def satu(tk):
+        for coba in range(3):
+            try:
+                t = yf.Ticker(tk)
+                info = t.get_info() or {}
+                eps_th = _eps_tahunan(t)
+                return dict(ticker=tk, harga=info.get("currentPrice") or info.get("regularMarketPrice"),
+                            eps=info.get("trailingEps"), eps_maju=info.get("forwardEps"), pe=info.get("trailingPE"),
+                            mcap=info.get("marketCap"), nama_yahoo=info.get("shortName"),
+                            mata_uang=info.get("financialCurrency") or info.get("currency"),
+                            eps_tahunan=eps_th)
+            except Exception as ex:
+                err = str(ex)
+                time.sleep(4 * (coba + 1))
+        return dict(ticker=tk, galat=err[:200])
+    rows = []
+    with ThreadPoolExecutor(max_workers=pekerja) as ex:
+        futs = [ex.submit(satu, tk) for tk in tickers]
+        for i, f in enumerate(as_completed(futs), 1):
+            rows.append(f.result())
+            if i % 100 == 0:
+                print(f"  fundamental {i}/{len(tickers)}")
+    return pd.DataFrame(rows)
+
+
+def sekarang() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")

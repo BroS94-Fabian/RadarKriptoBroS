@@ -1,0 +1,50 @@
+name: Saham AS
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Mode jalan"
+        type: choice
+        options: [graham, tes]
+        default: graham
+
+permissions:
+  contents: write
+
+concurrency:
+  group: saham-as
+  cancel-in-progress: false
+
+jobs:
+  jalan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Pasang library
+        run: pip install -r requirements.txt -r saham/requirements.txt
+
+      - name: Jalankan
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MODE: ${{ github.event.inputs.mode || 'graham' }}
+        run: python -m saham.jalan --mode "$MODE"
+
+      - name: Simpan hasil
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain saham_data)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add saham_data
+            git commit -m "saham AS: perbarui hasil"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
