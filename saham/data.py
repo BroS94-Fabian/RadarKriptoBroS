@@ -149,8 +149,18 @@ def _eps_tahunan(t, catat: list | None = None) -> list[tuple[str, float]]:
                 s = pd.to_numeric(inc.loc[idx[key]], errors="coerce").dropna()
                 if len(s):
                     return sorted([(str(pd.Timestamp(k).date()), float(v)) for k, v in s.items()])
+        # cadangan: laba bersih untuk pemegang saham biasa ÷ rata-rata saham (diluted/basic)
+        laba = next((idx[k] for k in ("netincomecommonstockholders", "netincome",
+                                      "netincomefromcontinuingoperationnetminorityinterest") if k in idx), None)
+        saham = next((idx[k] for k in ("dilutedaverageshares", "basicaverageshares") if k in idx), None)
+        if laba is not None and saham is not None:
+            a = pd.to_numeric(inc.loc[laba], errors="coerce")
+            b = pd.to_numeric(inc.loc[saham], errors="coerce")
+            s = (a / b).replace([np.inf, -np.inf], np.nan).dropna()
+            if len(s):
+                return sorted([(str(pd.Timestamp(k).date()), float(v)) for k, v in s.items()])
         if catat is not None:
-            catat.append(f"{cara}: baris EPS tidak ada ({list(inc.index)[:6]}…)")
+            catat.append(f"{cara}: baris EPS tidak ada ({sorted(idx)})")
     return []
 
 
