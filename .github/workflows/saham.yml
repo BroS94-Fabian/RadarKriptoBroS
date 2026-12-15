@@ -36,7 +36,19 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MODE: ${{ github.event.inputs.mode || 'graham' }}
-        run: python -m saham.jalan --mode "$MODE"
+        run: |
+          set -o pipefail
+          python -u -m saham.jalan --mode "$MODE" 2>&1 | tee /tmp/log.txt
+
+      - name: Simpan log ke cabang log-saham
+        if: always()
+        continue-on-error: true
+        run: |
+          [ -f /tmp/log.txt ] || exit 0
+          b=$(git hash-object -w /tmp/log.txt)
+          t=$(printf '100644 blob %s\tlog.txt\n' "$b" | git mktree)
+          c=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$t" -m "log saham terakhir")
+          git push -f origin "$c:refs/heads/log-saham"
 
       - name: Simpan hasil
         if: always()
