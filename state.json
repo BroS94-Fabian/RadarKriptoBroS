@@ -20,6 +20,10 @@
     [
      "2026-12-15T12:09:24+00:00",
      97.53
+    ],
+    [
+     "2026-12-15T17:54:41+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -74,10 +78,30 @@
     "nada": "muted",
     "nilai": "bukan sinyal",
     "ts": "2026-12-15T12:09:24+00:00"
+   },
+   {
+    "detail": "Beli · pasar BTC sedang tren turun",
+    "ikon": "⏸",
+    "jenis": "tahan",
+    "judul": "Ditahan BAT",
+    "nada": "crit",
+    "nilai": "dilewati",
+    "ts": "2026-12-15T17:54:41+00:00"
+   },
+   {
+    "detail": "Beli · awal Stage 2 · pasar BTC tidak sedang tren naik",
+    "ikon": "⏸",
+    "jenis": "tahan",
+    "judul": "Ditahan WIN",
+    "nada": "crit",
+    "nilai": "dilewati",
+    "ts": "2026-12-15T17:54:41+00:00"
    }
   ],
   "tahan": {
-   "WINUSDT|stage2|2026-12-15": "2026-12-15"
+   "BATUSDT|radar|2026-12-16": "2026-12-16",
+   "WINUSDT|stage2|2026-12-15": "2026-12-15",
+   "WINUSDT|stage2|2026-12-16": "2026-12-16"
   }
  },
  "kondisi_pasar": {
@@ -93,8 +117,8 @@
   "model_aktif": true,
   "nama": "LEMAH",
   "nilai": {
-   "alt_r30": -22.8,
-   "alt_rs": 5.9,
+   "alt_r30": -22.7,
+   "alt_rs": 6.0,
    "btc_r30": -28.7,
    "d_lebar50": 4.0,
    "lebar50": 6.4,
@@ -103,15 +127,15 @@
    "s4": 88.5
   },
   "skor": -3,
-  "ts": "2026-12-15T12:57:51+00:00"
+  "ts": "2026-12-15T17:54:41+00:00"
  },
  "last_summary": "2026-12-15",
  "pasar": {
-  "harga": 45869.0,
+  "harga": 45037.3,
   "ma": 63729.897800000006,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-15T12:57:51+00:00"
+  "ts": "2026-12-15T17:54:41+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -1602,7 +1626,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-15T12:57:51+00:00"
+  "ts": "2026-12-15T17:54:41+00:00"
  },
  "siklus": {
   "btc": {
@@ -1634,7 +1658,7 @@
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-15T12:57:51+00:00"
+  "ts": "2026-12-15T17:54:41+00:00"
  },
  "stage2": {}
 }
