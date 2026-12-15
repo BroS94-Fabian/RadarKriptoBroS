@@ -247,6 +247,7 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
 <div class="wrap">
   <header>
     <button class="theme" id="theme" type="button">Tema</button>
+    <a class="theme" id="link-saham" href="saham/" hidden style="margin-right:6px;text-decoration:none">📈 Saham AS</a>
     <h1>📡 Radar Kripto</h1>
     <div class="sub" id="meta">Memuat data…</div>
     <div class="pasar" id="pasar" hidden></div>
@@ -1181,6 +1182,7 @@ footer{margin-top:24px;font-size:12px;color:var(--muted)}
         ${d.pilihan && d.pilihan.base ? `<br>👀 Pantauan hari ini: <b>${esc(d.pilihan.base)}</b> (kandidat ${d.pilihan.sisi === "short" ? "jual dulu" : "beli"}) — bukan sinyal masuk` : ""}
         <span class="sub"> · Filter: pasar ${f.pasar === false ? "mati" : f.pasar === true ? "aktif" : esc(String(f.pasar))}, meme ${f.meme === false ? "mati" : esc(String(f.meme))}${f.breakout ? ", wajib breakout" : ""}${f.min_rr ? ", rasio ≥ " + f.min_rr : ""}</span>`;
     }
+    if (d.ada_saham) $("#link-saham").hidden = false;
     if (d.ada_siklus4) {
       fetch("siklus4/hasil.json?t=" + Date.now()).then(r => r.json()).then(x => { S4 = x; if (tab === "siklus") render(); }).catch(() => {});
     }

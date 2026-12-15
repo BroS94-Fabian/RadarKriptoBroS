@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saham AS · Rumus Graham & Radar</title>
+<style>
+:root{
+  color-scheme: light;
+  --page:#f9f9f7; --surface:#fcfcfb; --surface-2:#f3f2ef; --ink:#0b0b0b; --ink-2:#52514e; --muted:#76746e;
+  --line:#e1e0d9; --line-2:#c3c2b7; --accent:#2a78d6; --good:#0a7d0a; --good-bg:#e5f4e5; --crit:#c23232;
+  --crit-bg:#fbe9e9; --warn:#8a5a00; --warn-bg:#fdf1d6; --bar-up:#0ca30c; --bar-down:#d03b3b;
+  --shadow:0 1px 2px rgba(0,0,0,.05), 0 0 0 1px rgba(11,11,11,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --page:#0d0d0d; --surface:#1a1a19; --surface-2:#232321; --ink:#f0efec; --ink-2:#c3c2b7; --muted:#9a988f;
+    --line:#2c2c2a; --line-2:#383835; --accent:#5598e7; --good:#3ccb3c; --good-bg:#11301a; --crit:#f07a7a;
+    --crit-bg:#3a1616; --warn:#f2c35a; --warn-bg:#3a2c0c; --bar-up:#0ca30c; --bar-down:#e66767;
+    --shadow:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --page:#0d0d0d; --surface:#1a1a19; --surface-2:#232321; --ink:#f0efec; --ink-2:#c3c2b7; --muted:#9a988f;
+  --line:#2c2c2a; --line-2:#383835; --accent:#5598e7; --good:#3ccb3c; --good-bg:#11301a; --crit:#f07a7a;
+  --crit-bg:#3a1616; --warn:#f2c35a; --warn-bg:#3a2c0c; --bar-up:#0ca30c; --bar-down:#e66767;
+  --shadow:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:24px;margin:0 0 2px;letter-spacing:-.01em}
+.sub{color:var(--ink-2);font-size:13px}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}
+.btn{border:1px solid var(--line-2);background:var(--surface);color:var(--ink);border-radius:8px;padding:5px 10px;font:inherit;font-size:13px;cursor:pointer;text-decoration:none}
+.card{background:var(--surface);box-shadow:var(--shadow);border-radius:12px;padding:14px 16px;min-width:0}
+.note{margin-top:10px;font-size:13px;color:var(--ink-2);background:var(--surface-2);border-radius:8px;padding:8px 12px}
+.formula{font:600 15px ui-monospace,Menlo,Consolas,monospace;background:var(--surface-2);border-radius:8px;padding:8px 12px;display:inline-block;margin:6px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:16px 0}
+.stat{background:var(--surface);box-shadow:var(--shadow);border-radius:10px;padding:10px 14px;cursor:pointer;text-align:left;border:0;color:inherit;font:inherit}
+.stat b{display:block;font-size:26px;line-height:1.1}
+.stat span{font-size:13px;color:var(--ink-2)}
+.stat[aria-pressed="true"]{outline:2px solid var(--accent)}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 12px}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:999px;overflow:hidden}
+.seg button{border:0;background:var(--surface);color:var(--ink-2);font:inherit;font-size:13px;padding:5px 12px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--page)}
+input[type=search],select{border:1px solid var(--line-2);background:var(--surface);color:var(--ink);border-radius:8px;padding:6px 10px;font:inherit;font-size:14px}
+input[type=search]{flex:1;min-width:160px}
+.tbl-wrap{overflow-x:auto;background:var(--surface);box-shadow:var(--shadow);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{position:sticky;top:0;background:var(--surface);color:var(--ink-2);font-weight:600;cursor:pointer;user-select:none}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+tbody tr{cursor:pointer} tbody tr:hover{background:var(--surface-2)}
+td small{color:var(--muted)}
+.pos{color:var(--good)} .neg{color:var(--crit)}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px}
+.st-murah{background:var(--good-bg);color:var(--good)} .st-wajar{background:var(--warn-bg);color:var(--warn)}
+.st-mahal{background:var(--crit-bg);color:var(--crit)} .st-rugi{background:var(--surface-2);color:var(--muted)}
+.sektor{display:grid;grid-template-columns:minmax(120px,190px) 1fr auto;gap:6px 10px;align-items:center;font-size:13px}
+.bar{position:relative;height:12px;background:var(--surface-2);border-radius:3px}
+.bar i{position:absolute;top:0;bottom:0;border-radius:3px}
+.bar .nol{position:absolute;top:-3px;bottom:-3px;width:1px;background:var(--line-2)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:14px}
+@media (max-width:820px){.grid2{grid-template-columns:1fr}}
+dialog{border:0;border-radius:14px;padding:16px;max-width:620px;width:calc(100% - 24px);background:var(--surface);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14px}
+.kv dt{color:var(--ink-2)} .kv dd{margin:0;font-weight:600}
+.calc{font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;background:var(--surface-2);border-radius:8px;padding:8px 10px;margin:8px 0;overflow-x:auto}
+.empty{padding:24px;text-align:center;color:var(--ink-2)}
+footer{margin-top:24px;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><h1>📈 Saham AS · S&amp;P 500</h1><div class="sub" id="meta">Memuat data…</div></div>
+    <div style="display:flex;gap:8px"><a class="btn" href="../">← Radar kripto</a><a class="btn" href="../#desk">🤖 Agent Desk</a><button class="btn" id="theme" type="button">Tema</button></div>
+  </div>
+  <div class="card" style="margin-top:12px">
+    <b>Rumus Graham</b> (Benjamin Graham, guru Warren Buffett):<br>
+    <span class="formula">V = EPS × (8,5 + 2g) × 4,4 / Y</span>
+    <div class="sub" id="penjelasan"></div>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="grid2" id="ringkas"></div>
+  <div class="toolbar">
+    <span class="seg" id="gmode"><button data-g="riwayat" aria-pressed="true">g dari riwayat laba</button><button data-g="video" aria-pressed="false">g tetap 10% (video)</button></span>
+    <select id="sektor" aria-label="Sektor"><option value="">Semua sektor</option></select>
+    <input type="search" id="q" placeholder="Cari saham (mis. AAPL, Coca-Cola)…" aria-label="Cari saham">
+  </div>
+  <div class="tbl-wrap" id="tabel"></div>
+  <div class="note"><b>Cara membaca.</b> Potensi = nilai Graham ÷ harga − 1. 🟢 Murah = potensi ≥ +25%, 🔴 Mahal = ≤ −25%.
+    Rumus ini dibuat untuk perusahaan yang labanya stabil. Laba sekali (jual aset, klaim pajak), bank &amp; asuransi, REIT, perusahaan siklikal
+    atau laba yang sedang di puncak sering membuat saham terlihat "murah" palsu — cek laporan keuangannya dulu.
+    Ini penyaring awal, <b>bukan rekomendasi beli/jual</b>.</div>
+  <footer id="foot"></footer>
+</div>
+<dialog id="dlg"></dialog>
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const num = (x, d) => Number(x).toLocaleString("id-ID", {minimumFractionDigits: d, maximumFractionDigits: d});
+  const usd = x => x == null ? "-" : "$" + num(x, Math.abs(x) >= 1000 ? 0 : 2);
+  const pct = x => x == null || !isFinite(x) ? "-" : (x > 0 ? "+" : x < 0 ? "−" : "") + num(Math.abs(x), 1) + "%";
+  const big = v => v == null ? "-" : v >= 1e12 ? "$" + num(v / 1e12, 2) + " T" : v >= 1e9 ? "$" + num(v / 1e9, 1) + " M" : "$" + num(v / 1e6, 0) + " jt";
+  const ST = {murah: "🟢 Murah", wajar: "🟡 Wajar", mahal: "🔴 Mahal", rugi: "⚪ Rugi"};
+  let G = null, mode = "riwayat", fil = "", sek = "", q = "", sortK = "potensi", sortD = -1;
+  try { const t = localStorage.getItem("radar-tema"); if (t) document.documentElement.dataset.theme = t; } catch(e) {}
+  $("#theme").onclick = () => {
+    const cur = document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    const nx = cur === "dark" ? "light" : "dark"; document.documentElement.dataset.theme = nx;
+    try { localStorage.setItem("radar-tema", nx); } catch(e) {}
+  };
+  const V = r => mode === "video" ? r.nilai_g10 : r.nilai;
+  const P = r => mode === "video" ? r.potensi_g10 : r.potensi;
+  const S = r => mode === "video" ? r.status_g10 : r.status;
+  const gg = r => mode === "video" ? 10 : r.g;
+  const COLS = [["ticker", "Saham", r => r.ticker], ["sektor", "Sektor", r => r.sektor || ""], ["harga", "Harga", r => r.harga ?? -1],
+    ["eps", "EPS", r => r.eps ?? -1e9], ["g", "g", r => gg(r)], ["pe", "P/E", r => r.pe ?? 1e9], ["nilai", "Nilai Graham", r => V(r) ?? -1],
+    ["potensi", "Potensi", r => P(r) ?? -1e9], ["status", "Status", r => ["murah", "wajar", "mahal", "rugi"].indexOf(S(r))]];
+  function render(){
+    const rk = G.ringkas, cnt = mode === "video" ? rk.status_g10 : rk.status;
+    $("#stats").innerHTML = ["murah", "wajar", "mahal", "rugi"].map(k => `<button class="stat" data-s="${k}" aria-pressed="${fil === k}"><b>${cnt[k]}</b><span>${ST[k]}</span></button>`).join("")
+      + `<button class="stat" data-s="" aria-pressed="${fil === ""}"><b>${rk.jumlah}</b><span>Semua saham</span></button>`;
+    $("#stats").querySelectorAll(".stat").forEach(b => b.onclick = () => { fil = b.dataset.s; render(); });
+    $("#gmode").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.g === mode));
+    let L = G.saham.filter(r => (!fil || S(r) === fil) && (!sek || r.sektor === sek) &&
+      (!q || r.ticker.toLowerCase().includes(q) || (r.nama || "").toLowerCase().includes(q)));
+    const c = COLS.find(x => x[0] === sortK) || COLS[7];
+    L = [...L].sort((a, b) => { const x = c[2](a), y = c[2](b); return (x > y ? 1 : x < y ? -1 : 0) * sortD; });
+    $("#tabel").innerHTML = L.length ? `<table><thead><tr>${COLS.map(([k, l]) => `<th data-k="${k}">${l}${sortK === k ? (sortD > 0 ? " ▲" : " ▼") : ""}</th>`).join("")}</tr></thead><tbody>
+      ${L.map(r => `<tr data-t="${esc(r.ticker)}"><td><b>${esc(r.ticker)}</b> <small>${esc(r.nama || "")}</small></td><td><small>${esc(r.sektor || "")}</small></td>
+        <td>${usd(r.harga)}</td><td>${r.eps == null ? "-" : num(r.eps, 2)}</td><td>${num(gg(r), 1)}%</td><td>${r.pe == null ? "-" : num(r.pe, 1)}</td>
+        <td>${usd(V(r))}</td><td class="${(P(r) ?? 0) > 0 ? "pos" : (P(r) ?? 0) < 0 ? "neg" : ""}">${pct(P(r))}</td><td><span class="st st-${S(r)}">${ST[S(r)]}</span></td></tr>`).join("")}</tbody></table>`
+      : `<div class="empty">Tidak ada saham yang cocok.</div>`;
+    $("#tabel").querySelectorAll("th").forEach(th => th.onclick = () => { const k = th.dataset.k; if (sortK === k) sortD *= -1; else { sortK = k; sortD = ["ticker", "sektor", "pe", "status"].includes(k) ? 1 : -1; } render(); });
+    $("#tabel").querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => detail(tr.dataset.t));
+  }
+  function detail(t){
+    const r = G.saham.find(x => x.ticker === t); if (!r) return;
+    const Y = G.yield_aaa.nilai, g = gg(r);
+    const riw = (r.riwayat || []).map(([d, v]) => `${d.slice(0, 4)}: ${r.dasar_g === "EPS" ? num(v, 2) : "$" + num(v / 1000, 1) + " M"}`).join(" · ");
+    $("#dlg").innerHTML = `<div style="display:flex;justify-content:space-between;gap:8px"><h2 style="margin:0">${esc(r.ticker)} <small class="sub">${esc(r.nama || "")}</small></h2><button class="btn" id="tutup">Tutup ✕</button></div>
+      <div class="sub">${esc(r.sektor || "")} · ${esc(r.industri || "")} · kapitalisasi ${big(r.mcap)}</div>
+      <dl class="kv" style="margin-top:10px"><dt>Harga</dt><dd>${usd(r.harga)}</dd><dt>EPS 12 bulan</dt><dd>${r.eps == null ? "-" : "$" + num(r.eps, 2)}</dd>
+        <dt>g dipakai</dt><dd>${num(g, 1)}% <small class="sub">${mode === "video" ? "tetap 10% seperti video" : esc(r.g_sumber) + (r.g_mentah != null ? " (asli " + pct(r.g_mentah) + ", dibatasi 0–15%)" : "")}</small></dd>
+        <dt>Riwayat ${r.dasar_g === "EPS" ? "EPS" : "laba bersih"}</dt><dd style="font-weight:500">${riw || "-"}</dd>
+        <dt>P/E sekarang</dt><dd>${r.pe == null ? "-" : num(r.pe, 1)} <small class="sub">P/E wajar Graham ${num((8.5 + 2 * g) * 4.4 / Y, 1)}</small></dd></dl>
+      ${r.eps > 0 ? `<div class="calc">V = ${num(r.eps, 2)} × (8,5 + 2 × ${num(g, 1)}) × 4,4 / ${num(Y, 2)}<br>  = <b>${usd(V(r))}</b> → potensi ${pct(P(r))} → ${ST[S(r)]}</div>`
+        : `<div class="calc">EPS ≤ 0 (rugi) → rumus Graham tidak bisa dipakai.</div>`}
+      <div class="sub">Laba sekali (jual aset, keringanan pajak) atau laba di puncak siklus bisa membuat hasil terlalu bagus. Bukan rekomendasi.</div>`;
+    $("#dlg").showModal(); $("#tutup").onclick = () => $("#dlg").close();
+  }
+  $("#dlg").addEventListener("click", e => { if (e.target === $("#dlg")) $("#dlg").close(); });
+  $("#gmode").querySelectorAll("button").forEach(b => b.onclick = () => { mode = b.dataset.g; render(); ringkas(); });
+  $("#sektor").onchange = e => { sek = e.target.value; render(); };
+  $("#q").oninput = e => { q = e.target.value.trim().toLowerCase(); render(); };
+  function ringkas(){
+    const ps = {};
+    G.saham.forEach(r => { const p = P(r); if (p == null) return; (ps[r.sektor || "-"] = ps[r.sektor || "-"] || []).push(p); });
+    const med = a => { const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+    const rows = Object.entries(ps).map(([k, a]) => [k, med(a), a.length]).sort((a, b) => b[1] - a[1]);
+    const lim = Math.max(50, ...rows.map(r => Math.abs(r[1])));
+    const x = v => 50 + v / lim * 50;
+    $("#ringkas").innerHTML = `<div class="card"><b>Median potensi per sektor</b> <span class="sub">(${mode === "video" ? "g 10%" : "g riwayat"})</span>
+      <div class="sektor" style="margin-top:8px">${rows.map(([k, m, n]) => `<span>${esc(k)} <small class="sub">${n}</small></span>
+        <div class="bar"><span class="nol" style="left:50%"></span><i style="left:${Math.min(50, x(m)).toFixed(1)}%;width:${Math.abs(x(m) - 50).toFixed(1)}%;background:${m >= 0 ? "var(--good)" : "var(--crit)"}"></i></div>
+        <b class="${m >= 0 ? "pos" : "neg"}">${pct(m)}</b>`).join("")}</div></div>
+      <div class="card"><b>Kesimpulan cepat</b><ul class="sub" style="margin:6px 0 0;padding-left:18px">
+        <li>Median P/E S&amp;P 500 sekarang <b>${num(G.ringkas.median_pe, 1)}</b>, sedangkan P/E "wajar" Graham dengan g 10% hanya <b>${num(28.5 * 4.4 / G.yield_aaa.nilai, 1)}</b> → sebagian besar saham terlihat mahal.</li>
+        <li>Yang paling sering terlihat murah: bank &amp; asuransi (P/E rendah) dan saham dengan laba sekali — perlu dicek manual.</li>
+        <li>Semakin tinggi yield obligasi (Y), semakin rendah nilai wajar semua saham.</li></ul></div>`;
+  }
+  fetch("graham.json?t=" + Date.now()).then(r => r.json()).then(d => {
+    G = d;
+    const Y = d.yield_aaa;
+    $("#meta").textContent = `Diperbarui ${d.dibuat_wib} · ${d.ringkas.dinilai} dari ${d.ringkas.jumlah} saham dinilai`;
+    $("#penjelasan").innerHTML = `EPS = laba per saham 12 bulan terakhir · g = pertumbuhan laba per tahun 3–4 tahun terakhir (dibatasi 0–15%, bawaan 5% bila tidak bisa dihitung)
+      · 4,4 = yield obligasi AAA tahun 1962 · Y = yield obligasi korporasi AAA AS sekarang: <b>${num(Y.nilai, 2)}%</b> <small>(${esc(Y.sumber)}, ${esc(Y.tanggal)})</small>`;
+    [...new Set(d.saham.map(r => r.sektor).filter(Boolean))].sort().forEach(s => { const o = document.createElement("option"); o.value = o.textContent = s; $("#sektor").appendChild(o); });
+    $("#foot").textContent = `Sumber: daftar ${d.sumber_daftar}, harga & laba Yahoo Finance. Diperbarui otomatis setelah bursa AS tutup.`;
+    ringkas(); render();
+  }).catch(e => { $("#meta").textContent = "Gagal memuat data (" + e.message + ")"; });
+})();
+</script>
+</body>
+</html>

@@ -1087,6 +1087,15 @@ def tulis_dashboard(results, charts: dict[str, bytes], meta: dict) -> None:
             if os.path.exists(os.path.join(s4, fn)):
                 shutil.copy(os.path.join(s4, fn), os.path.join(SITE_DIR, "siklus4", fn))
         data["ada_siklus4"] = True
+    # 📈 Halaman saham AS (data dari workflow "Saham AS", disimpan di saham_data/)
+    sh = os.path.join(ROOT, "saham.html")
+    if os.path.exists(sh) and os.path.exists(os.path.join(ROOT, "saham_data", "graham.json")):
+        os.makedirs(os.path.join(SITE_DIR, "saham"), exist_ok=True)
+        shutil.copy(sh, os.path.join(SITE_DIR, "saham", "index.html"))
+        for fn in os.listdir(os.path.join(ROOT, "saham_data")):
+            if fn.endswith(".json"):
+                shutil.copy(os.path.join(ROOT, "saham_data", fn), os.path.join(SITE_DIR, "saham", fn))
+        data["ada_saham"] = True
     with open(os.path.join(SITE_DIR, "data.json"), "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
     with open(os.path.join(SITE_DIR, ".nojekyll"), "w") as f:
