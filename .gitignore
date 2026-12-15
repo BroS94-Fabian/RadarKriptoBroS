@@ -9,3 +9,4 @@ backtest_berjalan/sinyal.csv.gz
 backtest_berjalan/bagian_*
 backtest_pilihan/harian.csv.gz
 backtest_optimal/candle.csv.gz
+saham_data/candle.csv.gz

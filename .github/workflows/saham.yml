@@ -6,7 +6,7 @@ on:
       mode:
         description: "Mode jalan"
         type: choice
-        options: [graham, tes]
+        options: [graham, tes, uji-data, uji-jalan]
         default: graham
 
 permissions:
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   jalan:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v6
 
@@ -31,6 +31,13 @@ jobs:
       - name: Pasang library
         run: pip install -r requirements.txt -r saham/requirements.txt
 
+      - name: Ambil candle uji (cabang data-saham)
+        if: github.event.inputs.mode == 'uji-jalan'
+        run: |
+          git fetch -q origin data-saham
+          git show origin/data-saham:candle.csv.gz > saham_data/candle.csv.gz
+          ls -la saham_data
+
       - name: Jalankan
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -38,7 +45,21 @@ jobs:
           MODE: ${{ github.event.inputs.mode || 'graham' }}
         run: |
           set -o pipefail
-          python -u -m saham.jalan --mode "$MODE" 2>&1 | tee /tmp/log.txt
+          case "$MODE" in
+            uji-data)  python -u -m saham.backtest --tahap data 2>&1 | tee /tmp/log.txt ;;
+            uji-jalan) python -u -m saham.backtest --tahap uji 2>&1 | tee /tmp/log.txt ;;
+            *)         python -u -m saham.jalan --mode "$MODE" 2>&1 | tee /tmp/log.txt ;;
+          esac
+
+      - name: Simpan candle uji ke cabang data-saham
+        if: github.event.inputs.mode == 'uji-data'
+        run: |
+          b=$(git hash-object -w saham_data/candle.csv.gz)
+          m=$(git hash-object -w saham_data/candle_meta.json)
+          t=$(printf '100644 blob %s\tcandle.csv.gz\n100644 blob %s\tcandle_meta.json\n' "$b" "$m" | git mktree)
+          c=$(git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit-tree "$t" -m "candle harian S&P 500 untuk uji")
+          git push -f origin "$c:refs/heads/data-saham"
+          rm -f saham_data/candle.csv.gz
 
       - name: Simpan log ke cabang log-saham
         if: always()
@@ -56,6 +77,7 @@ jobs:
           if [ -n "$(git status --porcelain saham_data)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            rm -f saham_data/candle.csv.gz
             git add saham_data
             git commit -m "saham AS: perbarui hasil"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
