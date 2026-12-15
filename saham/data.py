@@ -20,7 +20,6 @@ import requests
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 WIKI = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 CADANGAN = "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv"
-FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DAAA"
 
 
 def yahoo(sym: str) -> str:
@@ -50,15 +49,41 @@ def daftar_sp500() -> pd.DataFrame:
     return df
 
 
-def yield_aaa() -> dict:
-    r = requests.get(FRED, headers=UA, timeout=30)
-    r.raise_for_status()
-    t = pd.read_csv(io.StringIO(r.text))
-    t.columns = ["tanggal", "nilai"]
-    t["nilai"] = pd.to_numeric(t["nilai"], errors="coerce")
-    t = t.dropna()
-    return dict(nilai=float(t["nilai"].iloc[-1]), tanggal=str(t["tanggal"].iloc[-1]),
-                sumber="Moody's Seasoned Aaa Corporate Bond Yield (FRED: DAAA)")
+def yield_aaa(cache: str | None = None) -> dict:
+    """Yield Aaa terbaru. Urutan: FRED (DAAA harian) → FRED (AAA bulanan) → nilai terakhir yang tersimpan →
+    yield obligasi pemerintah AS 10 tahun (Yahoo ^TNX) + selisih rata-rata Aaa 1,2%."""
+    import json
+    import os
+    mulai = (datetime.now(timezone.utc).date().replace(day=1) - pd.Timedelta(days=120)).isoformat()
+    for seri in ("DAAA", "AAA"):
+        for coba in range(2):
+            try:
+                r = requests.get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={seri}&cosd={mulai}",
+                                 headers=UA, timeout=60)
+                r.raise_for_status()
+                t = pd.read_csv(io.StringIO(r.text))
+                t.columns = ["tanggal", "nilai"]
+                t["nilai"] = pd.to_numeric(t["nilai"], errors="coerce")
+                t = t.dropna()
+                if len(t):
+                    out = dict(nilai=float(t["nilai"].iloc[-1]), tanggal=str(t["tanggal"].iloc[-1]),
+                               sumber=f"Moody's Seasoned Aaa Corporate Bond Yield (FRED: {seri})")
+                    if cache:
+                        with open(cache, "w", encoding="utf-8") as f:
+                            json.dump(out, f, ensure_ascii=False)
+                    return out
+            except Exception as ex:
+                print(f"  ! FRED {seri} gagal ({ex})")
+                time.sleep(5)
+    if cache and os.path.exists(cache):
+        with open(cache, encoding="utf-8") as f:
+            out = json.load(f)
+        out["sumber"] += " — nilai tersimpan (FRED tidak bisa diakses)"
+        return out
+    import yfinance as yf
+    tnx = yf.Ticker("^TNX").history(period="10d")["Close"].dropna()
+    return dict(nilai=round(float(tnx.iloc[-1]) + 1.2, 2), tanggal=str(tnx.index[-1].date()),
+                sumber="perkiraan: yield obligasi AS 10 tahun (^TNX) + 1,2% (FRED tidak bisa diakses)")
 
 
 def harga(tickers: list[str], mulai: str = "2015-01-01", potong: int = 100) -> dict[str, pd.DataFrame]:

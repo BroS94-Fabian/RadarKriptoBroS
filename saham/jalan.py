@@ -41,7 +41,8 @@ def mode_graham(tes: bool = False) -> dict:
     if tes:
         daftar = daftar[daftar["ticker"].isin(["AAPL", "MSFT", "NVDA", "BRK-B", "KO", "JPM", "XOM", "INTC"])]
     print(f"S&P 500: {len(daftar)} saham ({daftar['sumber'].iloc[0]})")
-    Y = SD.yield_aaa()
+    os.makedirs(OUT, exist_ok=True)
+    Y = SD.yield_aaa(cache=os.path.join(OUT, "yield_aaa.json"))
     print(f"Yield Aaa: {Y['nilai']}% ({Y['tanggal']})")
     fund = SD.fundamental(daftar["ticker"].tolist())
     gagal = fund[fund.get("galat").notna()] if "galat" in fund else fund.iloc[0:0]
