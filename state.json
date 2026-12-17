@@ -48,6 +48,10 @@
     [
      "2026-12-16T23:58:22+00:00",
      97.53
+    ],
+    [
+     "2026-12-17T04:13:51+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -156,6 +160,15 @@
     "nada": "crit",
     "nilai": "dilewati",
     "ts": "2026-12-16T17:54:48+00:00"
+   },
+   {
+    "detail": "koin pantauan hari ini · kandidat jual dulu",
+    "ikon": "👀",
+    "jenis": "pantau",
+    "judul": "Pantau NMR",
+    "nada": "muted",
+    "nilai": "bukan sinyal",
+    "ts": "2026-12-17T04:13:51+00:00"
    }
   ],
   "tahan": {
@@ -180,34 +193,34 @@
   "model_aktif": true,
   "nama": "LEMAH",
   "nilai": {
-   "alt_r30": -26.2,
-   "alt_rs": 6.0,
-   "btc_r30": -32.2,
-   "d_lebar50": 3.2,
-   "lebar50": 6.5,
-   "n_koin": 124.0,
+   "alt_r30": -24.2,
+   "alt_rs": 7.9,
+   "btc_r30": -32.1,
+   "d_lebar50": 2.4,
+   "lebar50": 8.1,
+   "n_koin": 123.0,
    "s2": 3.3,
-   "s4": 88.4
+   "s4": 89.2
   },
   "skor": -3,
-  "ts": "2026-12-16T23:58:22+00:00"
+  "ts": "2026-12-17T04:13:51+00:00"
  },
- "last_summary": "2026-12-16",
+ "last_summary": "2026-12-17",
  "pasar": {
-  "harga": 44061.2,
-  "ma": 63013.01359999999,
+  "harga": 44948.2,
+  "ma": 62275.578799999996,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-16T23:58:22+00:00"
+  "ts": "2026-12-17T04:13:51+00:00"
  },
  "pilihan": {
   "aturan": "S2",
-  "base": "ETH",
-  "harga": 1397.1,
+  "base": "NMR",
+  "harga": 7.69,
   "sisi": "short",
-  "symbol": "ETHUSDT",
-  "tanggal": "2026-12-16",
-  "ts": "2026-12-16T06:29:48+00:00"
+  "symbol": "NMRUSDT",
+  "tanggal": "2026-12-17",
+  "ts": "2026-12-17T04:13:51+00:00"
  },
  "pilihan_riwayat": {
   "BNBUSDT": "2026-12-05",
@@ -220,6 +233,7 @@
   "GASUSDT": "2026-12-15",
   "KITEUSDT": "2026-12-12",
   "LUNCUSDT": "2026-12-09",
+  "NMRUSDT": "2026-12-17",
   "POLUSDT": "2026-12-13",
   "SYRUPUSDT": "2026-12-14"
  },
@@ -1688,7 +1702,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-16T23:58:22+00:00"
+  "ts": "2026-12-17T04:13:51+00:00"
  },
  "siklus": {
   "btc": {
@@ -1698,28 +1712,29 @@
   },
   "jebol_puncak": [
    "TRX",
+   "ZEC",
    "UNI",
    "JUP",
    "INJ",
    "STX",
    "RUNE",
-   "ZAMA",
-   "GMX"
+   "ZAMA"
   ],
   "jumlah": {
-   "1": 2,
+   "1": 3,
    "2": 4,
-   "3": 8,
+   "3": 6,
    "4": 107
   },
   "persen_naik": 3,
-  "persen_turun": 88,
+  "persen_turun": 89,
   "siap_tembus": [
+   "ALGO",
    "STRK",
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-16T23:58:22+00:00"
+  "ts": "2026-12-17T04:13:51+00:00"
  },
  "stage2": {}
 }
