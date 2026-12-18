@@ -92,6 +92,10 @@
     [
      "2026-12-18T16:11:57+00:00",
      97.53
+    ],
+    [
+     "2026-12-18T21:05:52+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -236,6 +240,15 @@
     "nada": "crit",
     "nilai": "dilewati",
     "ts": "2026-12-18T05:37:22+00:00"
+   },
+   {
+    "detail": "Beli · awal Stage 2 · pasar BTC tidak sedang tren naik",
+    "ikon": "⏸",
+    "jenis": "tahan",
+    "judul": "Ditahan INIT",
+    "nada": "crit",
+    "nilai": "dilewati",
+    "ts": "2026-12-18T21:05:52+00:00"
    }
   ],
   "tahan": {
@@ -244,8 +257,8 @@
    "IMXUSDT|radar|2026-12-16": "2026-12-16",
    "IMXUSDT|radar|2026-12-17": "2026-12-17",
    "INITUSDT|stage2|2026-12-18": "2026-12-18",
+   "INITUSDT|stage2|2026-12-19": "2026-12-19",
    "SUPERUSDT|radar|2026-12-16": "2026-12-16",
-   "WINUSDT|stage2|2026-12-15": "2026-12-15",
    "WINUSDT|stage2|2026-12-16": "2026-12-16"
   }
  },
@@ -262,8 +275,8 @@
   "model_aktif": true,
   "nama": "LEMAH",
   "nilai": {
-   "alt_r30": -22.6,
-   "alt_rs": 8.4,
+   "alt_r30": -22.5,
+   "alt_rs": 8.5,
    "btc_r30": -31.0,
    "d_lebar50": 2.6,
    "lebar50": 9.5,
@@ -272,15 +285,15 @@
    "s4": 89.4
   },
   "skor": -3,
-  "ts": "2026-12-18T16:11:57+00:00"
+  "ts": "2026-12-18T21:05:52+00:00"
  },
  "last_summary": "2026-12-18",
  "pasar": {
-  "harga": 45184.9,
+  "harga": 45594.1,
   "ma": 61545.5762,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-18T16:11:57+00:00"
+  "ts": "2026-12-18T21:05:52+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -1771,7 +1784,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-18T16:11:57+00:00"
+  "ts": "2026-12-18T21:05:52+00:00"
  },
  "siklus": {
   "btc": {
@@ -1803,7 +1816,7 @@
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-18T16:11:57+00:00"
+  "ts": "2026-12-18T21:05:52+00:00"
  },
  "stage2": {}
 }
