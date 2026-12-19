@@ -112,6 +112,10 @@
     [
      "2026-12-19T12:00:37+00:00",
      97.53
+    ],
+    [
+     "2026-12-19T16:56:53+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -274,11 +278,21 @@
     "nada": "muted",
     "nilai": "bukan sinyal",
     "ts": "2026-12-19T03:29:16+00:00"
+   },
+   {
+    "detail": "Beli · pasar BTC sedang tren turun",
+    "ikon": "⏸",
+    "jenis": "tahan",
+    "judul": "Ditahan GRASS",
+    "nada": "crit",
+    "nilai": "dilewati",
+    "ts": "2026-12-19T16:56:53+00:00"
    }
   ],
   "tahan": {
    "BATUSDT|radar|2026-12-16": "2026-12-16",
    "GRASS-USDT|radar|2026-12-17": "2026-12-17",
+   "GRASS-USDT|radar|2026-12-19": "2026-12-19",
    "IMXUSDT|radar|2026-12-16": "2026-12-16",
    "IMXUSDT|radar|2026-12-17": "2026-12-17",
    "INITUSDT|stage2|2026-12-18": "2026-12-18",
@@ -303,22 +317,22 @@
    "alt_r30": -18.4,
    "alt_rs": 9.1,
    "btc_r30": -27.5,
-   "d_lebar50": 4.1,
-   "lebar50": 9.9,
-   "n_koin": 121.0,
-   "s2": 2.5,
-   "s4": 89.8
+   "d_lebar50": 4.3,
+   "lebar50": 10.4,
+   "n_koin": 115.0,
+   "s2": 2.7,
+   "s4": 89.3
   },
   "skor": -3,
-  "ts": "2026-12-19T12:00:37+00:00"
+  "ts": "2026-12-19T16:56:53+00:00"
  },
  "last_summary": "2026-12-19",
  "pasar": {
-  "harga": 47157.4,
+  "harga": 47181.2,
   "ma": 60900.570999999996,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-19T12:00:37+00:00"
+  "ts": "2026-12-19T16:56:53+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -1810,7 +1824,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-19T12:00:37+00:00"
+  "ts": "2026-12-19T16:56:53+00:00"
  },
  "siklus": {
   "btc": {
@@ -1826,24 +1840,23 @@
    "JUP",
    "INJ",
    "STX",
-   "RUNE",
    "ZAMA"
   ],
   "jumlah": {
    "1": 3,
    "2": 3,
    "3": 6,
-   "4": 106
+   "4": 100
   },
   "persen_naik": 3,
-  "persen_turun": 90,
+  "persen_turun": 89,
   "siap_tembus": [
    "ALGO",
    "STRK",
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-19T12:00:37+00:00"
+  "ts": "2026-12-19T16:56:53+00:00"
  },
  "stage2": {}
 }
