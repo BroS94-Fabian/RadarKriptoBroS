@@ -1,0 +1,44 @@
+S&P 500: 503 saham (Wikipedia)
+  ! FRED DAAA gagal (HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60))
+  ! FRED DAAA gagal (HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60))
+  ! FRED AAA gagal (HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60))
+  ! FRED AAA gagal (HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=60))
+Yield Aaa: 6.18% (2026-12-18)
+  fundamental 100/503
+  fundamental 200/503
+  fundamental 300/503
+  fundamental 400/503
+  fundamental 500/503
+Fundamental: 503 berhasil, 0 gagal
+{"jumlah": 503, "dinilai": 479, "status": {"murah": 96, "wajar": 105, "mahal": 278, "rugi": 24}, "status_g10": {"murah": 132, "wajar": 167, "mahal": 180, "rugi": 24}, "median_potensi": -34.4, "median_pe": 22.4, "per_sektor": {"Communication Services": {"n": 19, "murah": 8, "median_potensi": 18.9}, "Financials": {"n": 72, "murah": 34, "median_potensi": 11.2}, "Utilities": {"n": 30, "murah": 9, "median_potensi": -19.5}, "Energy": {"n": 21, "murah": 1, "median_potensi": -35.5}, "Consumer Discretionary": {"n": 47, "murah": 5, "median_potensi": -38.4}, "Materials": {"n": 21, "murah": 1, "median_potensi": -40.2}, "Industrials": {"n": 82, "murah": 9, "median_potensi": -45.6}, "Information Technology": {"n": 73, "murah": 15, "median_potensi": -45.7}, "Health Care": {"n": 55, "murah": 7, "median_potensi": -46.8}, "Consumer Staples": {"n": 31, "murah": 3, "median_potensi": -55.7}, "Real Estate": {"n": 28, "murah": 4, "median_potensi": -73.3}}}
+  SMCI   harga 26.06 eps 4.74 g 15.0 → V 129.9 (399.0%) murah
+  SYF    harga 62.54 eps 9.58 g 14.7 → V 258.4 (313.0%) murah
+  EIX    harga 63.7 eps 9.39 g 15.0 → V 257.4 (304.0%) murah
+  FIS    harga 24.19 eps 6.69 g 5.0 → V 88.12 (264.0%) murah
+  ECHO   harga 102.0 eps 27.58 g 5.0 → V 363.3 (256.0%) murah
+  LULU   harga 90.66 eps 11.31 g 15.0 → V 310.0 (242.0%) murah
+  UHS    harga 187.3 eps 23.16 g 15.0 → V 634.8 (239.0%) murah
+  ACGL   harga 100.2 eps 12.23 g 15.0 → V 335.2 (235.0%) murah
+  EG     harga 389.6 eps 47.59 g 15.0 → V 1304.0 (235.0%) murah
+  HIG    harga 124.3 eps 14.94 g 15.0 → V 409.5 (229.0%) murah
+  CMCSA  harga 26.62 eps 3.16 g 15.0 → V 86.62 (225.0%) murah
+  GL     harga 138.4 eps 14.94 g 15.0 → V 409.5 (196.0%) murah
+  UAL    harga 106.8 eps 10.92 g 15.0 → V 299.3 (180.0%) murah
+  TRV    harga 380.3 eps 37.8 g 15.0 → V 1036.0 (172.0%) murah
+  DECK   harga 75.7 eps 7.25 g 15.0 → V 198.7 (163.0%) murah
+Harga: 504 saham sejak 2025-06-07
+SPY 727.39 · turun · Stage 4 · Turun · peta {'0': 0, '1': 94, '2': 89, '3': 194, '4': 123} · kandidat 14
+  ANET   awal_stage2   $226.2 graham mahal -54.8
+  P      awal_stage2   $133.66 graham mahal -82.4
+  EG     pullback_fib  $389.61 graham murah 235.0
+  TRV    pullback_fib  $380.27 graham murah 172.0
+  ALL    pullback_fib  $256.24 graham murah 126.0
+  AIZ    pullback_fib  $299.92 graham murah 93.8
+  KDP    pullback_fib  $33.32 graham wajar -9.42
+  CMG    pullback_fib  $35.73 graham wajar -17.9
+  PAYX   pullback_fib  $109.81 graham mahal -43.6
+  MAS    pullback_fib  $77.47 graham mahal -46.5
+  SWK    pullback_fib  $99.47 graham mahal -66.1
+  SJM    pullback_fib  $125.51 graham mahal -76.9
+  OMC    pullback_fib  $86.29 graham mahal -84.9
+  GILD   pullback_fib  $156.56 graham rugi None
