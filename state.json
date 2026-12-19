@@ -100,6 +100,10 @@
     [
      "2026-12-19T00:26:40+00:00",
      97.53
+    ],
+    [
+     "2026-12-19T03:29:16+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -253,6 +257,15 @@
     "nada": "crit",
     "nilai": "dilewati",
     "ts": "2026-12-18T21:05:52+00:00"
+   },
+   {
+    "detail": "koin pantauan hari ini · kandidat jual dulu",
+    "ikon": "👀",
+    "jenis": "pantau",
+    "judul": "Pantau LINK",
+    "nada": "muted",
+    "nilai": "bukan sinyal",
+    "ts": "2026-12-19T03:29:16+00:00"
    }
   ],
   "tahan": {
@@ -279,34 +292,34 @@
   "model_aktif": true,
   "nama": "LEMAH",
   "nilai": {
-   "alt_r30": -18.2,
-   "alt_rs": 9.3,
+   "alt_r30": -18.4,
+   "alt_rs": 9.1,
    "btc_r30": -27.5,
-   "d_lebar50": 4.3,
-   "lebar50": 10.3,
-   "n_koin": 117.0,
+   "d_lebar50": 4.2,
+   "lebar50": 10.1,
+   "n_koin": 119.0,
    "s2": 2.6,
-   "s4": 89.5
+   "s4": 89.7
   },
   "skor": -3,
-  "ts": "2026-12-19T00:26:40+00:00"
+  "ts": "2026-12-19T03:29:16+00:00"
  },
- "last_summary": "2026-12-18",
+ "last_summary": "2026-12-19",
  "pasar": {
-  "harga": 45762.1,
+  "harga": 46936.4,
   "ma": 60900.570999999996,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-19T00:26:40+00:00"
+  "ts": "2026-12-19T03:29:16+00:00"
  },
  "pilihan": {
   "aturan": "S2",
-  "base": "GENIUS",
-  "harga": 0.2872,
+  "base": "LINK",
+  "harga": 8.022,
   "sisi": "short",
-  "symbol": "GENIUSUSDT",
-  "tanggal": "2026-12-18",
-  "ts": "2026-12-18T02:10:53+00:00"
+  "symbol": "LINKUSDT",
+  "tanggal": "2026-12-19",
+  "ts": "2026-12-19T03:29:16+00:00"
  },
  "pilihan_riwayat": {
   "BNBUSDT": "2026-12-05",
@@ -318,6 +331,7 @@
   "GASUSDT": "2026-12-15",
   "GENIUSUSDT": "2026-12-18",
   "KITEUSDT": "2026-12-12",
+  "LINKUSDT": "2026-12-19",
   "LUNCUSDT": "2026-12-09",
   "NMRUSDT": "2026-12-17",
   "POLUSDT": "2026-12-13",
@@ -1788,7 +1802,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-19T00:26:40+00:00"
+  "ts": "2026-12-19T03:29:16+00:00"
  },
  "siklus": {
   "btc": {
@@ -1810,17 +1824,17 @@
    "1": 3,
    "2": 3,
    "3": 6,
-   "4": 102
+   "4": 104
   },
   "persen_naik": 3,
-  "persen_turun": 89,
+  "persen_turun": 90,
   "siap_tembus": [
    "ALGO",
    "STRK",
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-19T00:26:40+00:00"
+  "ts": "2026-12-19T03:29:16+00:00"
  },
  "stage2": {}
 }
