@@ -108,6 +108,10 @@
     [
      "2026-12-19T05:28:33+00:00",
      97.53
+    ],
+    [
+     "2026-12-19T12:00:37+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -296,8 +300,8 @@
   "model_aktif": true,
   "nama": "LEMAH",
   "nilai": {
-   "alt_r30": -18.2,
-   "alt_rs": 9.3,
+   "alt_r30": -18.4,
+   "alt_rs": 9.1,
    "btc_r30": -27.5,
    "d_lebar50": 4.1,
    "lebar50": 9.9,
@@ -306,15 +310,15 @@
    "s4": 89.8
   },
   "skor": -3,
-  "ts": "2026-12-19T06:07:11+00:00"
+  "ts": "2026-12-19T12:00:37+00:00"
  },
  "last_summary": "2026-12-19",
  "pasar": {
-  "harga": 47084.7,
+  "harga": 47157.4,
   "ma": 60900.570999999996,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-19T06:07:11+00:00"
+  "ts": "2026-12-19T12:00:37+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -443,17 +447,17 @@
    },
    {
     "meme": false,
-    "name": "Ethena USDe",
+    "name": "Cardano",
     "rank": 15,
-    "stabil": true,
-    "symbol": "USDE"
+    "stabil": false,
+    "symbol": "ADA"
    },
    {
     "meme": false,
-    "name": "Cardano",
+    "name": "Ethena USDe",
     "rank": 16,
-    "stabil": false,
-    "symbol": "ADA"
+    "stabil": true,
+    "symbol": "USDE"
    },
    {
     "meme": false,
@@ -506,24 +510,24 @@
    },
    {
     "meme": false,
-    "name": "Tether Gold",
-    "rank": 24,
-    "stabil": true,
-    "symbol": "XAUT"
-   },
-   {
-    "meme": false,
     "name": "Uniswap",
-    "rank": 25,
+    "rank": 24,
     "stabil": false,
     "symbol": "UNI"
    },
    {
     "meme": false,
     "name": "Avalanche",
-    "rank": 26,
+    "rank": 25,
     "stabil": false,
     "symbol": "AVAX"
+   },
+   {
+    "meme": false,
+    "name": "Tether Gold",
+    "rank": 26,
+    "stabil": true,
+    "symbol": "XAUT"
    },
    {
     "meme": false,
@@ -534,17 +538,17 @@
    },
    {
     "meme": false,
-    "name": "PayPal USD",
+    "name": "Sui",
     "rank": 28,
-    "stabil": true,
-    "symbol": "PYUSD"
+    "stabil": false,
+    "symbol": "SUI"
    },
    {
     "meme": false,
-    "name": "Sui",
+    "name": "PayPal USD",
     "rank": 29,
-    "stabil": false,
-    "symbol": "SUI"
+    "stabil": true,
+    "symbol": "PYUSD"
    },
    {
     "meme": false,
@@ -562,17 +566,17 @@
    },
    {
     "meme": false,
-    "name": "World Liberty Financial USD",
+    "name": "Bittensor",
     "rank": 32,
-    "stabil": true,
-    "symbol": "USD1"
+    "stabil": false,
+    "symbol": "TAO"
    },
    {
     "meme": false,
-    "name": "Bittensor",
+    "name": "World Liberty Financial USD",
     "rank": 33,
-    "stabil": false,
-    "symbol": "TAO"
+    "stabil": true,
+    "symbol": "USD1"
    },
    {
     "meme": true,
@@ -596,25 +600,25 @@
     "symbol": "U"
    },
    {
+    "meme": true,
+    "name": "Pepe",
+    "rank": 37,
+    "stabil": false,
+    "symbol": "PEPE"
+   },
+   {
     "meme": false,
     "name": "OKB",
-    "rank": 37,
+    "rank": 38,
     "stabil": false,
     "symbol": "OKB"
    },
    {
     "meme": false,
     "name": "Ethena",
-    "rank": 38,
-    "stabil": false,
-    "symbol": "ENA"
-   },
-   {
-    "meme": true,
-    "name": "Pepe",
     "rank": 39,
     "stabil": false,
-    "symbol": "PEPE"
+    "symbol": "ENA"
    },
    {
     "meme": false,
@@ -625,17 +629,17 @@
    },
    {
     "meme": false,
-    "name": "Aave",
+    "name": "Quant",
     "rank": 41,
     "stabil": false,
-    "symbol": "AAVE"
+    "symbol": "QNT"
    },
    {
     "meme": false,
-    "name": "Quant",
+    "name": "Aave",
     "rank": 42,
     "stabil": false,
-    "symbol": "QNT"
+    "symbol": "AAVE"
    },
    {
     "meme": false,
@@ -674,10 +678,10 @@
    },
    {
     "meme": false,
-    "name": "Pieverse",
+    "name": "Morpho",
     "rank": 48,
     "stabil": false,
-    "symbol": "PIEVERSE"
+    "symbol": "MORPHO"
    },
    {
     "meme": false,
@@ -688,24 +692,24 @@
    },
    {
     "meme": false,
-    "name": "Sky",
+    "name": "Pieverse",
     "rank": 50,
+    "stabil": false,
+    "symbol": "PIEVERSE"
+   },
+   {
+    "meme": false,
+    "name": "Sky",
+    "rank": 51,
     "stabil": false,
     "symbol": "SKY"
    },
    {
     "meme": false,
     "name": "Ondo",
-    "rank": 51,
-    "stabil": false,
-    "symbol": "ONDO"
-   },
-   {
-    "meme": false,
-    "name": "Morpho",
     "rank": 52,
     "stabil": false,
-    "symbol": "MORPHO"
+    "symbol": "ONDO"
    },
    {
     "meme": false,
@@ -716,17 +720,17 @@
    },
    {
     "meme": false,
-    "name": "Algorand",
+    "name": "Worldcoin",
     "rank": 54,
     "stabil": false,
-    "symbol": "ALGO"
+    "symbol": "WLD"
    },
    {
     "meme": false,
-    "name": "Worldcoin",
+    "name": "Algorand",
     "rank": 55,
     "stabil": false,
-    "symbol": "WLD"
+    "symbol": "ALGO"
    },
    {
     "meme": false,
@@ -744,17 +748,17 @@
    },
    {
     "meme": false,
-    "name": "Arbitrum",
+    "name": "Ethereum Classic",
     "rank": 58,
     "stabil": false,
-    "symbol": "ARB"
+    "symbol": "ETC"
    },
    {
     "meme": false,
-    "name": "Ethereum Classic",
+    "name": "Arbitrum",
     "rank": 59,
     "stabil": false,
-    "symbol": "ETC"
+    "symbol": "ARB"
    },
    {
     "meme": false,
@@ -779,10 +783,10 @@
    },
    {
     "meme": false,
-    "name": "Lighter",
+    "name": "Midnight",
     "rank": 63,
     "stabil": false,
-    "symbol": "LIT"
+    "symbol": "NIGHT"
    },
    {
     "meme": false,
@@ -793,24 +797,24 @@
    },
    {
     "meme": false,
-    "name": "Kaspa",
+    "name": "Lighter",
     "rank": 65,
+    "stabil": false,
+    "symbol": "LIT"
+   },
+   {
+    "meme": false,
+    "name": "Kaspa",
+    "rank": 66,
     "stabil": false,
     "symbol": "KAS"
    },
    {
     "meme": false,
     "name": "Pi",
-    "rank": 66,
-    "stabil": false,
-    "symbol": "PI"
-   },
-   {
-    "meme": false,
-    "name": "Midnight",
     "rank": 67,
     "stabil": false,
-    "symbol": "NIGHT"
+    "symbol": "PI"
    },
    {
     "meme": false,
@@ -821,17 +825,17 @@
    },
    {
     "meme": false,
-    "name": "XDC Network",
+    "name": "LayerZero",
     "rank": 69,
     "stabil": false,
-    "symbol": "XDC"
+    "symbol": "ZRO"
    },
    {
     "meme": false,
-    "name": "LayerZero",
+    "name": "XDC Network",
     "rank": 70,
     "stabil": false,
-    "symbol": "ZRO"
+    "symbol": "XDC"
    },
    {
     "meme": false,
@@ -849,17 +853,17 @@
    },
    {
     "meme": false,
-    "name": "TrueUSD",
+    "name": "Injective",
     "rank": 73,
-    "stabil": true,
-    "symbol": "TUSD"
+    "stabil": false,
+    "symbol": "INJ"
    },
    {
     "meme": false,
-    "name": "Injective",
+    "name": "TrueUSD",
     "rank": 74,
-    "stabil": false,
-    "symbol": "INJ"
+    "stabil": true,
+    "symbol": "TUSD"
    },
    {
     "meme": true,
@@ -891,38 +895,38 @@
    },
    {
     "meme": false,
-    "name": "Stacks",
+    "name": "Starknet",
     "rank": 79,
+    "stabil": false,
+    "symbol": "STRK"
+   },
+   {
+    "meme": false,
+    "name": "Dash",
+    "rank": 80,
+    "stabil": false,
+    "symbol": "DASH"
+   },
+   {
+    "meme": false,
+    "name": "Stacks",
+    "rank": 81,
     "stabil": false,
     "symbol": "STX"
    },
    {
     "meme": false,
     "name": "ether.fi",
-    "rank": 80,
+    "rank": 82,
     "stabil": false,
     "symbol": "ETHFI"
    },
    {
     "meme": false,
-    "name": "Dash",
-    "rank": 81,
-    "stabil": false,
-    "symbol": "DASH"
-   },
-   {
-    "meme": false,
-    "name": "Starknet",
-    "rank": 82,
-    "stabil": false,
-    "symbol": "STRK"
-   },
-   {
-    "meme": false,
-    "name": "BitTorrent [New]",
+    "name": "VeChain",
     "rank": 83,
     "stabil": false,
-    "symbol": "BTT"
+    "symbol": "VET"
    },
    {
     "meme": false,
@@ -933,38 +937,38 @@
    },
    {
     "meme": false,
-    "name": "Raydium",
+    "name": "BitTorrent [New]",
     "rank": 85,
+    "stabil": false,
+    "symbol": "BTT"
+   },
+   {
+    "meme": false,
+    "name": "Raydium",
+    "rank": 86,
     "stabil": false,
     "symbol": "RAY"
    },
    {
     "meme": false,
-    "name": "VeChain",
-    "rank": 86,
-    "stabil": false,
-    "symbol": "VET"
-   },
-   {
-    "meme": false,
-    "name": "Nexo",
-    "rank": 87,
-    "stabil": false,
-    "symbol": "NEXO"
-   },
-   {
-    "meme": false,
     "name": "Pyth Network",
-    "rank": 88,
+    "rank": 87,
     "stabil": false,
     "symbol": "PYTH"
    },
    {
     "meme": false,
     "name": "Aptos",
-    "rank": 89,
+    "rank": 88,
     "stabil": false,
     "symbol": "APT"
+   },
+   {
+    "meme": false,
+    "name": "Nexo",
+    "rank": 89,
+    "stabil": false,
+    "symbol": "NEXO"
    },
    {
     "meme": false,
@@ -989,17 +993,17 @@
    },
    {
     "meme": false,
-    "name": "First Digital USD",
+    "name": "Celestia",
     "rank": 93,
-    "stabil": true,
-    "symbol": "FDUSD"
+    "stabil": false,
+    "symbol": "TIA"
    },
    {
     "meme": false,
-    "name": "Celestia",
+    "name": "First Digital USD",
     "rank": 94,
-    "stabil": false,
-    "symbol": "TIA"
+    "stabil": true,
+    "symbol": "FDUSD"
    },
    {
     "meme": false,
@@ -1024,31 +1028,31 @@
    },
    {
     "meme": false,
-    "name": "Monad",
-    "rank": 98,
-    "stabil": false,
-    "symbol": "MON"
-   },
-   {
-    "meme": false,
     "name": "Artificial Superintelligence Alliance",
-    "rank": 99,
+    "rank": 98,
     "stabil": false,
     "symbol": "FET"
    },
    {
     "meme": false,
-    "name": "Stable",
-    "rank": 100,
-    "stabil": true,
-    "symbol": "STABLE"
+    "name": "Monad",
+    "rank": 99,
+    "stabil": false,
+    "symbol": "MON"
    },
    {
     "meme": false,
     "name": "Curve DAO Token",
-    "rank": 101,
+    "rank": 100,
     "stabil": false,
     "symbol": "CRV"
+   },
+   {
+    "meme": false,
+    "name": "Stable",
+    "rank": 101,
+    "stabil": true,
+    "symbol": "STABLE"
    },
    {
     "meme": true,
@@ -1059,38 +1063,38 @@
    },
    {
     "meme": false,
-    "name": "Virtuals Protocol",
-    "rank": 103,
-    "stabil": false,
-    "symbol": "VIRTUAL"
-   },
-   {
-    "meme": false,
     "name": "Terra Classic",
-    "rank": 104,
+    "rank": 103,
     "stabil": false,
     "symbol": "LUNC"
    },
    {
     "meme": false,
-    "name": "Beam",
-    "rank": 105,
-    "stabil": false,
-    "symbol": "BEAM"
-   },
-   {
-    "meme": false,
     "name": "Tezos",
-    "rank": 106,
+    "rank": 104,
     "stabil": false,
     "symbol": "XTZ"
    },
    {
     "meme": false,
     "name": "Falcon Finance",
-    "rank": 107,
+    "rank": 105,
     "stabil": true,
     "symbol": "FF"
+   },
+   {
+    "meme": false,
+    "name": "Virtuals Protocol",
+    "rank": 106,
+    "stabil": false,
+    "symbol": "VIRTUAL"
+   },
+   {
+    "meme": false,
+    "name": "Beam",
+    "rank": 107,
+    "stabil": false,
+    "symbol": "BEAM"
    },
    {
     "meme": false,
@@ -1101,17 +1105,17 @@
    },
    {
     "meme": false,
-    "name": "Kite",
+    "name": "World Liberty Financial",
     "rank": 109,
     "stabil": false,
-    "symbol": "KITE"
+    "symbol": "WLFI"
    },
    {
     "meme": false,
-    "name": "Kaia",
+    "name": "Kite",
     "rank": 110,
     "stabil": false,
-    "symbol": "KAIA"
+    "symbol": "KITE"
    },
    {
     "meme": false,
@@ -1122,45 +1126,45 @@
    },
    {
     "meme": false,
-    "name": "World Liberty Financial",
+    "name": "Kaia",
     "rank": 112,
     "stabil": false,
-    "symbol": "WLFI"
-   },
-   {
-    "meme": false,
-    "name": "Gnosis",
-    "rank": 113,
-    "stabil": false,
-    "symbol": "GNO"
+    "symbol": "KAIA"
    },
    {
     "meme": true,
     "name": "Bonk",
-    "rank": 114,
+    "rank": 113,
     "stabil": false,
     "symbol": "BONK"
    },
    {
     "meme": false,
-    "name": "Conflux",
-    "rank": 115,
+    "name": "Gnosis",
+    "rank": 114,
     "stabil": false,
-    "symbol": "CFX"
+    "symbol": "GNO"
    },
    {
     "meme": false,
     "name": "Pendle",
-    "rank": 116,
+    "rank": 115,
     "stabil": false,
     "symbol": "PENDLE"
    },
    {
     "meme": false,
     "name": "The Graph",
-    "rank": 117,
+    "rank": 116,
     "stabil": false,
     "symbol": "GRT"
+   },
+   {
+    "meme": false,
+    "name": "Conflux",
+    "rank": 117,
+    "stabil": false,
+    "symbol": "CFX"
    },
    {
     "meme": false,
@@ -1192,94 +1196,94 @@
    },
    {
     "meme": false,
-    "name": "THORChain",
-    "rank": 122,
-    "stabil": false,
-    "symbol": "RUNE"
-   },
-   {
-    "meme": false,
     "name": "SOON",
-    "rank": 123,
+    "rank": 122,
     "stabil": false,
     "symbol": "SOON"
    },
    {
     "meme": false,
-    "name": "Telcoin",
+    "name": "THORChain",
+    "rank": 123,
+    "stabil": false,
+    "symbol": "RUNE"
+   },
+   {
+    "meme": false,
+    "name": "Zebec Network",
     "rank": 124,
+    "stabil": false,
+    "symbol": "ZBCN"
+   },
+   {
+    "meme": false,
+    "name": "Telcoin",
+    "rank": 125,
     "stabil": true,
     "symbol": "TEL"
    },
    {
     "meme": false,
     "name": "Cap",
-    "rank": 125,
+    "rank": 126,
     "stabil": false,
     "symbol": "CAP"
    },
    {
     "meme": false,
-    "name": "Vision",
-    "rank": 126,
-    "stabil": false,
-    "symbol": "VSN"
-   },
-   {
-    "meme": false,
-    "name": "Zebec Network",
-    "rank": 127,
-    "stabil": false,
-    "symbol": "ZBCN"
-   },
-   {
-    "meme": false,
-    "name": "Decred",
-    "rank": 128,
-    "stabil": false,
-    "symbol": "DCR"
-   },
-   {
-    "meme": false,
-    "name": "JasmyCoin",
-    "rank": 129,
-    "stabil": false,
-    "symbol": "JASMY"
-   },
-   {
-    "meme": false,
-    "name": "Impossible Cloud Network",
-    "rank": 130,
-    "stabil": false,
-    "symbol": "ICNT"
-   },
-   {
-    "meme": false,
-    "name": "MX Token",
-    "rank": 131,
-    "stabil": false,
-    "symbol": "MX"
-   },
-   {
-    "meme": false,
     "name": "Arweave",
-    "rank": 132,
+    "rank": 127,
     "stabil": false,
     "symbol": "AR"
    },
    {
     "meme": false,
-    "name": "GoМining",
-    "rank": 133,
+    "name": "JasmyCoin",
+    "rank": 128,
     "stabil": false,
-    "symbol": "GOMINING"
+    "symbol": "JASMY"
+   },
+   {
+    "meme": false,
+    "name": "Vision",
+    "rank": 129,
+    "stabil": false,
+    "symbol": "VSN"
+   },
+   {
+    "meme": false,
+    "name": "Decred",
+    "rank": 130,
+    "stabil": false,
+    "symbol": "DCR"
+   },
+   {
+    "meme": false,
+    "name": "Impossible Cloud Network",
+    "rank": 131,
+    "stabil": false,
+    "symbol": "ICNT"
    },
    {
     "meme": false,
     "name": "Ethereum Name Service",
-    "rank": 134,
+    "rank": 132,
     "stabil": false,
     "symbol": "ENS"
+   },
+   {
+    "meme": false,
+    "name": "MX Token",
+    "rank": 133,
+    "stabil": false,
+    "symbol": "MX"
+   },
+   {
+    "meme": false,
+    "name": "GoМining",
+    "rank": 134,
+    "stabil": false,
+    "symbol": "GOMINING"
    },
    {
     "meme": false,
@@ -1290,31 +1294,31 @@
    },
    {
     "meme": false,
-    "name": "IOTA",
-    "rank": 136,
-    "stabil": false,
-    "symbol": "IOTA"
-   },
-   {
-    "meme": false,
     "name": "Predict.fun",
-    "rank": 137,
+    "rank": 136,
     "stabil": false,
     "symbol": "PREDICT"
    },
    {
     "meme": false,
-    "name": "Theta Network",
+    "name": "IOTA",
+    "rank": 137,
+    "stabil": false,
+    "symbol": "IOTA"
+   },
+   {
+    "meme": true,
+    "name": "dogwifhat",
     "rank": 138,
     "stabil": false,
-    "symbol": "THETA"
+    "symbol": "WIF"
    },
    {
     "meme": false,
-    "name": "o1.exchange",
+    "name": "Theta Network",
     "rank": 139,
     "stabil": false,
-    "symbol": "O"
+    "symbol": "THETA"
    },
    {
     "meme": false,
@@ -1324,123 +1328,123 @@
     "symbol": "S"
    },
    {
-    "meme": true,
-    "name": "dogwifhat",
-    "rank": 141,
-    "stabil": false,
-    "symbol": "WIF"
-   },
-   {
     "meme": false,
     "name": "Akash Network",
-    "rank": 142,
+    "rank": 141,
     "stabil": false,
     "symbol": "AKT"
    },
    {
     "meme": false,
-    "name": "FIGHT",
-    "rank": 143,
-    "stabil": false,
-    "symbol": "FIGHT"
-   },
-   {
-    "meme": false,
     "name": "Trust Wallet Token",
-    "rank": 144,
+    "rank": 142,
     "stabil": false,
     "symbol": "TWT"
    },
    {
     "meme": false,
     "name": "Kamino",
-    "rank": 145,
+    "rank": 143,
     "stabil": false,
     "symbol": "KMNO"
    },
    {
     "meme": false,
     "name": "OriginTrail",
-    "rank": 146,
+    "rank": 144,
     "stabil": false,
     "symbol": "TRAC"
    },
    {
     "meme": false,
     "name": "Onyxcoin",
-    "rank": 147,
+    "rank": 145,
     "stabil": false,
     "symbol": "XCN"
    },
    {
     "meme": false,
+    "name": "FIGHT",
+    "rank": 147,
+    "stabil": false,
+    "symbol": "FIGHT"
+   },
+   {
+    "meme": false,
     "name": "Compound",
-    "rank": 148,
+    "rank": 146,
     "stabil": false,
     "symbol": "COMP"
    },
    {
     "meme": false,
-    "name": "Fluid",
-    "rank": 149,
-    "stabil": false,
-    "symbol": "FLUID"
-   },
-   {
-    "meme": false,
-    "name": "Decentraland",
-    "rank": 150,
-    "stabil": false,
-    "symbol": "MANA"
-   },
-   {
-    "meme": false,
-    "name": "Neo",
-    "rank": 151,
-    "stabil": false,
-    "symbol": "NEO"
-   },
-   {
-    "meme": false,
-    "name": "Vaulta",
-    "rank": 152,
-    "stabil": false,
-    "symbol": "A"
-   },
-   {
-    "meme": false,
     "name": "Basic Attention Token",
-    "rank": 153,
+    "rank": 148,
     "stabil": false,
     "symbol": "BAT"
    },
    {
     "meme": false,
     "name": "Pons",
-    "rank": 154,
+    "rank": 149,
     "stabil": false,
     "symbol": "PONS"
    },
    {
     "meme": false,
-    "name": "Axie Infinity",
-    "rank": 155,
+    "name": "Fluid",
+    "rank": 150,
     "stabil": false,
-    "symbol": "AXS"
+    "symbol": "FLUID"
    },
    {
     "meme": false,
-    "name": "Meteora",
-    "rank": 156,
+    "name": "Decentraland",
+    "rank": 151,
     "stabil": false,
-    "symbol": "MET"
+    "symbol": "MANA"
+   },
+   {
+    "meme": false,
+    "name": "Neo",
+    "rank": 152,
+    "stabil": false,
+    "symbol": "NEO"
+   },
+   {
+    "meme": false,
+    "name": "o1.exchange",
+    "rank": 153,
+    "stabil": false,
+    "symbol": "O"
    },
    {
     "meme": true,
     "name": "Useless Coin",
-    "rank": 157,
+    "rank": 154,
     "stabil": false,
     "symbol": "USELESS"
+   },
+   {
+    "meme": false,
+    "name": "Meteora",
+    "rank": 155,
+    "stabil": false,
+    "symbol": "MET"
+   },
+   {
+    "meme": false,
+    "name": "Vaulta",
+    "rank": 156,
+    "stabil": false,
+    "symbol": "A"
+   },
+   {
+    "meme": false,
+    "name": "Axie Infinity",
+    "rank": 157,
+    "stabil": false,
+    "symbol": "AXS"
    },
    {
     "meme": false,
@@ -1458,31 +1462,31 @@
    },
    {
     "meme": false,
-    "name": "GEODNET",
-    "rank": 160,
-    "stabil": false,
-    "symbol": "GEOD"
-   },
-   {
-    "meme": false,
     "name": "The Sandbox",
-    "rank": 161,
+    "rank": 160,
     "stabil": false,
     "symbol": "SAND"
    },
    {
     "meme": false,
-    "name": "Zama",
-    "rank": 162,
+    "name": "GEODNET",
+    "rank": 161,
     "stabil": false,
-    "symbol": "ZAMA"
+    "symbol": "GEOD"
    },
    {
     "meme": false,
     "name": "Jito",
-    "rank": 163,
+    "rank": 162,
     "stabil": false,
     "symbol": "JTO"
+   },
+   {
+    "meme": false,
+    "name": "Zama",
+    "rank": 163,
+    "stabil": false,
+    "symbol": "ZAMA"
    },
    {
     "meme": false,
@@ -1500,24 +1504,24 @@
    },
    {
     "meme": false,
-    "name": "EigenCloud",
-    "rank": 166,
-    "stabil": false,
-    "symbol": "EIGEN"
-   },
-   {
-    "meme": false,
     "name": "AWE",
-    "rank": 167,
+    "rank": 166,
     "stabil": false,
     "symbol": "AWE"
    },
    {
     "meme": false,
-    "name": "MultiversX",
+    "name": "EigenCloud",
+    "rank": 167,
+    "stabil": false,
+    "symbol": "EIGEN"
+   },
+   {
+    "meme": false,
+    "name": "SafePal",
     "rank": 168,
     "stabil": false,
-    "symbol": "EGLD"
+    "symbol": "SFP"
    },
    {
     "meme": false,
@@ -1528,10 +1532,10 @@
    },
    {
     "meme": false,
-    "name": "SafePal",
+    "name": "MultiversX",
     "rank": 170,
     "stabil": false,
-    "symbol": "SFP"
+    "symbol": "EGLD"
    },
    {
     "meme": false,
@@ -1542,80 +1546,80 @@
    },
    {
     "meme": false,
-    "name": "Tagger",
-    "rank": 172,
-    "stabil": false,
-    "symbol": "TAG"
-   },
-   {
-    "meme": false,
     "name": "GMX",
-    "rank": 173,
+    "rank": 172,
     "stabil": false,
     "symbol": "GMX"
    },
    {
     "meme": false,
-    "name": "DeXe",
-    "rank": 174,
-    "stabil": false,
-    "symbol": "DEXE"
-   },
-   {
-    "meme": false,
     "name": "Golem",
-    "rank": 175,
+    "rank": 173,
     "stabil": false,
     "symbol": "GLM"
    },
    {
     "meme": false,
-    "name": "AIOZ Network",
-    "rank": 176,
+    "name": "Tagger",
+    "rank": 174,
     "stabil": false,
-    "symbol": "AIOZ"
+    "symbol": "TAG"
    },
    {
     "meme": false,
     "name": "WEMIX",
-    "rank": 177,
+    "rank": 175,
     "stabil": false,
     "symbol": "WEMIX"
    },
    {
     "meme": false,
-    "name": "Chiliz",
-    "rank": 178,
+    "name": "DeXe",
+    "rank": 176,
     "stabil": false,
-    "symbol": "CHZ"
+    "symbol": "DEXE"
+   },
+   {
+    "meme": false,
+    "name": "AIOZ Network",
+    "rank": 177,
+    "stabil": false,
+    "symbol": "AIOZ"
    },
    {
     "meme": false,
     "name": "ZKsync",
-    "rank": 179,
+    "rank": 178,
     "stabil": false,
     "symbol": "ZK"
    },
    {
     "meme": false,
-    "name": "Numeraire",
-    "rank": 180,
+    "name": "Chiliz",
+    "rank": 179,
     "stabil": false,
-    "symbol": "NMR"
+    "symbol": "CHZ"
    },
    {
     "meme": false,
     "name": "1inch",
-    "rank": 181,
+    "rank": 180,
     "stabil": false,
     "symbol": "1INCH"
    },
    {
     "meme": false,
-    "name": "Prom",
+    "name": "Numeraire",
+    "rank": 181,
+    "stabil": false,
+    "symbol": "NMR"
+   },
+   {
+    "meme": false,
+    "name": "Initia",
     "rank": 182,
     "stabil": false,
-    "symbol": "PROM"
+    "symbol": "INIT"
    },
    {
     "meme": false,
@@ -1625,46 +1629,46 @@
     "symbol": "CKB"
    },
    {
+    "meme": false,
+    "name": "Prom",
+    "rank": 184,
+    "stabil": false,
+    "symbol": "PROM"
+   },
+   {
+    "meme": true,
+    "name": "SKYAI",
+    "rank": 185,
+    "stabil": false,
+    "symbol": "SKYAI"
+   },
+   {
     "meme": true,
     "name": "Fartcoin",
-    "rank": 184,
+    "rank": 186,
     "stabil": false,
     "symbol": "FARTCOIN"
    },
    {
     "meme": false,
     "name": "edgeX",
-    "rank": 185,
+    "rank": 187,
     "stabil": false,
     "symbol": "EDGE"
    },
    {
     "meme": false,
     "name": "DeepBook Protocol",
-    "rank": 186,
+    "rank": 188,
     "stabil": false,
     "symbol": "DEEP"
    },
    {
-    "meme": true,
-    "name": "Dog (Bitcoin)",
-    "rank": 187,
-    "stabil": false,
-    "symbol": "DOG"
-   },
-   {
     "meme": false,
     "name": "Reserve Rights",
-    "rank": 188,
-    "stabil": false,
-    "symbol": "RSR"
-   },
-   {
-    "meme": false,
-    "name": "Qtum",
     "rank": 189,
     "stabil": false,
-    "symbol": "QTUM"
+    "symbol": "RSR"
    },
    {
     "meme": false,
@@ -1682,45 +1686,45 @@
    },
    {
     "meme": false,
-    "name": "Horizen",
+    "name": "Qtum",
     "rank": 192,
+    "stabil": false,
+    "symbol": "QTUM"
+   },
+   {
+    "meme": false,
+    "name": "Horizen",
+    "rank": 193,
     "stabil": false,
     "symbol": "ZEN"
    },
    {
+    "meme": true,
+    "name": "Dog (Bitcoin)",
+    "rank": 194,
+    "stabil": false,
+    "symbol": "DOG"
+   },
+   {
     "meme": false,
     "name": "WINkLink",
-    "rank": 193,
+    "rank": 195,
     "stabil": false,
     "symbol": "WIN"
    },
    {
     "meme": false,
-    "name": "Initia",
-    "rank": 194,
-    "stabil": false,
-    "symbol": "INIT"
-   },
-   {
-    "meme": false,
     "name": "Plume",
-    "rank": 195,
+    "rank": 196,
     "stabil": false,
     "symbol": "PLUME"
    },
    {
     "meme": false,
     "name": "Gas",
-    "rank": 196,
-    "stabil": false,
-    "symbol": "GAS"
-   },
-   {
-    "meme": false,
-    "name": "0x Protocol",
     "rank": 197,
     "stabil": false,
-    "symbol": "ZRX"
+    "symbol": "GAS"
    },
    {
     "meme": false,
@@ -1731,22 +1735,22 @@
    },
    {
     "meme": false,
-    "name": "Aethir",
+    "name": "0x Protocol",
     "rank": 199,
     "stabil": false,
-    "symbol": "ATH"
+    "symbol": "ZRX"
    },
    {
     "meme": false,
-    "name": "CoW Protocol",
+    "name": "Aethir",
     "rank": 200,
     "stabil": false,
-    "symbol": "COW"
+    "symbol": "ATH"
    }
   ],
   "n": 200,
   "sumber": "CoinMarketCap",
-  "ts": "2026-12-19T00:26:40+00:00"
+  "ts": "2026-12-19T12:00:37+00:00"
  },
  "riwayat": [
   {
@@ -1806,7 +1810,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-19T06:07:11+00:00"
+  "ts": "2026-12-19T12:00:37+00:00"
  },
  "siklus": {
   "btc": {
@@ -1839,7 +1843,7 @@
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-19T06:07:11+00:00"
+  "ts": "2026-12-19T12:00:37+00:00"
  },
  "stage2": {}
 }
