@@ -168,6 +168,10 @@
     [
      "2026-12-21T22:33:08+00:00",
      97.53
+    ],
+    [
+     "2026-12-22T03:52:13+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -339,6 +343,15 @@
     "nada": "muted",
     "nilai": "bukan sinyal",
     "ts": "2026-12-21T03:32:36+00:00"
+   },
+   {
+    "detail": "koin pantauan hari ini · kandidat jual dulu",
+    "ikon": "👀",
+    "jenis": "pantau",
+    "judul": "Pantau ONDO",
+    "nada": "muted",
+    "nilai": "bukan sinyal",
+    "ts": "2026-12-22T03:52:13+00:00"
    }
   ],
   "tahan": {
@@ -359,34 +372,34 @@
   "model_aktif": true,
   "nama": "LEMAH",
   "nilai": {
-   "alt_r30": -10.4,
-   "alt_rs": 10.8,
-   "btc_r30": -21.2,
-   "d_lebar50": 6.2,
-   "lebar50": 11.5,
-   "n_koin": 113.0,
-   "s2": 1.8,
-   "s4": 90.0
+   "alt_r30": -13.4,
+   "alt_rs": 11.8,
+   "btc_r30": -25.2,
+   "d_lebar50": 5.5,
+   "lebar50": 10.9,
+   "n_koin": 110.0,
+   "s2": 1.9,
+   "s4": 89.7
   },
   "skor": -3,
-  "ts": "2026-12-21T22:33:08+00:00"
+  "ts": "2026-12-22T03:52:13+00:00"
  },
- "last_summary": "2026-12-21",
+ "last_summary": "2026-12-22",
  "pasar": {
-  "harga": 45005.0,
-  "ma": 59671.9478,
+  "harga": 45880.3,
+  "ma": 59005.8182,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-21T22:33:08+00:00"
+  "ts": "2026-12-22T03:52:13+00:00"
  },
  "pilihan": {
   "aturan": "S2",
-  "base": "ZAMA",
-  "harga": 0.03278,
+  "base": "ONDO",
+  "harga": 0.151,
   "sisi": "short",
-  "symbol": "ZAMAUSDT",
-  "tanggal": "2026-12-21",
-  "ts": "2026-12-21T03:32:36+00:00"
+  "symbol": "ONDOUSDT",
+  "tanggal": "2026-12-22",
+  "ts": "2026-12-22T03:52:13+00:00"
  },
  "pilihan_riwayat": {
   "COMPUSDT": "2026-12-10",
@@ -400,6 +413,7 @@
   "LINKUSDT": "2026-12-19",
   "LUNCUSDT": "2026-12-09",
   "NMRUSDT": "2026-12-17",
+  "ONDOUSDT": "2026-12-22",
   "POLUSDT": "2026-12-13",
   "SYRUPUSDT": "2026-12-14",
   "ZAMAUSDT": "2026-12-21"
@@ -1869,7 +1883,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-21T22:33:08+00:00"
+  "ts": "2026-12-22T03:52:13+00:00"
  },
  "siklus": {
   "btc": {
@@ -1878,10 +1892,8 @@
    "teks": "awal tren turun"
   },
   "jebol_puncak": [
-   "TRX",
    "ZEC",
    "NEAR",
-   "UNI",
    "JUP",
    "INJ",
    "STX",
@@ -1892,7 +1904,7 @@
    "1": 3,
    "2": 2,
    "3": 6,
-   "4": 99
+   "4": 96
   },
   "persen_naik": 2,
   "persen_turun": 90,
@@ -1902,7 +1914,7 @@
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-21T22:33:08+00:00"
+  "ts": "2026-12-22T03:52:13+00:00"
  },
  "stage2": {}
 }
