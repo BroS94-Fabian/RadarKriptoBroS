@@ -208,6 +208,10 @@
     [
      "2026-12-23T15:44:35+00:00",
      97.53
+    ],
+    [
+     "2026-12-23T21:16:35+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -415,11 +419,21 @@
     "nada": "muted",
     "nilai": "bukan sinyal",
     "ts": "2026-12-23T04:22:48+00:00"
+   },
+   {
+    "detail": "Beli · pasar BTC sedang tren turun",
+    "ikon": "⏸",
+    "jenis": "tahan",
+    "judul": "Ditahan SENT",
+    "nada": "crit",
+    "nilai": "dilewati",
+    "ts": "2026-12-23T21:16:35+00:00"
    }
   ],
   "tahan": {
    "GRASS-USDT|radar|2026-12-23": "2026-12-23",
-   "SENTUSDT|radar|2026-12-23": "2026-12-23"
+   "SENTUSDT|radar|2026-12-23": "2026-12-23",
+   "SENTUSDT|radar|2026-12-24": "2026-12-24"
   }
  },
  "kondisi_pasar": {
@@ -435,25 +449,25 @@
   "model_aktif": true,
   "nama": "LEMAH",
   "nilai": {
-   "alt_r30": -11.4,
-   "alt_rs": 10.2,
+   "alt_r30": -11.8,
+   "alt_rs": 9.8,
    "btc_r30": -21.6,
-   "d_lebar50": 6.7,
-   "lebar50": 11.8,
-   "n_koin": 119.0,
-   "s2": 1.7,
-   "s4": 90.5
+   "d_lebar50": 7.0,
+   "lebar50": 12.3,
+   "n_koin": 114.0,
+   "s2": 1.8,
+   "s4": 90.1
   },
   "skor": -3,
-  "ts": "2026-12-23T15:44:35+00:00"
+  "ts": "2026-12-23T21:16:35+00:00"
  },
  "last_summary": "2026-12-23",
  "pasar": {
-  "harga": 46406.2,
+  "harga": 46936.2,
   "ma": 58430.1736,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-23T15:44:35+00:00"
+  "ts": "2026-12-23T21:16:35+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -1947,7 +1961,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-23T15:44:35+00:00"
+  "ts": "2026-12-23T21:16:35+00:00"
  },
  "siklus": {
   "btc": {
@@ -1961,23 +1975,22 @@
    "JUP",
    "INJ",
    "STX",
-   "RUNE",
    "ZAMA"
   ],
   "jumlah": {
    "1": 2,
    "2": 2,
    "3": 7,
-   "4": 105
+   "4": 100
   },
   "persen_naik": 2,
-  "persen_turun": 91,
+  "persen_turun": 90,
   "siap_tembus": [
    "ALGO",
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-23T15:44:35+00:00"
+  "ts": "2026-12-23T21:16:35+00:00"
  },
  "stage2": {}
 }
