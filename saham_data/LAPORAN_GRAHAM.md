@@ -1,4 +1,4 @@
-# Rumus Graham untuk S&P 500 — 25 Des 2026 08:43 WIB
+# Rumus Graham untuk S&P 500 — 26 Des 2026 08:41 WIB
 
 `V = EPS × (8,5 + 2g) × 4,4 / Y` · Y = 6.23% (perkiraan: yield obligasi AS 10 tahun (^TNX) + 1,2% (FRED tidak bisa diakses), 2026-12-24) · g = pertumbuhan EPS 3–4 tahun, dibatasi 0–15% (bawaan 5% bila tidak bisa dihitung).
 
