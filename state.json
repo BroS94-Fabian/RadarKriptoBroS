@@ -312,6 +312,10 @@
     [
      "2026-12-27T23:45:09+00:00",
      97.53
+    ],
+    [
+     "2026-12-28T04:14:26+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -564,14 +568,34 @@
     "nada": "muted",
     "nilai": "bukan sinyal",
     "ts": "2026-12-27T03:49:52+00:00"
+   },
+   {
+    "detail": "Beli · pasar BTC sedang tren turun",
+    "ikon": "⏸",
+    "jenis": "tahan",
+    "judul": "Ditahan ETHFI",
+    "nada": "crit",
+    "nilai": "dilewati",
+    "ts": "2026-12-28T04:14:26+00:00"
+   },
+   {
+    "detail": "koin pantauan hari ini · kandidat jual dulu",
+    "ikon": "👀",
+    "jenis": "pantau",
+    "judul": "Pantau GRT",
+    "nada": "muted",
+    "nilai": "bukan sinyal",
+    "ts": "2026-12-28T04:14:26+00:00"
    }
   ],
-  "tahan": {}
+  "tahan": {
+   "ETHFIUSDT|radar|2026-12-28": "2026-12-28"
+  }
  },
  "kondisi_pasar": {
-  "kode": "turun",
+  "kode": "bear",
   "komponen": {
-   "alt_rs": 1,
+   "alt_rs": 0,
    "btc_ma200": -1,
    "btc_ma50": -1,
    "lebar50": -1,
@@ -579,36 +603,36 @@
    "momentum": 0
   },
   "model_aktif": true,
-  "nama": "LEMAH",
+  "nama": "SANGAT LEMAH",
   "nilai": {
-   "alt_r30": -13.2,
-   "alt_rs": 5.3,
-   "btc_r30": -18.5,
-   "d_lebar50": 14.0,
-   "lebar50": 22.4,
+   "alt_r30": -15.5,
+   "alt_rs": 2.3,
+   "btc_r30": -17.8,
+   "d_lebar50": 12.1,
+   "lebar50": 21.5,
    "n_koin": 107.0,
    "s2": 2.9,
-   "s4": 77.9
+   "s4": 71.2
   },
-  "skor": -3,
-  "ts": "2026-12-27T23:45:09+00:00"
+  "skor": -4,
+  "ts": "2026-12-28T04:14:26+00:00"
  },
- "last_summary": "2026-12-27",
+ "last_summary": "2026-12-28",
  "pasar": {
-  "harga": 49161.7,
-  "ma": 56143.04640000001,
+  "harga": 48439.7,
+  "ma": 55611.338599999995,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-27T23:45:09+00:00"
+  "ts": "2026-12-28T04:14:26+00:00"
  },
  "pilihan": {
   "aturan": "S2",
-  "base": "VET",
-  "harga": 0.004257,
+  "base": "GRT",
+  "harga": 0.0133,
   "sisi": "short",
-  "symbol": "VETUSDT",
-  "tanggal": "2026-12-27",
-  "ts": "2026-12-27T03:49:52+00:00"
+  "symbol": "GRTUSDT",
+  "tanggal": "2026-12-28",
+  "ts": "2026-12-28T04:14:26+00:00"
  },
  "pilihan_riwayat": {
   "AWEUSDT": "2026-12-23",
@@ -616,6 +640,7 @@
   "ETHUSDT": "2026-12-16",
   "GASUSDT": "2026-12-15",
   "GENIUSUSDT": "2026-12-18",
+  "GRTUSDT": "2026-12-28",
   "KITEUSDT": "2026-12-26",
   "LINKUSDT": "2026-12-19",
   "NMRUSDT": "2026-12-17",
@@ -2092,7 +2117,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-27T23:45:09+00:00"
+  "ts": "2026-12-28T04:14:26+00:00"
  },
  "siklus": {
   "btc": {
@@ -2106,19 +2131,19 @@
    "ZAMA"
   ],
   "jumlah": {
-   "1": 7,
+   "1": 12,
    "2": 3,
-   "3": 13,
-   "4": 81
+   "3": 15,
+   "4": 74
   },
   "persen_naik": 3,
-  "persen_turun": 78,
+  "persen_turun": 71,
   "siap_tembus": [
    "ALGO",
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-27T23:45:09+00:00"
+  "ts": "2026-12-28T04:14:26+00:00"
  },
  "stage2": {}
 }
