@@ -609,25 +609,25 @@
   "model_aktif": true,
   "nama": "SANGAT LEMAH",
   "nilai": {
-   "alt_r30": -15.6,
-   "alt_rs": 2.2,
+   "alt_r30": -15.9,
+   "alt_rs": 1.9,
    "btc_r30": -17.8,
-   "d_lebar50": 12.0,
-   "lebar50": 21.3,
-   "n_koin": 108.0,
-   "s2": 2.9,
-   "s4": 70.5
+   "d_lebar50": 11.9,
+   "lebar50": 21.1,
+   "n_koin": 109.0,
+   "s2": 2.8,
+   "s4": 70.8
   },
   "skor": -4,
-  "ts": "2026-12-28T06:07:27+00:00"
+  "ts": "2026-12-28T06:57:21+00:00"
  },
  "last_summary": "2026-12-28",
  "pasar": {
-  "harga": 48401.2,
+  "harga": 48405.2,
   "ma": 55611.338599999995,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-28T06:07:27+00:00"
+  "ts": "2026-12-28T06:57:21+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -2121,7 +2121,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-28T06:07:27+00:00"
+  "ts": "2026-12-28T06:57:21+00:00"
  },
  "siklus": {
   "btc": {
@@ -2138,16 +2138,16 @@
    "1": 13,
    "2": 3,
    "3": 15,
-   "4": 74
+   "4": 75
   },
   "persen_naik": 3,
-  "persen_turun": 70,
+  "persen_turun": 71,
   "siap_tembus": [
    "ALGO",
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-28T06:07:27+00:00"
+  "ts": "2026-12-28T06:57:21+00:00"
  },
  "stage2": {}
 }
