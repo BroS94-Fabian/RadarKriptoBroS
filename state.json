@@ -332,6 +332,10 @@
     [
      "2026-12-29T01:47:10+00:00",
      97.53
+    ],
+    [
+     "2026-12-29T05:32:49+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -620,9 +624,19 @@
     "nada": "muted",
     "nilai": "bukan sinyal",
     "ts": "2026-12-29T01:47:10+00:00"
+   },
+   {
+    "detail": "Beli · pasar BTC sedang tren turun",
+    "ikon": "⏸",
+    "jenis": "tahan",
+    "judul": "Ditahan DCR",
+    "nada": "crit",
+    "nilai": "dilewati",
+    "ts": "2026-12-29T05:32:49+00:00"
    }
   ],
   "tahan": {
+   "DCRUSDT|radar|2026-12-29": "2026-12-29",
    "ETHFIUSDT|radar|2026-12-28": "2026-12-28",
    "PENGUUSDT|radar|2026-12-29": "2026-12-29"
   }
@@ -643,22 +657,22 @@
    "alt_r30": -13.4,
    "alt_rs": 4.0,
    "btc_r30": -17.4,
-   "d_lebar50": 9.8,
-   "lebar50": 20.5,
-   "n_koin": 122.0,
-   "s2": 2.5,
-   "s4": 68.9
+   "d_lebar50": 10.0,
+   "lebar50": 20.8,
+   "n_koin": 120.0,
+   "s2": 2.6,
+   "s4": 68.4
   },
   "skor": -4,
-  "ts": "2026-12-29T01:47:10+00:00"
+  "ts": "2026-12-29T05:32:49+00:00"
  },
  "last_summary": "2026-12-29",
  "pasar": {
-  "harga": 49040.7,
+  "harga": 49245.0,
   "ma": 55094.796800000004,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-29T01:47:10+00:00"
+  "ts": "2026-12-29T05:32:49+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -2152,7 +2166,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-29T01:47:10+00:00"
+  "ts": "2026-12-29T05:32:49+00:00"
  },
  "siklus": {
   "btc": {
@@ -2169,17 +2183,17 @@
    "1": 19,
    "2": 3,
    "3": 15,
-   "4": 82
+   "4": 80
   },
   "persen_naik": 3,
-  "persen_turun": 69,
+  "persen_turun": 68,
   "siap_tembus": [
    "ALGO",
    "HOME",
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-29T01:47:10+00:00"
+  "ts": "2026-12-29T05:32:49+00:00"
  },
  "stage2": {}
 }
