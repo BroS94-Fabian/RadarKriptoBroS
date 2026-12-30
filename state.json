@@ -383,24 +383,6 @@
     "detail": "Beli · pasar BTC sedang tren turun",
     "ikon": "⏸",
     "jenis": "tahan",
-    "judul": "Ditahan SUPER",
-    "nada": "crit",
-    "nilai": "dilewati",
-    "ts": "2026-12-16T06:29:48+00:00"
-   },
-   {
-    "detail": "koin pantauan hari ini · kandidat jual dulu",
-    "ikon": "👀",
-    "jenis": "pantau",
-    "judul": "Pantau ETH",
-    "nada": "muted",
-    "nilai": "bukan sinyal",
-    "ts": "2026-12-16T06:29:48+00:00"
-   },
-   {
-    "detail": "Beli · pasar BTC sedang tren turun",
-    "ikon": "⏸",
-    "jenis": "tahan",
     "judul": "Ditahan IMX",
     "nada": "crit",
     "nilai": "dilewati",
@@ -681,15 +663,15 @@
    "s4": 66.1
   },
   "skor": -3,
-  "ts": "2026-12-30T06:05:44+00:00"
+  "ts": "2026-12-30T06:50:07+00:00"
  },
  "last_summary": "2026-12-30",
  "pasar": {
-  "harga": 48802.1,
+  "harga": 48656.9,
   "ma": 54548.9282,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-30T06:05:44+00:00"
+  "ts": "2026-12-30T06:50:07+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -2183,7 +2165,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-30T06:05:44+00:00"
+  "ts": "2026-12-30T06:50:07+00:00"
  },
  "siklus": {
   "btc": {
@@ -2210,7 +2192,7 @@
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-30T06:05:44+00:00"
+  "ts": "2026-12-30T06:50:07+00:00"
  },
  "stage2": {}
 }
