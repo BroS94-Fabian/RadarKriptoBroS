@@ -1,10 +1,10 @@
 {
  "versi": 2,
- "dibuat": "2026-12-01T04:24:56+00:00",
- "dibuat_wib": "1 Des 2026 11:24 WIB",
- "data": "2020-09-17 s/d 2026-10-31",
+ "dibuat": "2027-01-01T10:02:14+00:00",
+ "dibuat_wib": "1 Jan 2027 17:02 WIB",
+ "data": "2020-09-17 s/d 2026-12-01",
  "pakai": true,
- "putusan": "di luar sampel 2023-01-01 s/d 2026-10-31: BARU +169.4% (maks turun -21.6%, Sharpe 1.05) vs LAMA +112.8% (maks turun -25.4%, Sharpe 0.72)",
+ "putusan": "di luar sampel 2023-01-01 s/d 2026-12-01: BARU +147.9% (maks turun -22.1%, Sharpe 0.94) vs LAMA +94.2% (maks turun -26.1%, Sharpe 0.64)",
  "ambang": {
   "lebar_atas": 60.0,
   "lebar_bawah": 40.0,
@@ -14,8 +14,8 @@
  },
  "beli": {
   "rezim": "naik",
-  "skor_maks": 4,
-  "teks": "BTC tren naik & skor pasar ≤ +4"
+  "skor_maks": 3,
+  "teks": "BTC tren naik & skor pasar ≤ +3"
  },
  "jual": {
   "rezim_bukan": "naik",
@@ -28,72 +28,72 @@
    "sisi": "long",
    "nama": "🟢 Sinyal radar (skor ≥55)",
    "live": true,
-   "n": 245,
-   "bulan": 40,
-   "menang": 73.9,
-   "rata": 2.36,
+   "n": 210,
+   "bulan": 38,
+   "menang": 75.2,
+   "rata": 2.6,
    "median": 2.08,
-   "t": 1.58
+   "t": 1.56
   },
   "awal_stage2": {
    "aktif": true,
    "sisi": "long",
    "nama": "🟩 Awal Stage 2",
    "live": true,
-   "n": 426,
-   "bulan": 45,
-   "menang": 79.8,
-   "rata": 1.64,
-   "median": 2.08,
-   "t": 2.58
+   "n": 244,
+   "bulan": 43,
+   "menang": 82.4,
+   "rata": 2.22,
+   "median": 7.07,
+   "t": 3.34
   },
   "tembus_dasar": {
    "aktif": false,
    "sisi": "long",
    "nama": "Tembus atap dasar + volume",
    "live": false,
-   "n": 204,
-   "bulan": 26,
-   "menang": 77.9,
-   "rata": 1.61,
+   "n": 130,
+   "bulan": 22,
+   "menang": 79.2,
+   "rata": 2.01,
    "median": 2.08,
-   "t": 2.58
+   "t": 2.56
   },
   "pullback_fib": {
    "aktif": false,
    "sisi": "long",
    "nama": "Pullback Stage 2 ke Fibonacci",
    "live": false,
-   "n": 447,
-   "bulan": 43,
-   "menang": 70.0,
-   "rata": -0.03,
+   "n": 308,
+   "bulan": 38,
+   "menang": 75.6,
+   "rata": 0.52,
    "median": 2.08,
-   "t": -0.03
+   "t": 0.48
   },
   "pantul_fib": {
    "aktif": true,
    "sisi": "short",
    "nama": "🔻 Pantulan Stage 4 ke Fibonacci",
    "live": true,
-   "n": 227,
-   "bulan": 36,
-   "menang": 86.8,
-   "rata": 2.63,
+   "n": 228,
+   "bulan": 38,
+   "menang": 85.5,
+   "rata": 2.43,
    "median": 1.91,
-   "t": 3.4
+   "t": 2.59
   },
   "awal_stage4": {
    "aktif": false,
    "sisi": "short",
    "nama": "Awal Stage 4",
    "live": false,
-   "n": 1144,
-   "bulan": 54,
-   "menang": 74.0,
-   "rata": 0.03,
-   "median": 2.0,
-   "t": 0.05
+   "n": 1250,
+   "bulan": 56,
+   "menang": 75.6,
+   "rata": 0.4,
+   "median": 2.03,
+   "t": 0.66
   },
   "jebol_puncak": {
    "aktif": false,
@@ -101,7 +101,7 @@
    "nama": "Jebol lantai puncak + volume",
    "live": false,
    "n": 60,
-   "bulan": 18,
+   "bulan": 19,
    "menang": 73.3,
    "rata": -0.75,
    "median": 1.88,
@@ -112,54 +112,56 @@
    "sisi": "short",
    "nama": "🔴 Sinyal radar turun",
    "live": false,
-   "n": 68,
-   "bulan": 34,
-   "menang": 61.8,
-   "rata": -2.06,
+   "n": 67,
+   "bulan": 33,
+   "menang": 61.2,
+   "rata": -2.26,
    "median": 1.91,
-   "t": -1.84
+   "t": -2.11
   }
  },
  "oos": {
   "dari": "2023-01-01",
-  "sampai": "2026-10-31",
+  "sampai": "2026-12-01",
   "baru": {
-   "total": 169.4,
-   "total_min": 107.8,
-   "total_maks": 236.8,
-   "cagr": 28.8,
-   "maxdd": -21.6,
-   "sharpe": 1.05,
+   "total": 147.9,
+   "total_min": 96.1,
+   "total_maks": 210.3,
+   "cagr": 25.5,
+   "maxdd": -22.1,
+   "sharpe": 0.94,
    "per_tahun": {
-    "2023": 26.9,
-    "2024": 39.0,
-    "2025": 14.2,
-    "2026": 31.1
+    "2023": 24.4,
+    "2024": 40.8,
+    "2025": 14.4,
+    "2026": 20.9,
+    "2027": 0.0
    },
-   "transaksi": 424,
-   "menang": 75.8,
-   "rata": 1.32,
-   "terisi": 78.0,
-   "kandidat": 758
+   "transaksi": 421,
+   "menang": 75.7,
+   "rata": 1.21,
+   "terisi": 76.0,
+   "kandidat": 754
   },
   "lama": {
-   "total": 112.8,
-   "total_min": 63.7,
-   "total_maks": 178.8,
-   "cagr": 21.3,
-   "maxdd": -25.4,
-   "sharpe": 0.72,
+   "total": 94.2,
+   "total_min": 46.0,
+   "total_maks": 149.2,
+   "cagr": 18.0,
+   "maxdd": -26.1,
+   "sharpe": 0.64,
    "per_tahun": {
-    "2023": 26.9,
-    "2024": 22.1,
-    "2025": 9.2,
-    "2026": 27.6
+    "2023": 22.1,
+    "2024": 20.8,
+    "2025": 10.1,
+    "2026": 19.9,
+    "2027": 0.0
    },
-   "transaksi": 525,
-   "menang": 73.9,
-   "rata": 0.86,
-   "terisi": 81.0,
-   "kandidat": 998
+   "transaksi": 529,
+   "menang": 73.7,
+   "rata": 0.76,
+   "terisi": 80.0,
+   "kandidat": 1007
   }
  }
 }
