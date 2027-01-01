@@ -400,6 +400,10 @@
     [
      "2027-01-01T04:55:30+00:00",
      97.53
+    ],
+    [
+     "2027-01-01T07:15:05+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -419,15 +423,6 @@
    ]
   },
   "feed": [
-   {
-    "detail": "Beli · awal Stage 2 · pasar BTC tidak sedang tren naik",
-    "ikon": "⏸",
-    "jenis": "tahan",
-    "judul": "Ditahan INIT",
-    "nada": "crit",
-    "nilai": "dilewati",
-    "ts": "2026-12-18T05:37:22+00:00"
-   },
    {
     "detail": "Beli · awal Stage 2 · pasar BTC tidak sedang tren naik",
     "ikon": "⏸",
@@ -705,25 +700,25 @@
   "model_aktif": true,
   "nama": "SANGAT LEMAH",
   "nilai": {
-   "alt_r30": -15.6,
-   "alt_rs": 1.6,
+   "alt_r30": -15.5,
+   "alt_rs": 1.8,
    "btc_r30": -17.3,
-   "d_lebar50": 12.7,
-   "lebar50": 23.8,
-   "n_koin": 126.0,
-   "s2": 2.4,
-   "s4": 67.5
+   "d_lebar50": 13.2,
+   "lebar50": 24.8,
+   "n_koin": 121.0,
+   "s2": 2.5,
+   "s4": 66.1
   },
   "skor": -4,
-  "ts": "2027-01-01T04:55:30+00:00"
+  "ts": "2027-01-01T07:15:05+00:00"
  },
  "last_summary": "2027-01-01",
  "pasar": {
-  "harga": 49158.8,
+  "harga": 49369.3,
   "ma": 53580.361800000006,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2027-01-01T04:55:30+00:00"
+  "ts": "2027-01-01T07:15:05+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -2217,7 +2212,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2027-01-01T04:55:30+00:00"
+  "ts": "2027-01-01T07:15:05+00:00"
  },
  "siklus": {
   "btc": {
@@ -2233,10 +2228,10 @@
    "1": 22,
    "2": 3,
    "3": 15,
-   "4": 83
+   "4": 78
   },
-  "persen_naik": 2,
-  "persen_turun": 67,
+  "persen_naik": 3,
+  "persen_turun": 66,
   "siap_tembus": [
    "CC",
    "QNT",
@@ -2245,7 +2240,7 @@
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2027-01-01T04:55:30+00:00"
+  "ts": "2027-01-01T07:15:05+00:00"
  },
  "stage2": {}
 }
