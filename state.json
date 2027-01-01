@@ -392,6 +392,10 @@
     [
      "2026-12-31T18:38:50+00:00",
      97.53
+    ],
+    [
+     "2027-01-01T00:22:42+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -697,25 +701,25 @@
   "model_aktif": true,
   "nama": "SANGAT LEMAH",
   "nilai": {
-   "alt_r30": -14.5,
+   "alt_r30": -15.7,
    "alt_rs": 1.6,
-   "btc_r30": -16.1,
-   "d_lebar50": 12.1,
-   "lebar50": 24.2,
-   "n_koin": 132.0,
+   "btc_r30": -17.3,
+   "d_lebar50": 13.0,
+   "lebar50": 23.7,
+   "n_koin": 131.0,
    "s2": 2.3,
-   "s4": 67.4
+   "s4": 68.0
   },
   "skor": -4,
-  "ts": "2026-12-31T18:38:50+00:00"
+  "ts": "2027-01-01T00:22:42+00:00"
  },
  "last_summary": "2026-12-31",
  "pasar": {
-  "harga": 49101.2,
-  "ma": 54073.0066,
+  "harga": 49417.8,
+  "ma": 53580.361800000006,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2026-12-31T18:38:50+00:00"
+  "ts": "2027-01-01T00:22:42+00:00"
  },
  "pilihan": {
   "aturan": "S2",
@@ -2207,11 +2211,9 @@
   }
  },
  "short_kandidat": {
-  "kandidat": [
-   "RED"
-  ],
+  "kandidat": [],
   "sinyal": [],
-  "ts": "2026-12-31T18:38:50+00:00"
+  "ts": "2027-01-01T00:22:42+00:00"
  },
  "siklus": {
   "btc": {
@@ -2220,26 +2222,27 @@
    "teks": "tren turun berjalan"
   },
   "jebol_puncak": [
-   "ZEC",
    "NEAR",
    "ZAMA"
   ],
   "jumlah": {
-   "1": 24,
+   "1": 23,
    "2": 3,
    "3": 15,
    "4": 87
   },
   "persen_naik": 2,
-  "persen_turun": 67,
+  "persen_turun": 68,
   "siap_tembus": [
+   "CC",
+   "QNT",
    "ALGO",
    "COW",
    "CKB",
    "SOMI"
   ],
   "tembus_dasar": [],
-  "ts": "2026-12-31T18:38:50+00:00"
+  "ts": "2027-01-01T00:22:42+00:00"
  },
  "stage2": {}
 }
