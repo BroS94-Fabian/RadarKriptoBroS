@@ -416,6 +416,10 @@
     [
      "2027-01-01T22:41:26+00:00",
      97.53
+    ],
+    [
+     "2027-01-02T03:23:07+00:00",
+     97.53
     ]
    ],
    "lewati": [],
@@ -677,11 +681,30 @@
     "nada": "muted",
     "nilai": "bukan sinyal",
     "ts": "2027-01-01T04:55:30+00:00"
+   },
+   {
+    "detail": "Beli · awal Stage 2 · pasar BTC tidak sedang tren naik",
+    "ikon": "⏸",
+    "jenis": "tahan",
+    "judul": "Ditahan STRK",
+    "nada": "crit",
+    "nilai": "dilewati",
+    "ts": "2027-01-02T03:23:07+00:00"
+   },
+   {
+    "detail": "koin pantauan hari ini · kandidat jual dulu",
+    "ikon": "👀",
+    "jenis": "pantau",
+    "judul": "Pantau ZK",
+    "nada": "muted",
+    "nilai": "bukan sinyal",
+    "ts": "2027-01-02T03:23:07+00:00"
    }
   ],
   "tahan": {
    "PENGUUSDT|radar|2026-12-30": "2026-12-30",
    "PENGUUSDT|radar|2026-12-31": "2026-12-31",
+   "STRKUSDT|stage2|2027-01-02": "2027-01-02",
    "STXUSDT|radar|2026-12-31": "2026-12-31",
    "STXUSDT|radar|2027-01-01": "2027-01-01",
    "ZRXUSDT|radar|2026-12-30": "2026-12-30",
@@ -701,34 +724,34 @@
   "model_aktif": true,
   "nama": "SANGAT LEMAH",
   "nilai": {
-   "alt_r30": -15.9,
-   "alt_rs": 1.4,
-   "btc_r30": -17.3,
-   "d_lebar50": 12.2,
-   "lebar50": 24.3,
-   "n_koin": 115.0,
-   "s2": 2.7,
-   "s4": 66.1
+   "alt_r30": -15.7,
+   "alt_rs": 3.9,
+   "btc_r30": -19.6,
+   "d_lebar50": 9.0,
+   "lebar50": 21.3,
+   "n_koin": 122.0,
+   "s2": 3.4,
+   "s4": 66.4
   },
   "skor": -4,
-  "ts": "2027-01-01T22:41:26+00:00"
+  "ts": "2027-01-02T03:23:07+00:00"
  },
- "last_summary": "2027-01-01",
+ "last_summary": "2027-01-02",
  "pasar": {
-  "harga": 47743.7,
-  "ma": 53580.361800000006,
+  "harga": 47244.2,
+  "ma": 53098.782,
   "rezim": "turun",
   "teks": "BTC di bawah MA50 & MA50 menurun",
-  "ts": "2027-01-01T22:41:26+00:00"
+  "ts": "2027-01-02T03:23:07+00:00"
  },
  "pilihan": {
   "aturan": "S2",
-  "base": "FLR",
-  "harga": 0.003654,
+  "base": "ZK",
+  "harga": 0.00608,
   "sisi": "short",
-  "symbol": "FLR-USDT",
-  "tanggal": "2027-01-01",
-  "ts": "2027-01-01T04:55:30+00:00"
+  "symbol": "ZKUSDT",
+  "tanggal": "2027-01-02",
+  "ts": "2027-01-02T03:23:07+00:00"
  },
  "pilihan_riwayat": {
   "ATOMUSDT": "2026-12-29",
@@ -739,13 +762,13 @@
   "GRTUSDT": "2026-12-28",
   "KITEUSDT": "2026-12-26",
   "LINKUSDT": "2026-12-19",
-  "NMRUSDT": "2026-12-17",
   "ONDOUSDT": "2026-12-22",
   "SEIUSDT": "2026-12-25",
   "SUSDT": "2026-12-30",
   "TAOUSDT": "2026-12-31",
   "VETUSDT": "2026-12-27",
   "ZAMAUSDT": "2026-12-21",
+  "ZKUSDT": "2027-01-02",
   "ZROUSDT": "2026-12-24"
  },
  "ranking": {
@@ -2213,7 +2236,7 @@
  "short_kandidat": {
   "kandidat": [],
   "sinyal": [],
-  "ts": "2027-01-01T22:41:26+00:00"
+  "ts": "2027-01-02T03:23:07+00:00"
  },
  "siklus": {
   "btc": {
@@ -2222,14 +2245,13 @@
    "teks": "tren turun berjalan"
   },
   "jebol_puncak": [
-   "NEAR",
-   "ZAMA"
+   "NEAR"
   ],
   "jumlah": {
-   "1": 20,
-   "2": 3,
-   "3": 15,
-   "4": 74
+   "1": 22,
+   "2": 4,
+   "3": 14,
+   "4": 79
   },
   "persen_naik": 3,
   "persen_turun": 66,
@@ -2241,7 +2263,7 @@
    "CKB"
   ],
   "tembus_dasar": [],
-  "ts": "2027-01-01T22:41:26+00:00"
+  "ts": "2027-01-02T03:23:07+00:00"
  },
  "stage2": {}
 }
